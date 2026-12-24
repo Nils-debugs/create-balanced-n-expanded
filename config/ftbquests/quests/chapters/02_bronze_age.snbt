@@ -1,0 +1,117 @@
+{
+	id: "4A02000000000000"
+	group: "4A00000000000001"
+	order_index: 2
+	filename: "02_bronze_age"
+	icon: { id: "create_ironworks:bronze_ingot" }
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{ id: "4A02010000000001", x: 0.00d, y: 5.03d, shape: "diamond", size: 1.40d, dependencies: ["4A0101000000000D", "4A01010000000010"]
+			tasks: [{ id: "4A02020000000101", type: "item", item: { id: "minecraft:raw_copper", count: 1 }, count: 12L }]
+			rewards: [] }
+		{ id: "4A02010000000002", x: 2.50d, y: 5.03d, dependencies: ["4A02010000000001"]
+			tasks: [{ id: "4A02020000000201", type: "item", item: { id: "minecraft:copper_ingot", count: 1 }, count: 9L }]
+			rewards: [] }
+		{ id: "4A02010000000003", x: 0.00d, y: 8.13d, shape: "diamond", size: 1.40d, dependencies: ["4A0101000000000D", "4A01010000000010"]
+			tasks: [{ id: "4A02020000000301", type: "item", item: { id: "create_ironworks:raw_tin", count: 1 }, count: 4L }]
+			rewards: [] }
+		{ id: "4A02010000000004", x: 2.50d, y: 8.13d, dependencies: ["4A02010000000003"]
+			tasks: [{ id: "4A02020000000401", type: "item", item: { id: "create_ironworks:tin_ingot", count: 1 }, count: 4L }]
+			rewards: [] }
+		{ id: "4A02010000000005", x: 5.30d, y: 5.03d, dep_line_visibility: { "4A02010000000004": false }, dependencies: ["4A02010000000002", "4A02010000000004"]
+			tasks: [{ id: "4A02020000000501", type: "item", item: { id: "kubejs:bronze_blend", count: 1 }, count: 4L }]
+			rewards: [] }
+		{ id: "4A02010000000006", x: 7.97d, y: 5.03d, shape: "circle", size: 1.75d, dependencies: ["4A02010000000005"]
+			tasks: [{ id: "4A02020000000601", type: "item", item: { id: "create_ironworks:bronze_ingot", count: 1 }, count: 8L }]
+			rewards: [] }
+		{ id: "4A02010000000007", x: 12.77d, y: 5.03d, shape: "circle", size: 1.75d, dependencies: ["4A02010000000006"]
+			tasks: [{ id: "4A02020000000701", type: "item", item: { id: "create_ironworks:bronze_hammer", count: 1 } }]
+			rewards: [] }
+		{ id: "4A02010000000008", x: 15.83d, y: 5.03d, dependencies: ["4A02010000000007"]
+			tasks: [{ id: "4A02020000000801", type: "item", item: { id: "create_ironworks:bronze_sheet", count: 1 }, count: 5L }]
+			rewards: [] }
+		{ id: "4A02010000000009", x: 12.77d, y: 1.55d, dependencies: ["4A02010000000006"]
+			tasks: [{ id: "4A02020000000901", type: "item", item: { id: "create_ironworks:bronze_pickaxe", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0201000000000A", x: 15.83d, y: 1.55d, optional: true, dependencies: ["4A02010000000009"]
+			tasks: [{ id: "4A02020000000A01", type: "item", item: { id: "create_ironworks:bronze_axe", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0201000000000B", x: 12.77d, y: 9.25d, dependencies: ["4A02010000000006"]
+			tasks: [{ id: "4A02020000000B01", type: "item", item: { id: "create:shaft", count: 1 }, count: 8L }]
+			rewards: [] }
+		{ id: "4A0201000000000C", x: 15.83d, y: 9.25d, dependencies: ["4A0201000000000B"]
+			tasks: [{ id: "4A02020000000C01", type: "item", item: { id: "create:cogwheel", count: 1 }, count: 4L }]
+			rewards: [] }
+		{ id: "4A0201000000000D", x: 19.25d, y: 9.25d, optional: true, dependencies: ["4A0201000000000C"]
+			tasks: [{ id: "4A02020000000D01", type: "item", item: { id: "create:hand_crank", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0201000000000E", x: 15.83d, y: 7.32d, shape: "circle", size: 1.75d, dependencies: ["4A0201000000000B"]
+			tasks: [{ id: "4A02020000000E01", type: "item", item: { id: "create:water_wheel", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0201000000000F", x: 19.25d, y: 5.03d, shape: "hexagon", size: 2.50d, dep_line_visibility: { "4A02010000000029": false }, dependencies: ["4A02010000000008", "4A02010000000029"]
+			tasks: [{ id: "4A02020000000F01", type: "item", item: { id: "minecraft:blast_furnace", count: 1 } }]
+			rewards: [{ id: "4A02040000000F01", type: "item", item: { id: "minecraft:raw_iron", count: 4 } }] }
+		{ id: "4A02010000000010", x: 5.30d, y: 1.55d, optional: true, dependencies: ["4A02010000000002"]
+			tasks: [{ id: "4A02020000001001", type: "item", item: { id: "create_ironworks:copper_pickaxe", count: 1 } }]
+			rewards: [] }
+		{ id: "4A02010000000011", x: 12.77d, y: 10.80d, optional: true, dependencies: ["4A02010000000006"]
+			tasks: [{ id: "4A02020000001101", type: "item", item: { id: "irons_artifice:blackpowder", count: 1 }, count: 4L }]
+			rewards: [] }
+		{ id: "4A02010000000012", x: 19.25d, y: 2.73d, dependencies: ["4A02010000000008"]
+			tasks: [{ id: "4A02020000001201", type: "item", item: { id: "kubejs:bronze_prospectors_pick", count: 1 } }]
+			rewards: [] }
+		{ id: "4A02010000000013", x: 7.97d, y: 0.00d, optional: true, dependencies: ["4A02010000000010"]
+			tasks: [{ id: "4A02020000001301", type: "item", item: { id: "kubejs:copper_prospectors_pick", count: 1 } }]
+			rewards: [] }
+		{ id: "4A02010000000064", x: 5.30d, y: 6.57d, dependencies: ["4A02010000000002"]
+			tasks: [{ id: "4A02020000006401", type: "item", item: { id: "create:copper_sheet", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0201000000007B", x: 22.30d, y: 6.57d, optional: true, dependencies: ["4A0201000000000F"]
+			tasks: [{ id: "4A02020000007B01", type: "item", item: { id: "tfmg:fireproof_brick", count: 1 } }]
+			rewards: [] }
+		{ id: "4A02010000000065", x: 5.30d, y: 9.68d, dependencies: ["4A02010000000004"]
+			tasks: [{ id: "4A02020000006501", type: "item", item: { id: "create_ironworks:tin_sheet", count: 1 } }]
+			rewards: [] }
+		{ id: "4A02010000000067", x: 5.30d, y: 8.13d, dependencies: ["4A02010000000004"]
+			tasks: [{ id: "4A02020000006701", type: "item", item: { id: "create_ironworks:tin_nugget", count: 1 } }]
+			rewards: [] }
+		{ id: "4A02010000000068", x: 12.77d, y: 3.10d, dependencies: ["4A02010000000006"]
+			tasks: [{ id: "4A02020000006801", type: "item", item: { id: "create_ironworks:bronze_nugget", count: 1 } }]
+			rewards: [] }
+		{ id: "4A02010000000073", x: 19.25d, y: 10.80d, dependencies: ["4A0201000000000C"]
+			tasks: [{ id: "4A02020000007301", type: "item", item: { id: "create:large_cogwheel", count: 1 } }]
+			rewards: [] }
+		{ id: "4A02010000000074", x: 19.25d, y: 7.32d, dependencies: ["4A0201000000000E"]
+			tasks: [{ id: "4A02020000007401", type: "item", item: { id: "create:large_water_wheel", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0201000000007A", x: 22.30d, y: 3.48d, optional: true, dependencies: ["4A0201000000000F"]
+			tasks: [{ id: "4A02020000007A01", type: "item", item: { id: "tfmg:fireclay", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0201000000006A", x: 2.50d, y: 9.68d, optional: true, dependencies: ["4A02010000000003"]
+			tasks: [{ id: "4A02020000006A01", type: "item", item: { id: "create_ironworks:raw_tin_block", count: 1 } }]
+			rewards: [] }
+		{ id: "4A02010000000075", x: 22.30d, y: 9.25d, optional: true, dependencies: ["4A0201000000000D"]
+			tasks: [{ id: "4A02020000007501", type: "item", item: { id: "dndesires:cog_crank", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0201000000007C", x: 22.30d, y: 5.03d, optional: true, dependencies: ["4A0201000000000F"]
+			tasks: [{ id: "4A02020000007C01", type: "item", item: { id: "tfmg:fireproof_brick_reinforcement", count: 1 } }]
+			rewards: [] }
+		{ id: "4A02010000000081", x: 7.97d, y: 3.10d, optional: true, dependencies: ["4A02010000000010"]
+			tasks: [{ id: "4A02020000008101", type: "item", item: { id: "create_ironworks:copper_axe", count: 1 } }]
+			rewards: [] }
+		{ id: "4A02010000000082", x: 7.97d, y: 1.55d, optional: true, dependencies: ["4A02010000000010"]
+			tasks: [{ id: "4A02020000008201", type: "item", item: { id: "create_ironworks:copper_paxel", count: 1 } }]
+			rewards: [] }
+		{ id: "4A02010000000028", x: 0.00d, y: 3.07d, shape: "diamond", size: 1.40d, dependencies: ["4A0101000000000D"]
+			tasks: [{ id: "4A02020000002801", type: "item", item: { id: "minecraft:clay_ball", count: 1 }, count: 12L }]
+			rewards: [] }
+		{ id: "4A02010000000029", x: 2.50d, y: 3.07d, dependencies: ["4A02010000000028"]
+			tasks: [{ id: "4A02020000002901", type: "item", item: { id: "minecraft:bricks", count: 1 }, count: 3L }]
+			rewards: [] }
+	]
+	quest_links: [
+
+	]
+	images: [ ]
+}

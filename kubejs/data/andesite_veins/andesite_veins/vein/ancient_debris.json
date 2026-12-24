@@ -1,0 +1,45 @@
+{
+  "shape": "cluster",
+  "rarity": 160,
+  "density": 0.06,
+  "min_y": 8,
+  "max_y": 60,
+  "salt": 5674132008973840902,
+  "dimensions": [
+    "minecraft:the_nether"
+  ],
+  "sizes": [
+    {
+      "weight": 1,
+      "min": 60,
+      "max": 110
+    }
+  ],
+  "blocks": [
+    {
+      "replace": [
+        "#andesite_veins:nether_rock"
+      ],
+      "with": [
+        {
+          "block": "minecraft:ancient_debris",
+          "weight": 10000
+        }
+      ]
+    }
+  ],
+  "indicator": {
+    "blocks": [
+      {
+        "block": "minecraft:brown_mushroom",
+        "weight": 1
+      }
+    ],
+    "chance": 0.55,
+    "max_depth": 24,
+    "beds": 1,
+    "patch": "minecraft:coarse_dirt",
+    "ore_chance": 0.5,
+    "ores": 5
+  }
+}

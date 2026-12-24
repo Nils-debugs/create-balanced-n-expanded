@@ -1,0 +1,58 @@
+{
+  "shape": "cluster",
+  "rarity": 23,
+  "density": 0.3,
+  "min_y": 10,
+  "max_y": 115,
+  "salt": -4290918905034075000,
+  "dimensions": [
+    "minecraft:the_nether"
+  ],
+  "sizes": [
+    {
+      "weight": 45,
+      "min": 300,
+      "max": 1000
+    },
+    {
+      "weight": 45,
+      "min": 1000,
+      "max": 2100
+    },
+    {
+      "weight": 10,
+      "min": 2100,
+      "max": 2500
+    }
+  ],
+  "blocks": [
+    {
+      "replace": [
+        "#andesite_veins:nether_rock"
+      ],
+      "with": [
+        {
+          "block": "minecraft:nether_quartz_ore",
+          "weight": 10000
+        }
+      ]
+    }
+  ],
+  "indicator": {
+    "blocks": [
+      {
+        "block": "minecraft:pink_petals",
+        "weight": 1,
+        "properties": {
+          "flower_amount": "4"
+        }
+      }
+    ],
+    "chance": 0.55,
+    "max_depth": 24,
+    "beds": 1,
+    "patch": "minecraft:coarse_dirt",
+    "ore_chance": 0.5,
+    "ores": 5
+  }
+}

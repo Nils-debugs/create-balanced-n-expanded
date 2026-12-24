@@ -1,0 +1,14 @@
+{
+  "values": [
+    "#minecraft:base_stone_nether",
+    "minecraft:netherrack",
+    {
+      "id": "create:scoria",
+      "required": false
+    },
+    {
+      "id": "create:scorchia",
+      "required": false
+    }
+  ]
+}

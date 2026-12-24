@@ -1,0 +1,36 @@
+{
+	id: "4A06000000000000"
+	group: "4A00000000000002"
+	order_index: 0
+	filename: "06_expansion"
+	icon: { id: "farmersdelight:cooking_pot" }
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{ id: "4A06010000000001", x: 0.00d, y: 1.55d, shape: "gear", icon: { id: "minecraft:andesite", count: 1 }, dependencies: ["4A03010000000003"]
+			tasks: [{ id: "4A06020000000101", type: "checkmark", icon: { id: "minecraft:andesite", count: 1 } }]
+			rewards: [] }
+		{ id: "4A06010000000002", x: 2.55d, y: 1.55d, optional: true, dependencies: ["4A06010000000001"]
+			tasks: [{ id: "4A06020000000201", type: "item", item: { id: "farmersdelight:cooking_pot", count: 1 } }]
+			rewards: [] }
+		{ id: "4A06010000000003", x: 2.55d, y: 4.65d, optional: true, dependencies: ["4A06010000000001"]
+			tasks: [{ id: "4A06020000000301", type: "item", item: { id: "farmersdelight:iron_knife", count: 1 } }]
+			rewards: [] }
+		{ id: "4A06010000000004", x: 4.85d, y: 1.55d, optional: true, dependencies: ["4A06010000000002"]
+			tasks: [{ id: "4A06020000000401", type: "item", item: { id: "kaleidoscope_cookery:pot", count: 1 } }]
+			rewards: [] }
+		{ id: "4A06010000000006", x: 2.55d, y: 3.10d, optional: true, dependencies: ["4A06010000000001"]
+			tasks: [{ id: "4A06020000000601", type: "item", item: { id: "aeroclaims:claim_block", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0601000000001E", x: 2.55d, y: 0.00d, optional: true, dependencies: ["4A06010000000001"]
+			tasks: [{ id: "4A06020000001E01", type: "item", item: { id: "sophisticatedbackpacks:backpack", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0601000000001F", x: 4.85d, y: 3.10d, optional: true, dependencies: ["4A06010000000002"]
+			tasks: [{ id: "4A06020000001F01", type: "item", item: { id: "farmersdelight:stove", count: 1 } }]
+			rewards: [] }
+	]
+	quest_links: [
+
+	]
+	images: [ ]
+}

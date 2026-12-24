@@ -1,0 +1,46 @@
+{
+  "values": [
+    "minecraft:snowy_plains",
+    "minecraft:ice_spikes",
+    "minecraft:taiga",
+    "minecraft:snowy_taiga",
+    "minecraft:old_growth_pine_taiga",
+    "minecraft:old_growth_spruce_taiga",
+    {
+      "id": "still_life:barren_tundra",
+      "required": false
+    },
+    {
+      "id": "still_life:cold_taiga",
+      "required": false
+    },
+    {
+      "id": "still_life:cold_taiga_clearings",
+      "required": false
+    },
+    {
+      "id": "still_life:evergreen_taiga",
+      "required": false
+    },
+    {
+      "id": "still_life:lush_tundra",
+      "required": false
+    },
+    {
+      "id": "still_life:snowy_tundra",
+      "required": false
+    },
+    {
+      "id": "still_life:wooded_tundra",
+      "required": false
+    },
+    {
+      "id": "still_life:arctic_glacier",
+      "required": false
+    },
+    {
+      "id": "still_life:glacial_basin",
+      "required": false
+    }
+  ]
+}

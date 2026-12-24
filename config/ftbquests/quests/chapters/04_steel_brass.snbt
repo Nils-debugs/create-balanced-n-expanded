@@ -1,0 +1,144 @@
+{
+	id: "4A04000000000000"
+	group: "4A00000000000001"
+	order_index: 4
+	filename: "04_steel_brass"
+	icon: { id: "create_ironworks:steel_ingot" }
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{ id: "4A04010000000001", x: 0.00d, y: 12.40d, dependencies: ["4A03010000000016"]
+			tasks: [{ id: "4A04020000000101", type: "item", item: { id: "createmetallurgy:coke_block", count: 1 } }]
+			rewards: [] }
+		{ id: "4A04010000000002", x: 0.00d, y: 14.15d, shape: "diamond", size: 1.40d, dependencies: ["4A03010000000017"]
+			tasks: [{ id: "4A04020000000201", type: "item", item: { id: "minecraft:lava_bucket", count: 1 } }]
+			rewards: [] }
+		{ id: "4A04010000000003", x: 3.25d, y: 12.40d, shape: "hexagon", size: 2.50d, dependencies: ["4A04010000000001", "4A04010000000002", "4A03010000000017", "4A0301000000000F"]
+			tasks: [{ id: "4A04020000000301", type: "item", item: { id: "create:blaze_burner", count: 1 } }]
+			rewards: [] }
+		{ id: "4A04010000000004", x: 13.12d, y: 4.65d, shape: "circle", size: 1.75d, dependencies: ["4A04010000000028"]
+			tasks: [{ id: "4A04020000000401", type: "item", item: { id: "create_ironworks:steel_ingot", count: 1 }, count: 8L }]
+			rewards: [] }
+		{ id: "4A04010000000005", x: 17.05d, y: 4.65d, dependencies: ["4A04010000000004"]
+			tasks: [{ id: "4A04020000000501", type: "item", item: { id: "create_ironworks:steel_sheet", count: 1 }, count: 8L }]
+			rewards: [] }
+		{ id: "4A04010000000006", x: 13.12d, y: 12.40d, shape: "circle", size: 1.75d, dependencies: ["4A04010000000029"]
+			tasks: [{ id: "4A04020000000601", type: "item", item: { id: "create:brass_ingot", count: 1 }, count: 8L }]
+			rewards: [] }
+		{ id: "4A04010000000007", x: 17.05d, y: 12.40d, dependencies: ["4A04010000000006"]
+			tasks: [{ id: "4A04020000000701", type: "item", item: { id: "create:brass_sheet", count: 1 }, count: 8L }]
+			rewards: [] }
+		{ id: "4A04010000000008", x: 17.05d, y: 10.85d, dependencies: ["4A04010000000006"]
+			tasks: [{ id: "4A04020000000801", type: "item", item: { id: "create:brass_casing", count: 1 }, count: 4L }]
+			rewards: [] }
+		{ id: "4A04010000000009", x: 13.12d, y: 14.35d, dependencies: ["4A0401000000002A"]
+			tasks: [{ id: "4A04020000000901", type: "item", item: { id: "create:rose_quartz", count: 1 }, count: 4L }]
+			rewards: [] }
+		{ id: "4A0401000000000A", x: 13.12d, y: 6.60d, dependencies: ["4A0401000000002C"]
+			tasks: [{ id: "4A04020000000A01", type: "item", item: { id: "create:sand_paper", count: 1 }, count: 2L }]
+			rewards: [] }
+		{ id: "4A0401000000000B", x: 17.05d, y: 14.35d, dep_line_visibility: { "4A0401000000000A": false }, dependencies: ["4A04010000000009", "4A0401000000000A"]
+			tasks: [{ id: "4A04020000000B01", type: "item", item: { id: "create:polished_rose_quartz", count: 1 }, count: 4L }]
+			rewards: [] }
+		{ id: "4A0401000000000C", x: 19.72d, y: 14.35d, shape: "circle", size: 1.75d, dependencies: ["4A0401000000000B"]
+			tasks: [{ id: "4A04020000000C01", type: "item", item: { id: "create:electron_tube", count: 1 }, count: 4L }]
+			rewards: [] }
+		{ id: "4A0401000000000D", x: 0.00d, y: 10.10d, dependencies: ["4A03010000000014", "4A03010000000008"]
+			tasks: [{ id: "4A04020000000D01", type: "item", item: { id: "create:golden_sheet", count: 1 }, count: 4L }]
+			rewards: [] }
+		{ id: "4A0401000000000E", x: 19.72d, y: 12.40d, dependencies: ["4A04010000000007"]
+			tasks: [{ id: "4A04020000000E01", type: "item", item: { id: "create:brass_hand", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0401000000000F", x: 22.77d, y: 12.40d, shape: "circle", size: 1.75d, dependencies: ["4A0401000000000C", "4A0401000000000E"]
+			tasks: [{ id: "4A04020000000F01", type: "item", item: { id: "create:deployer", count: 1 }, count: 2L }]
+			rewards: [] }
+		{ id: "4A04010000000010", x: 17.05d, y: 1.55d, dependencies: ["4A04010000000004"]
+			tasks: [{ id: "4A04020000001001", type: "item", item: { id: "create_ironworks:steel_nugget", count: 1 }, count: 9L }]
+			rewards: [] }
+		{ id: "4A04010000000011", x: 26.20d, y: 12.40d, shape: "hexagon", size: 2.50d, dep_line_visibility: { "4A0401000000000D": false, "4A0401000000002D": false }, dependencies: ["4A0401000000000D", "4A0401000000000F", "4A0401000000002D"]
+			tasks: [{ id: "4A04020000001101", type: "item", item: { id: "create:precision_mechanism", count: 1 }, count: 2L }]
+			rewards: [{ id: "4A04040000001101", type: "item", item: { id: "create_ironworks:steel_ingot", count: 8 } }] }
+		{ id: "4A04010000000012", x: 17.05d, y: 0.00d, optional: true, dependencies: ["4A04010000000004"]
+			tasks: [{ id: "4A04020000001201", type: "item", item: { id: "create_ironworks:steel_hammer", count: 1 } }]
+			rewards: [] }
+		{ id: "4A04010000000013", x: 10.25d, y: 2.73d, optional: true, dependencies: ["4A04010000000003"]
+			tasks: [{ id: "4A04020000001301", type: "item", item: { id: "createmetallurgy:foundry_basin", count: 1 } }]
+			rewards: [] }
+		{ id: "4A04010000000014", x: 10.25d, y: 16.10d, optional: true, dependencies: ["4A04010000000003"]
+			tasks: [{ id: "4A04020000001401", type: "item", item: { id: "create:copper_casing", count: 1 }, count: 4L }]
+			rewards: [] }
+		{ id: "4A04010000000015", x: 19.72d, y: 10.85d, dependencies: ["4A04010000000007"]
+			tasks: [{ id: "4A04020000001501", type: "item", item: { id: "create:wrench", count: 1 } }]
+			rewards: [] }
+		{ id: "4A04010000000016", x: 19.72d, y: 4.65d, optional: true, dependencies: ["4A04010000000005"]
+			tasks: [{ id: "4A04020000001601", type: "item", item: { id: "create_ironworks:steel_pickaxe", count: 1 } }]
+			rewards: [] }
+		{ id: "4A04010000000017", x: 17.05d, y: 7.75d, optional: true, dependencies: ["4A04010000000004", "4A02010000000011"]
+			tasks: [{ id: "4A04020000001701", type: "item", item: { id: "irons_artifice:flintlock", count: 1 } }]
+			rewards: [] }
+		{ id: "4A04010000000018", x: 19.72d, y: 7.75d, optional: true, dependencies: ["4A04010000000017"]
+			tasks: [{ id: "4A04020000001801", type: "item", item: { id: "irons_artifice:musket", count: 1 } }]
+			rewards: [] }
+		{ id: "4A04010000000019", x: 29.25d, y: 15.50d, optional: true, dep_line_visibility: { "4A04010000000018": false }, dependencies: ["4A04010000000018", "4A04010000000011"]
+			tasks: [{ id: "4A04020000001901", type: "item", item: { id: "irons_artifice:six_shooter", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0401000000001A", x: 19.72d, y: 9.30d, optional: true, dependencies: ["4A04010000000017"]
+			tasks: [{ id: "4A04020000001A01", type: "item", item: { id: "irons_artifice:blunderbuss", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0401000000001B", x: 10.25d, y: 17.85d, optional: true, dependencies: ["4A04010000000003"]
+			tasks: [{ id: "4A04020000001B01", type: "item", item: { id: "createbigcannons:cannon_mount", count: 1 } }, { id: "4A04020000001B02", type: "item", item: { id: "createbigcannons:basin_foundry_lid", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0401000000001C", x: 13.12d, y: 17.85d, optional: true, dependencies: ["4A0401000000001B"]
+			tasks: [{ id: "4A04020000001C01", type: "item", item: { id: "createbigcannons:solid_shot", count: 1 } }, { id: "4A04020000001C02", type: "item", item: { id: "createbigcannons:powder_charge", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0401000000001D", x: 19.72d, y: 6.20d, optional: true, dependencies: ["4A04010000000005"]
+			tasks: [{ id: "4A04020000001D01", type: "item", item: { id: "kubejs:steel_mould_blank", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0401000000001E", x: 19.72d, y: 3.10d, optional: true, dependencies: ["4A04010000000005"]
+			tasks: [{ id: "4A04020000001E01", type: "item", item: { id: "kubejs:steel_prospectors_pick", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0401000000007C", x: 3.25d, y: 10.10d, dependencies: ["4A0401000000000D"]
+			tasks: [{ id: "4A04020000007C01", type: "item", item: { id: "create:steam_engine", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0401000000007E", x: 29.25d, y: 13.95d, dependencies: ["4A04010000000011"]
+			tasks: [{ id: "4A04020000007E01", type: "item", item: { id: "create:rotation_speed_controller", count: 1 } }]
+			rewards: [] }
+		{ id: "4A04010000000096", x: 29.25d, y: 12.40d, dependencies: ["4A04010000000011"]
+			tasks: [{ id: "4A04020000009601", type: "item", item: { id: "create:track", count: 1 } }]
+			rewards: [] }
+		{ id: "4A040100000000A6", x: 22.77d, y: 6.20d, optional: true, dependencies: ["4A04010000000016", "4A0B010000000001", "4A0B01000000002F"]
+			tasks: [{ id: "4A0402000000A601", type: "item", item: { id: "create:wand_of_symmetry", count: 1 } }]
+			rewards: [] }
+		{ id: "4A040100000000A7", x: 22.77d, y: 4.65d, optional: true, dependencies: ["4A04010000000016"]
+			tasks: [{ id: "4A0402000000A701", type: "item", item: { id: "create:brown_toolbox", count: 1 } }]
+			rewards: [] }
+		{ id: "4A04010000000064", x: 13.12d, y: 2.73d, optional: true, dependencies: ["4A04010000000013", "4A0B01000000002F"]
+			tasks: [{ id: "4A04020000006401", type: "item", item: { id: "createmetallurgy:foundry_mixer", count: 1 } }]
+			rewards: [] }
+		{ id: "4A04010000000085", x: 29.25d, y: 10.85d, dependencies: ["4A04010000000011"]
+			tasks: [{ id: "4A04020000008501", type: "item", item: { id: "create:factory_gauge", count: 1 } }]
+			rewards: [] }
+		{ id: "4A04010000000028", x: 10.25d, y: 4.65d, shape: "diamond", size: 1.40d, dependencies: ["4A04010000000003"]
+			tasks: [{ id: "4A04020000002801", type: "item", item: { id: "minecraft:raw_iron", count: 1 }, count: 16L }]
+			rewards: [] }
+		{ id: "4A04010000000029", x: 10.25d, y: 12.40d, shape: "diamond", size: 1.40d, dependencies: ["4A04010000000003", "4A03010000000013"]
+			tasks: [{ id: "4A04020000002901", type: "item", item: { id: "minecraft:raw_copper", count: 1 }, count: 8L }, { id: "4A04020000002902", type: "item", item: { id: "create:raw_zinc", count: 1 }, count: 8L }]
+			rewards: [] }
+		{ id: "4A0401000000002A", x: 10.25d, y: 14.35d, shape: "diamond", size: 1.40d, dependencies: ["4A04010000000003"]
+			tasks: [{ id: "4A04020000002A01", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 16L }]
+			rewards: [] }
+		{ id: "4A0401000000002B", x: 13.12d, y: 16.10d, optional: true, shape: "diamond", size: 1.40d, dependencies: ["4A0401000000002A"]
+			tasks: [{ id: "4A04020000002B01", type: "item", item: { id: "minecraft:amethyst_shard", count: 1 }, count: 8L }]
+			rewards: [] }
+		{ id: "4A0401000000002C", x: 10.25d, y: 6.60d, shape: "diamond", size: 1.40d, dependencies: ["4A04010000000003"]
+			tasks: [{ id: "4A04020000002C01", type: "item", item: { id: "minecraft:sugar_cane", count: 1 }, count: 3L }, { id: "4A04020000002C02", type: "item", item: { id: "minecraft:sand", count: 1 }, count: 2L }]
+			rewards: [] }
+		{ id: "4A0401000000002D", x: 19.72d, y: 1.55d, dependencies: ["4A04010000000010"]
+			tasks: [{ id: "4A04020000002D01", type: "item", item: { id: "create:cogwheel", count: 1 }, count: 10L }, { id: "4A04020000002D02", type: "item", item: { id: "create:large_cogwheel", count: 1 }, count: 10L }]
+			rewards: [] }
+	]
+	quest_links: [
+
+	]
+	images: [ ]
+}

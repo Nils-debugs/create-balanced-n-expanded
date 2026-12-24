@@ -1,0 +1,507 @@
+[reload]
+	#Permission level required to use /tpx reload.
+	# Default: 2
+	# Range: 0 ~ 4
+	reload_permission_level = 2
+
+[features]
+	#Enable or disable the complete TPA/TPAHere request system.
+	tpa_enabled = true
+	#Enable or disable home commands.
+	homes_enabled = true
+	#Enable or disable spawn commands.
+	spawn_enabled = true
+	#Enable or disable /back.
+	back_enabled = false
+	#Enable or disable /rtp.
+	rtp_enabled = false
+	#Enable or disable death point teleport commands: /deathpoint, /grave, /corpse.
+	death_point_enabled = false
+	#Enable or disable warp commands.
+	warps_enabled = true
+	#Enable or disable XP costs for teleport commands.
+	xp_costs_enabled = false
+	#Enable or disable teleport sounds.
+	sounds_enabled = true
+	#Master toggle for TPX teleport particles.
+	particles_enabled = true
+
+[tpa]
+	#How long teleport requests last before expiring.
+	# Default: 30
+	# Range: 1 ~ 3600
+	request_timeout_seconds = 30
+	#How many seconds a player must wait before teleporting.
+	# Default: 3
+	# Range: 0 ~ 300
+	warmup_seconds = 10
+	#How many seconds a player must wait before sending another teleport request.
+	# Default: 30
+	# Range: 0 ~ 3600
+	tpa_cooldown_seconds = 30
+	#If true, moving during warmup cancels the teleport for the player being teleported.
+	cancel_teleporting_player_on_move = true
+	#If true, taking damage during warmup cancels the teleport for the player being teleported.
+	cancel_teleporting_player_on_damage = true
+	#If true, destination player movement during warmup cancels the teleport.
+	cancel_destination_player_on_move = false
+	#If true, destination player damage during warmup cancels the teleport.
+	cancel_destination_player_on_damage = true
+	#If true, players can teleport across dimensions.
+	allow_cross_dimension = false
+	#If true, players can include an optional message with /tpa and /tpahere.
+	request_messages_enabled = true
+
+[homes]
+	#Default maximum number of homes per player.
+	# Default: 3
+	# Range: 1 ~ 1000
+	max_homes = 2
+	#How many seconds a player must wait before teleporting home.
+	# Default: 3
+	# Range: 0 ~ 300
+	home_warmup_seconds = 10
+	#How many seconds a player must wait before using /home again.
+	# Default: 30
+	# Range: 0 ~ 3600
+	home_cooldown_seconds = 30
+	#If true, moving during /home warmup cancels the teleport.
+	home_cancel_on_move = true
+	#If true, taking damage during /home warmup cancels the teleport.
+	home_cancel_on_damage = true
+	#If true, /home can teleport players across dimensions.
+	home_allow_cross_dimension = true
+	#Enable or disable favorite home commands.
+	favorite_homes_enabled = true
+	#Enable or disable home sharing invites.
+	home_sharing_enabled = true
+	#How long home share invites last before expiring.
+	# Default: 30
+	# Range: 1 ~ 3600
+	home_share_request_timeout_seconds = 30
+	#If true, tpx.homes.<number> permission nodes can increase max homes.
+	home_permission_limits_enabled = true
+	#Highest tpx.homes.<number> permission node to check.
+	# Default: 100
+	# Range: 1 ~ 1000
+	home_permission_scan_max = 100
+
+[spawn]
+	#How many seconds a player must wait before teleporting to spawn.
+	# Default: 3
+	# Range: 0 ~ 300
+	spawn_warmup_seconds = 10
+	#How many seconds a player must wait before using /spawn again.
+	# Default: 30
+	# Range: 0 ~ 3600
+	spawn_cooldown_seconds = 30
+	#If true, /spawn can teleport players across dimensions.
+	spawn_allow_cross_dimension = false
+	#Permission level required to use /setspawn. 0 = everyone, 2 = OPs, 4 = owner/full OP.
+	# Default: 2
+	# Range: 0 ~ 4
+	setspawn_permission_level = 2
+	#If true, moving during /spawn warmup cancels the teleport.
+	spawn_cancel_on_move = true
+	#If true, taking damage during /spawn warmup cancels the teleport.
+	spawn_cancel_on_damage = true
+
+[back]
+	#How many seconds a player must wait before teleporting back.
+	# Default: 3
+	# Range: 0 ~ 300
+	back_warmup_seconds = 3
+	#How many seconds a player must wait before using /back again.
+	# Default: 30
+	# Range: 0 ~ 3600
+	back_cooldown_seconds = 30
+	#If true, moving during /back warmup cancels the teleport.
+	back_cancel_on_move = true
+	#If true, taking damage during /back warmup cancels the teleport.
+	back_cancel_on_damage = true
+	#If true, /back can teleport players across dimensions.
+	back_allow_cross_dimension = true
+
+[rtp]
+	#How many seconds a player must wait before random teleporting.
+	# Default: 3
+	# Range: 0 ~ 300
+	rtp_warmup_seconds = 10
+	#How many seconds a player must wait before using /rtp again.
+	# Default: 60
+	# Range: 0 ~ 3600
+	rtp_cooldown_seconds = 300
+	#If true, moving during /rtp warmup cancels the teleport.
+	rtp_cancel_on_move = true
+	#If true, taking damage during /rtp warmup cancels the teleport.
+	rtp_cancel_on_damage = true
+	#Minimum distance from the RTP center.
+	# Default: 500
+	# Range: 0 ~ 30000000
+	rtp_min_radius = 500
+	#Maximum distance from the RTP center.
+	# Default: 5000
+	# Range: 1 ~ 30000000
+	rtp_max_radius = 7500
+	#How many random locations RTP will try before failing.
+	# Default: 25
+	# Range: 1 ~ 200
+	rtp_max_attempts = 25
+	#RTP center X coordinate.
+	# Default: 0
+	# Range: -30000000 ~ 30000000
+	rtp_center_x = 0
+	#RTP center Z coordinate.
+	# Default: 0
+	# Range: -30000000 ~ 30000000
+	rtp_center_z = 0
+	#If true, /rtp only works in the Overworld.
+	rtp_overworld_only = true
+	#If true, RTP will show the found biome and coordinates before teleporting.
+	rtp_preview_enabled = true
+	#If true, the RTP searching message is shown in the action bar instead of chat.
+	rtp_searching_actionbar = true
+
+[death_point]
+	#How many seconds a player must wait before teleporting to their death point.
+	# Default: 3
+	# Range: 0 ~ 300
+	death_point_warmup_seconds = 3
+	#How many seconds a player must wait before using death point teleport again.
+	# Default: 60
+	# Range: 0 ~ 3600
+	death_point_cooldown_seconds = 60
+	#If true, moving during death point warmup cancels the teleport.
+	death_point_cancel_on_move = true
+	#If true, taking damage during death point warmup cancels the teleport.
+	death_point_cancel_on_damage = true
+	#If true, death point teleport can teleport across dimensions.
+	death_point_allow_cross_dimension = true
+
+[warps]
+	#How many seconds a player must wait before teleporting to a warp.
+	# Default: 3
+	# Range: 0 ~ 300
+	warp_warmup_seconds = 10
+	#How many seconds a player must wait before using /warp again.
+	# Default: 30
+	# Range: 0 ~ 3600
+	warp_cooldown_seconds = 30
+	#If true, moving during warp warmup cancels the teleport.
+	warp_cancel_on_move = true
+	#If true, taking damage during warp warmup cancels the teleport.
+	warp_cancel_on_damage = true
+	#If true, warps can teleport players across dimensions.
+	warp_allow_cross_dimension = true
+	#Maximum numeric warp permission ID to allow. TPX registers tpx.warp.1 through tpx.warp.1000 at startup so reload cannot create unregistered warp permission IDs.
+	# Default: 1000
+	# Range: 1 ~ 1000
+	max_warp_permission_id = 1000
+	#Permission level required to use /setwarp.
+	# Default: 2
+	# Range: 0 ~ 4
+	setwarp_permission_level = 2
+	#Permission level required to use /delwarp and /deletewarp.
+	# Default: 2
+	# Range: 0 ~ 4
+	delwarp_permission_level = 2
+	#Permission level required to use /setopwarp.
+	# Default: 2
+	# Range: 0 ~ 4
+	setopwarp_permission_level = 2
+	#Permission level required to use OP warps.
+	# Default: 2
+	# Range: 0 ~ 4
+	op_warp_permission_level = 2
+	#Permission level required to use /renamewarp.
+	# Default: 2
+	# Range: 0 ~ 4
+	renamewarp_permission_level = 2
+	#Permission level required to use /warpinfo.
+	# Default: 2
+	# Range: 0 ~ 4
+	warpinfo_permission_level = 2
+
+[xp_costs]
+	#XP required for /tpa and /tpahere.
+	# Default: 25
+	# Range: 0 ~ 100000
+	tpa_xp_cost_points = 25
+	#XP required for /home.
+	# Default: 25
+	# Range: 0 ~ 1000
+	home_xp_cost_points = 25
+	#XP required for /spawn.
+	# Default: 25
+	# Range: 0 ~ 1000
+	spawn_xp_cost_points = 25
+	#XP required for /back.
+	# Default: 25
+	# Range: 0 ~ 1000
+	back_xp_cost_points = 25
+	#XP required for /rtp.
+	# Default: 25
+	# Range: 0 ~ 1000
+	rtp_xp_cost_points = 25
+	#XP required for /deathpoint, /grave, and /corpse.
+	# Default: 25
+	# Range: 0 ~ 1000
+	death_point_xp_cost_points = 25
+	#XP required for /warp.
+	# Default: 25
+	# Range: 0 ~ 1000
+	warp_xp_cost_points = 25
+	#If true, players with the bypass permission level ignore XP costs.
+	xp_cost_bypass_enabled = true
+	#Permission level required to bypass XP costs. 2 = OPs by default.
+	# Default: 2
+	# Range: 0 ~ 4
+	xp_cost_bypass_permission_level = 2
+	#If true, special XP cost permission nodes can override XP costs.
+	xp_cost_permission_overrides_enabled = true
+	#Highest XP cost value to scan for permission nodes.
+	# Default: 1000
+	# Range: 0 ~ 10000
+	xp_cost_permission_scan_max = 1000
+
+	[timing.cooldowns]
+		#If true, players with the bypass permission level ignore teleport cooldowns.
+		cooldown_bypass_enabled = true
+		#Permission level required to bypass teleport cooldowns. 2 = OPs by default.
+		# Default: 2
+		# Range: 0 ~ 4
+		cooldown_bypass_permission_level = 2
+		#If true, special cooldown permission nodes can override cooldown lengths.
+		cooldown_permission_overrides_enabled = true
+		#Highest cooldown seconds value to scan for permission nodes.
+		# Default: 300
+		# Range: 0 ~ 3600
+		cooldown_permission_scan_max = 300
+
+	[timing.warmups]
+		#If true, players with the bypass permission level ignore teleport warmups.
+		warmup_bypass_enabled = true
+		#Permission level required to bypass warmups. 2 = OPs by default.
+		# Default: 2
+		# Range: 0 ~ 4
+		warmup_bypass_permission_level = 2
+		#If true, special warmup permission nodes can override warmup lengths.
+		warmup_permission_overrides_enabled = true
+		#Highest warmup seconds value to scan for permission nodes.
+		# Default: 300
+		# Range: 0 ~ 300
+		warmup_permission_scan_max = 300
+
+[sounds]
+	#If true, tpx.sound.<type>.<id> permissions override assigned teleport sounds. Types: tpa, home, spawn, back, rtp, deathpoint, warp. IDs: 1-1000.
+	sound_permission_overrides_enabled = true
+	#Highest tpx.sound.<type>.<id> permission node to check. Types: tpa, home, spawn, back, rtp, deathpoint, warp. IDs: 1-1000.
+	# Default: 1000
+	# Range: 1 ~ 1000
+	sound_permission_scan_max = 1000
+	#If true, play a ticking sound during teleport warmups.
+	sound_warmup_tick_enabled = true
+	#Seconds between warmup tick sounds.
+	# Default: 1
+	# Range: 1 ~ 300
+	sound_warmup_tick_interval_seconds = 1
+	#Sound ID for TPA start. -1 disables sound, 0 uses the built-in default, 1-1000 use custom slots.
+	# Default: 0
+	# Range: -1 ~ 1000
+	sound_tpa_start_id = 0
+	#Sound ID for TPA success.
+	# Default: 0
+	# Range: -1 ~ 1000
+	sound_tpa_success_id = 0
+	#Sound ID for TPA cancel.
+	# Default: 0
+	# Range: -1 ~ 1000
+	sound_tpa_cancel_id = 0
+	#Sound ID for home start.
+	# Default: 0
+	# Range: -1 ~ 1000
+	sound_home_start_id = 0
+	#Sound ID for home success.
+	# Default: 0
+	# Range: -1 ~ 1000
+	sound_home_success_id = 0
+	#Sound ID for home cancel.
+	# Default: 0
+	# Range: -1 ~ 1000
+	sound_home_cancel_id = 0
+	#Sound ID for spawn start.
+	# Default: 0
+	# Range: -1 ~ 1000
+	sound_spawn_start_id = 0
+	#Sound ID for spawn success.
+	# Default: 0
+	# Range: -1 ~ 1000
+	sound_spawn_success_id = 0
+	#Sound ID for spawn cancel.
+	# Default: 0
+	# Range: -1 ~ 1000
+	sound_spawn_cancel_id = 0
+	#Sound ID for back start.
+	# Default: 0
+	# Range: -1 ~ 1000
+	sound_back_start_id = 0
+	#Sound ID for back success.
+	# Default: 0
+	# Range: -1 ~ 1000
+	sound_back_success_id = 0
+	#Sound ID for back cancel.
+	# Default: 0
+	# Range: -1 ~ 1000
+	sound_back_cancel_id = 0
+	#Sound ID for RTP start.
+	# Default: 0
+	# Range: -1 ~ 1000
+	sound_rtp_start_id = 0
+	#Sound ID for RTP success.
+	# Default: 0
+	# Range: -1 ~ 1000
+	sound_rtp_success_id = 0
+	#Sound ID for RTP cancel.
+	# Default: 0
+	# Range: -1 ~ 1000
+	sound_rtp_cancel_id = 0
+	#Sound ID for death point start.
+	# Default: 0
+	# Range: -1 ~ 1000
+	sound_death_point_start_id = 0
+	#Sound ID for death point success.
+	# Default: 0
+	# Range: -1 ~ 1000
+	sound_death_point_success_id = 0
+	#Sound ID for death point cancel.
+	# Default: 0
+	# Range: -1 ~ 1000
+	sound_death_point_cancel_id = 0
+	#Sound ID for warp start.
+	# Default: 0
+	# Range: -1 ~ 1000
+	sound_warp_start_id = 0
+	#Sound ID for warp success.
+	# Default: 0
+	# Range: -1 ~ 1000
+	sound_warp_success_id = 0
+	#Sound ID for warp cancel.
+	# Default: 0
+	# Range: -1 ~ 1000
+	sound_warp_cancel_id = 0
+	#Sound ID for sent teleport requests.
+	# Default: 0
+	# Range: -1 ~ 1000
+	sound_request_sent_id = 0
+	#Sound ID for received teleport requests.
+	# Default: 0
+	# Range: -1 ~ 1000
+	sound_request_received_id = 0
+	#Sound ID for accepted teleport requests.
+	# Default: 0
+	# Range: -1 ~ 1000
+	sound_request_accepted_id = 0
+	#Sound ID for denied teleport requests.
+	# Default: 0
+	# Range: -1 ~ 1000
+	sound_request_denied_id = 0
+	#Sound ID for expired teleport requests.
+	# Default: 0
+	# Range: -1 ~ 1000
+	sound_request_expired_id = 0
+	#Sound ID for warmup countdown ticks.
+	# Default: 0
+	# Range: -1 ~ 1000
+	sound_warmup_tick_id = 0
+
+[particles]
+	#If true, tpx.particle.<type>.<id> permissions override assigned particles. Types: tpa, home, spawn, back, rtp, deathpoint, warp. IDs: 1-1000.
+	particle_permission_overrides_enabled = true
+	#Highest tpx.particle.<type>.<id> permission node to check. Types: tpa, home, spawn, back, rtp, deathpoint, warp. IDs: 1-1000.
+	# Default: 1000
+	# Range: 1 ~ 1000
+	particle_permission_scan_max = 1000
+	#Particle ID for TPA start. -1 disables particles, 0 uses the built-in default, 1-1000 use custom slots.
+	# Default: 0
+	# Range: -1 ~ 1000
+	particle_tpa_start_id = 0
+	#Particle ID for TPA success.
+	# Default: 0
+	# Range: -1 ~ 1000
+	particle_tpa_success_id = 0
+	#Particle ID for TPA cancel.
+	# Default: 0
+	# Range: -1 ~ 1000
+	particle_tpa_cancel_id = 0
+	#Particle ID for home start.
+	# Default: 0
+	# Range: -1 ~ 1000
+	particle_home_start_id = 0
+	#Particle ID for home success.
+	# Default: 0
+	# Range: -1 ~ 1000
+	particle_home_success_id = 0
+	#Particle ID for home cancel.
+	# Default: 0
+	# Range: -1 ~ 1000
+	particle_home_cancel_id = 0
+	#Particle ID for spawn start.
+	# Default: 0
+	# Range: -1 ~ 1000
+	particle_spawn_start_id = 0
+	#Particle ID for spawn success.
+	# Default: 0
+	# Range: -1 ~ 1000
+	particle_spawn_success_id = 0
+	#Particle ID for spawn cancel.
+	# Default: 0
+	# Range: -1 ~ 1000
+	particle_spawn_cancel_id = 0
+	#Particle ID for back start.
+	# Default: 0
+	# Range: -1 ~ 1000
+	particle_back_start_id = 0
+	#Particle ID for back success.
+	# Default: 0
+	# Range: -1 ~ 1000
+	particle_back_success_id = 0
+	#Particle ID for back cancel.
+	# Default: 0
+	# Range: -1 ~ 1000
+	particle_back_cancel_id = 0
+	#Particle ID for RTP start.
+	# Default: 0
+	# Range: -1 ~ 1000
+	particle_rtp_start_id = 0
+	#Particle ID for RTP success.
+	# Default: 0
+	# Range: -1 ~ 1000
+	particle_rtp_success_id = 0
+	#Particle ID for RTP cancel.
+	# Default: 0
+	# Range: -1 ~ 1000
+	particle_rtp_cancel_id = 0
+	#Particle ID for death point start.
+	# Default: 0
+	# Range: -1 ~ 1000
+	particle_death_point_start_id = 0
+	#Particle ID for death point success.
+	# Default: 0
+	# Range: -1 ~ 1000
+	particle_death_point_success_id = 0
+	#Particle ID for death point cancel.
+	# Default: 0
+	# Range: -1 ~ 1000
+	particle_death_point_cancel_id = 0
+	#Particle ID for warp start.
+	# Default: 0
+	# Range: -1 ~ 1000
+	particle_warp_start_id = 0
+	#Particle ID for warp success.
+	# Default: 0
+	# Range: -1 ~ 1000
+	particle_warp_success_id = 0
+	#Particle ID for warp cancel.
+	# Default: 0
+	# Range: -1 ~ 1000
+	particle_warp_cancel_id = 0

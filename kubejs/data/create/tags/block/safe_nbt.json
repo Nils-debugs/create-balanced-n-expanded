@@ -1,0 +1,76 @@
+{
+ "values": [
+  {
+   "id": "cbc_at:cast_iron_twin_autocannon_barrel",
+   "required": false
+  },
+  {
+   "id": "cbc_at:bronze_twin_autocannon_barrel",
+   "required": false
+  },
+  {
+   "id": "cbc_at:steel_twin_autocannon_barrel",
+   "required": false
+  },
+  {
+   "id": "cbc_at:cast_iron_twin_autocannon_recoil_spring",
+   "required": false
+  },
+  {
+   "id": "cbc_at:bronze_twin_autocannon_recoil_spring",
+   "required": false
+  },
+  {
+   "id": "cbc_at:steel_twin_autocannon_recoil_spring",
+   "required": false
+  },
+  {
+   "id": "cbc_at:cast_iron_twin_autocannon_breech",
+   "required": false
+  },
+  {
+   "id": "cbc_at:bronze_twin_autocannon_breech",
+   "required": false
+  },
+  {
+   "id": "cbc_at:steel_twin_autocannon_breech",
+   "required": false
+  },
+  {
+   "id": "cbc_at:cast_iron_vert_twin_autocannon_barrel",
+   "required": false
+  },
+  {
+   "id": "cbc_at:bronze_vert_twin_autocannon_barrel",
+   "required": false
+  },
+  {
+   "id": "cbc_at:steel_vert_twin_autocannon_barrel",
+   "required": false
+  },
+  {
+   "id": "cbc_at:cast_iron_vert_twin_autocannon_recoil_spring",
+   "required": false
+  },
+  {
+   "id": "cbc_at:bronze_vert_twin_autocannon_recoil_spring",
+   "required": false
+  },
+  {
+   "id": "cbc_at:steel_vert_twin_autocannon_recoil_spring",
+   "required": false
+  },
+  {
+   "id": "cbc_at:cast_iron_vert_twin_autocannon_breech",
+   "required": false
+  },
+  {
+   "id": "cbc_at:bronze_vert_twin_autocannon_breech",
+   "required": false
+  },
+  {
+   "id": "cbc_at:steel_vert_twin_autocannon_breech",
+   "required": false
+  }
+ ]
+}

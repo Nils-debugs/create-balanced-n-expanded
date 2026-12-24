@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "rocketnautics_addon:mars_frostlands",
+      "required": false
+    },
+    {
+      "id": "rocketnautics_addon:mars_plains",
+      "required": false
+    },
+    {
+      "id": "rocketnautics_addon:mars_underground_caves",
+      "required": false
+    }
+  ]
+}

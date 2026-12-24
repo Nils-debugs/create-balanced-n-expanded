@@ -1,0 +1,117 @@
+{
+	id: "4A05000000000000"
+	group: "4A00000000000001"
+	order_index: 6
+	filename: "05_aeronautics"
+	icon: { id: "simulated:physics_assembler" }
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{ id: "4A05010000000001", x: 0.00d, y: 6.20d, shape: "hexagon", size: 2.50d, dependencies: ["4A0B010000000005", "4A04010000000008", "4A04010000000011"]
+			tasks: [{ id: "4A05020000000101", type: "item", item: { id: "simulated:physics_assembler", count: 1 } }]
+			rewards: [] }
+		{ id: "4A05010000000002", x: 13.48d, y: 0.00d, dependencies: ["4A0501000000002B"]
+			tasks: [{ id: "4A05020000000201", type: "item", item: { id: "create:super_glue", count: 1 } }]
+			rewards: [] }
+		{ id: "4A05010000000003", x: 13.48d, y: 1.95d, shape: "circle", size: 1.75d, dependencies: ["4A0501000000002A"]
+			tasks: [{ id: "4A05020000000301", type: "item", item: { id: "aeronautics:white_envelope", count: 1 }, count: 16L }]
+			rewards: [] }
+		{ id: "4A05010000000004", x: 19.95d, y: 1.95d, dependencies: ["4A0501000000002C"]
+			tasks: [{ id: "4A05020000000401", type: "item", item: { id: "aeronautics:adjustable_burner", count: 1 } }]
+			rewards: [] }
+		{ id: "4A05010000000005", x: 7.17d, y: 4.08d, shape: "circle", size: 1.75d, dependencies: ["4A05010000000001"]
+			tasks: [{ id: "4A05020000000501", type: "item", item: { id: "simulated:steering_wheel", count: 1 } }]
+			rewards: [] }
+		{ id: "4A05010000000006", x: 13.48d, y: 8.50d, dependencies: ["4A05010000000028"]
+			tasks: [{ id: "4A05020000000601", type: "item", item: { id: "aeronautics:propeller_bearing", count: 1 } }]
+			rewards: [] }
+		{ id: "4A05010000000007", x: 16.52d, y: 8.50d, shape: "circle", size: 1.75d, dependencies: ["4A05010000000006"]
+			tasks: [{ id: "4A05020000000701", type: "item", item: { id: "aeronautics:andesite_propeller", count: 1 }, count: 2L }]
+			rewards: [] }
+		{ id: "4A05010000000008", x: 13.48d, y: 6.20d, shape: "circle", size: 1.75d, dependencies: ["4A05010000000028"]
+			tasks: [{ id: "4A05020000000801", type: "item", item: { id: "simulated:gyroscopic_mechanism", count: 1 } }]
+			rewards: [] }
+		{ id: "4A05010000000009", x: 19.95d, y: 8.50d, optional: true, dep_line_visibility: { "4A05010000000008": false }, dependencies: ["4A05010000000007", "4A05010000000008"]
+			tasks: [{ id: "4A05020000000901", type: "item", item: { id: "aeronautics:smart_propeller", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0501000000000A", x: 13.48d, y: 4.08d, optional: true, dependencies: ["4A05010000000005"]
+			tasks: [{ id: "4A05020000000A01", type: "item", item: { id: "simulated:navigation_table", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0501000000000B", x: 19.95d, y: 6.20d, shape: "hexagon", size: 2.50d, dependencies: ["4A05010000000029"]
+			tasks: [{ id: "4A05020000000B01", type: "item", item: { id: "simulated:engine_assembly", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0501000000000C", x: 23.37d, y: 1.95d, shape: "hexagon", size: 1.75d, icon: { id: "simulated:physics_assembler", count: 1 }, dep_line_visibility: { "4A05010000000005": false, "4A05010000000007": false, "4A05010000000002": false }, dependencies: ["4A05010000000004", "4A05010000000005", "4A05010000000007", "4A0501000000000B", "4A05010000000002"]
+			tasks: [{ id: "4A05020000000C01", type: "checkmark", icon: { id: "simulated:physics_assembler", count: 1 } }]
+			rewards: [{ id: "4A05040000000C01", type: "item", item: { id: "minecraft:cake", count: 1 } }, { id: "4A05040000000C02", type: "item", item: { id: "aeronautics:aviators_goggles", count: 1 } }] }
+		{ id: "4A0501000000000D", x: 26.05d, y: 1.95d, optional: true, icon: { id: "minecraft:spyglass", count: 1 }, dependencies: ["4A0501000000000C"]
+			tasks: [{ id: "4A05020000000D01", type: "checkmark", icon: { id: "minecraft:spyglass", count: 1 } }]
+			rewards: [] }
+		{ id: "4A05010000000014", x: 7.17d, y: 17.80d, shape: "gear", icon: { id: "minecraft:andesite", count: 1 }, dependencies: ["4A05010000000001"]
+			tasks: [{ id: "4A05020000001401", type: "checkmark", icon: { id: "minecraft:andesite", count: 1 } }]
+			rewards: [] }
+		{ id: "4A05010000000015", x: 13.48d, y: 13.15d, optional: true, dependencies: ["4A05010000000014"]
+			tasks: [{ id: "4A05020000001501", type: "item", item: { id: "create_flight_control:control_unit", count: 1 } }]
+			rewards: [] }
+		{ id: "4A05010000000016", x: 13.48d, y: 17.80d, optional: true, dependencies: ["4A05010000000014"]
+			tasks: [{ id: "4A05020000001601", type: "item", item: { id: "aeroworks:control_desk", count: 1 } }]
+			rewards: [] }
+		{ id: "4A05010000000017", x: 13.48d, y: 14.70d, optional: true, dependencies: ["4A05010000000014"]
+			tasks: [{ id: "4A05020000001701", type: "item", item: { id: "compactflap:compact_flap_bearing", count: 1 } }]
+			rewards: [] }
+		{ id: "4A05010000000019", x: 13.48d, y: 16.25d, optional: true, dependencies: ["4A05010000000014"]
+			tasks: [{ id: "4A05020000001901", type: "item", item: { id: "tracks:track_mount", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0501000000001A", x: 13.48d, y: 22.45d, optional: true, dependencies: ["4A05010000000014"]
+			tasks: [{ id: "4A05020000001A01", type: "item", item: { id: "let_it_walk:klaxium_ingot", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0501000000001B", x: 13.48d, y: 19.35d, optional: true, dependencies: ["4A05010000000014", "4A0B010000000005"]
+			tasks: [{ id: "4A05020000001B01", type: "item", item: { id: "createpropulsion:thruster", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0501000000001C", x: 13.48d, y: 24.00d, optional: true, dependencies: ["4A05010000000014"]
+			tasks: [{ id: "4A05020000001C01", type: "item", item: { id: "aeronautics:mounted_potato_cannon", count: 1 } }]
+			rewards: [] }
+		{ id: "4A05010000000064", x: 13.48d, y: 10.05d, dependencies: ["4A05010000000014"]
+			tasks: [{ id: "4A05020000006401", type: "item", item: { id: "createpropulsion:platinum_sheet", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0501000000006C", x: 13.48d, y: 20.90d, dependencies: ["4A05010000000014"]
+			tasks: [{ id: "4A05020000006C01", type: "item", item: { id: "createpropulsion:solid_burner", count: 1 } }]
+			rewards: [] }
+		{ id: "4A05010000000070", x: 13.48d, y: 11.60d, dependencies: ["4A05010000000014"]
+			tasks: [{ id: "4A05020000007001", type: "item", item: { id: "createpropulsion:copycat_wing", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0501000000007C", x: 16.52d, y: 4.08d, optional: true, dep_line_visibility: { "4A05010000000015": false }, dependencies: ["4A0501000000000A", "4A05010000000015"]
+			tasks: [{ id: "4A05020000007C01", type: "item", item: { id: "create_flight_control:navigation_terminal", count: 1 } }]
+			rewards: [] }
+		{ id: "4A05010000000087", x: 16.52d, y: 17.80d, optional: true, dep_line_visibility: { "4A05010000000064": false }, dependencies: ["4A05010000000016", "4A05010000000064"]
+			tasks: [{ id: "4A05020000008701", type: "item", item: { id: "createpropulsion:lidar", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0501000000008D", x: 7.17d, y: 7.95d, optional: true, dependencies: ["4A05010000000001"]
+			tasks: [{ id: "4A05020000008D01", type: "item", item: { id: "simulated:contraption_diagram", count: 1 } }]
+			rewards: [] }
+		{ id: "4A050100000000DB", x: 23.37d, y: 6.20d, optional: true, dependencies: ["4A0501000000000B"]
+			tasks: [{ id: "4A0502000000DB01", type: "item", item: { id: "create_sa:copper_jetpack_chestplate", count: 1 } }]
+			rewards: [] }
+		{ id: "4A050100000000DC", x: 23.37d, y: 7.75d, optional: true, dependencies: ["4A0501000000000B"]
+			tasks: [{ id: "4A0502000000DC01", type: "item", item: { id: "create_sa:andesite_jetpack_chestplate", count: 1 } }]
+			rewards: [] }
+		{ id: "4A05010000000028", x: 7.17d, y: 6.20d, shape: "diamond", size: 1.40d, dependencies: ["4A05010000000001"]
+			tasks: [{ id: "4A05020000002801", type: "item", item: { id: "minecraft:raw_iron", count: 1 }, count: 32L }]
+			rewards: [] }
+		{ id: "4A05010000000029", x: 16.52d, y: 6.20d, shape: "diamond", size: 1.40d, dependencies: ["4A05010000000008"]
+			tasks: [{ id: "4A05020000002901", type: "item", item: { id: "minecraft:raw_copper", count: 1 }, count: 32L }, { id: "4A05020000002902", type: "item", item: { id: "create:raw_zinc", count: 1 }, count: 16L }]
+			rewards: [] }
+		{ id: "4A0501000000002A", x: 7.17d, y: 1.95d, shape: "diamond", size: 1.40d, dependencies: ["4A05010000000001"]
+			tasks: [{ id: "4A05020000002A01", type: "item", item: { id: "minecraft:white_wool", count: 1 }, count: 6L }]
+			rewards: [] }
+		{ id: "4A0501000000002B", x: 7.17d, y: 0.00d, shape: "diamond", size: 1.40d, dependencies: ["4A05010000000001"]
+			tasks: [{ id: "4A05020000002B01", type: "item", item: { id: "minecraft:slime_ball", count: 1 }, count: 2L }]
+			rewards: [] }
+		{ id: "4A0501000000002C", x: 16.52d, y: 1.95d, shape: "diamond", size: 1.40d, dependencies: ["4A05010000000003"]
+			tasks: [{ id: "4A05020000002C01", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 9L }]
+			rewards: [] }
+	]
+	quest_links: [
+
+	]
+	images: [ ]
+}

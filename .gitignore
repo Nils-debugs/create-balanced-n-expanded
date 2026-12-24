@@ -1,0 +1,3 @@
+# A running server writes its world, logs, player lists and keys into this folder. None of that belongs in git.
+# A new file of the pack goes in with "git add -f".
+*

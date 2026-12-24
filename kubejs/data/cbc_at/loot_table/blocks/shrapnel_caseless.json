@@ -1,0 +1,29 @@
+{
+ "type": "minecraft:block",
+ "pools": [
+  {
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "functions": [
+      {
+       "function": "minecraft:copy_name",
+       "source": "block_entity"
+      },
+      {
+       "function": "minecraft:copy_components",
+       "source": "block_entity",
+       "include": [
+        "createbigcannons:tracer",
+        "createbigcannons:fuze"
+       ]
+      }
+     ],
+     "name": "cbc_at:shrapnel_caseless"
+    }
+   ],
+   "rolls": 1.0
+  }
+ ]
+}

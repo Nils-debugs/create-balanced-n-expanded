@@ -1,0 +1,25 @@
+# Memory of the server. Set both numbers to the same value.
+# 8 GB machine: 5G, 12 GB: 8G, 16 GB: 13G. The rest is for Java itself, the ships and the system.
+-Xms8G
+-Xmx8G
+
+# Short breaks for cleaning up memory
+-XX:+UseG1GC
+-XX:MaxGCPauseMillis=40
+-XX:+UnlockExperimentalVMOptions
+-XX:G1NewSizePercent=25
+-XX:G1MaxNewSizePercent=40
+-XX:G1HeapRegionSize=8M
+-XX:G1ReservePercent=15
+-XX:InitiatingHeapOccupancyPercent=25
+-XX:G1MixedGCCountTarget=4
+-XX:SurvivorRatio=32
+-XX:MaxTenuringThreshold=1
+-XX:+ParallelRefProcEnabled
+-XX:+UseStringDeduplication
+-XX:MetaspaceSize=384M
+-XX:MaxDirectMemorySize=512M
+-XX:+AlwaysPreTouch
+-XX:+DisableExplicitGC
+-XX:+PerfDisableSharedMem
+--add-modules=jdk.incubator.vector

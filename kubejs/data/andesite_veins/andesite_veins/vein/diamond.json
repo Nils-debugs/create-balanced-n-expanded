@@ -1,0 +1,59 @@
+{
+  "shape": "pipe",
+  "rarity": 180,
+  "density": 0.15,
+  "depth": {
+    "min": 50,
+    "max": 110
+  },
+  "salt": -269875099170382780,
+  "dimensions": [
+    "minecraft:overworld"
+  ],
+  "sizes": [
+    {
+      "weight": 85,
+      "min": 60,
+      "max": 400
+    },
+    {
+      "weight": 10,
+      "min": 400,
+      "max": 800
+    },
+    {
+      "weight": 4,
+      "min": 800,
+      "max": 1400
+    },
+    {
+      "weight": 1,
+      "min": 1400,
+      "max": 2000
+    }
+  ],
+  "blocks": [
+    {
+      "replace": [
+        "#andesite_veins:overworld_stone"
+      ],
+      "with": [
+        {
+          "block": "minecraft:diamond_ore",
+          "weight": 10000
+        }
+      ]
+    },
+    {
+      "replace": [
+        "#andesite_veins:overworld_deepslate"
+      ],
+      "with": [
+        {
+          "block": "minecraft:deepslate_diamond_ore",
+          "weight": 10000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+	id: "4A07000000000000"
+	group: "4A00000000000001"
+	order_index: 7
+	filename: "07_petrochemical"
+	icon: { id: "tfmg:pumpjack_crank" }
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{ id: "4A07010000000001", x: 5.20d, y: 8.15d, dependencies: ["4A07010000000029"]
+			tasks: [{ id: "4A07020000000101", type: "item", item: { id: "tfmg:cast_iron_ingot", count: 1 }, count: 9L }]
+			rewards: [] }
+		{ id: "4A07010000000002", x: 2.70d, y: 9.90d, dependencies: ["4A07010000000028"]
+			tasks: [{ id: "4A07020000000201", type: "item", item: { id: "create:industrial_iron_block", count: 1 } }]
+			rewards: [] }
+		{ id: "4A07010000000003", x: 8.25d, y: 8.15d, shape: "hexagon", size: 2.50d, dep_line_visibility: { "4A07010000000002": false }, dependencies: ["4A07010000000001", "4A07010000000002", "4A05010000000001", "4A0501000000000B"]
+			tasks: [{ id: "4A07020000000301", type: "item", item: { id: "tfmg:coke_oven", count: 1 } }]
+			rewards: [{ id: "4A07040000000301", type: "item", item: { id: "tfmg:coal_coke", count: 16 } }] }
+		{ id: "4A07010000000004", x: 15.00d, y: 8.15d, dependencies: ["4A07010000000003"]
+			tasks: [{ id: "4A07020000000401", type: "item", item: { id: "tfmg:creosote_bucket", count: 1 } }]
+			rewards: [] }
+		{ id: "4A07010000000005", x: 17.50d, y: 8.15d, dependencies: ["4A07010000000004"]
+			tasks: [{ id: "4A07020000000501", type: "item", item: { id: "tfmg:hardened_planks", count: 1 }, count: 8L }]
+			rewards: [] }
+		{ id: "4A07010000000006", x: 20.17d, y: 8.15d, dependencies: ["4A07010000000005"]
+			tasks: [{ id: "4A07020000000601", type: "item", item: { id: "tfmg:steel_casing", count: 1 }, count: 4L }]
+			rewards: [] }
+		{ id: "4A07010000000007", x: 23.05d, y: 8.15d, dependencies: ["4A07010000000006"]
+			tasks: [{ id: "4A07020000000701", type: "item", item: { id: "tfmg:heavy_machinery_casing", count: 1 }, count: 4L }]
+			rewards: [] }
+		{ id: "4A07010000000008", x: 15.00d, y: 3.30d, shape: "diamond", size: 1.40d, dependencies: ["4A07010000000003"]
+			tasks: [{ id: "4A07020000000801", type: "item", item: { id: "tfmg:fireclay_ball", count: 1 }, count: 32L }]
+			rewards: [] }
+		{ id: "4A07010000000009", x: 17.50d, y: 3.30d, dependencies: ["4A07010000000008"]
+			tasks: [{ id: "4A07020000000901", type: "item", item: { id: "tfmg:fireproof_bricks", count: 1 }, count: 8L }]
+			rewards: [] }
+		{ id: "4A0701000000000A", x: 8.25d, y: 10.45d, dependencies: ["4A07010000000001"]
+			tasks: [{ id: "4A07020000000A01", type: "item", item: { id: "tfmg:cast_iron_pipe", count: 1 }, count: 8L }]
+			rewards: [] }
+		{ id: "4A0701000000000B", x: 20.17d, y: 3.30d, shape: "circle", size: 1.75d, dep_line_visibility: { "4A0701000000000A": false }, dependencies: ["4A07010000000009", "4A0701000000000A"]
+			tasks: [{ id: "4A07020000000B01", type: "item", item: { id: "tfmg:blast_furnace_output", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0701000000000C", x: 17.50d, y: 11.45d, dependencies: ["4A0701000000002A"]
+			tasks: [{ id: "4A07020000000C01", type: "item", item: { id: "tfmg:lead_ingot", count: 1 }, count: 8L }]
+			rewards: [] }
+		{ id: "4A0701000000000D", x: 17.50d, y: 13.40d, dependencies: ["4A0701000000002B"]
+			tasks: [{ id: "4A07020000000D01", type: "item", item: { id: "tfmg:nickel_ingot", count: 1 }, count: 8L }]
+			rewards: [] }
+		{ id: "4A0701000000000E", x: 25.55d, y: 8.15d, dependencies: ["4A07010000000007"]
+			tasks: [{ id: "4A07020000000E01", type: "item", item: { id: "tfmg:heavy_plate", count: 1 }, count: 4L }]
+			rewards: [] }
+		{ id: "4A0701000000000F", x: 15.00d, y: 0.00d, dependencies: ["4A07010000000003"]
+			tasks: [{ id: "4A07020000000F01", type: "item", item: { id: "tfmg:steel_cogwheel", count: 1 }, count: 4L }, { id: "4A07020000000F02", type: "item", item: { id: "tfmg:large_steel_cogwheel", count: 1 }, count: 2L }]
+			rewards: [] }
+		{ id: "4A07010000000010", x: 15.00d, y: 1.55d, dependencies: ["4A07010000000003"]
+			tasks: [{ id: "4A07020000001001", type: "item", item: { id: "tfmg:screw", count: 1 }, count: 8L }, { id: "4A07020000001002", type: "item", item: { id: "tfmg:screwdriver", count: 1 } }]
+			rewards: [] }
+		{ id: "4A07010000000011", x: 28.23d, y: 8.15d, shape: "circle", size: 1.75d, dep_line_visibility: { "4A0701000000000F": false, "4A07010000000010": false, "4A0701000000000C": false, "4A0701000000000D": false }, dependencies: ["4A0701000000000E", "4A0701000000000F", "4A07010000000010", "4A0701000000000C", "4A0701000000000D"]
+			tasks: [{ id: "4A07020000001101", type: "item", item: { id: "tfmg:steel_mechanism", count: 1 }, count: 4L }]
+			rewards: [] }
+		{ id: "4A07010000000012", x: 28.23d, y: 4.85d, dependencies: ["4A0701000000000E"]
+			tasks: [{ id: "4A07020000001201", type: "item", item: { id: "tfmg:steel_fluid_tank", count: 1 }, count: 2L }]
+			rewards: [] }
+		{ id: "4A07010000000013", x: 33.60d, y: 8.15d, dep_line_visibility: { "4A07010000000007": false }, dependencies: ["4A07010000000007", "4A0701000000002F"]
+			tasks: [{ id: "4A07020000001301", type: "item", item: { id: "tfmg:surface_scanner", count: 1 } }]
+			rewards: [] }
+		{ id: "4A07010000000014", x: 36.28d, y: 8.15d, shape: "circle", size: 1.75d, dep_line_visibility: { "4A07010000000012": false }, dependencies: ["4A07010000000013", "4A07010000000012"]
+			tasks: [{ id: "4A07020000001401", type: "item", item: { id: "tfmg:pumpjack_base", count: 1 } }, { id: "4A07020000001402", type: "item", item: { id: "tfmg:pumpjack_crank", count: 1 } }, { id: "4A07020000001403", type: "item", item: { id: "tfmg:pumpjack_hammer", count: 1 } }, { id: "4A07020000001404", type: "item", item: { id: "tfmg:pumpjack_hammer_connector", count: 1 } }, { id: "4A07020000001405", type: "item", item: { id: "tfmg:pumpjack_hammer_head", count: 1 } }]
+			rewards: [] }
+		{ id: "4A07010000000015", x: 39.32d, y: 8.15d, shape: "circle", size: 1.75d, dependencies: ["4A07010000000014", "4A05010000000008"]
+			tasks: [{ id: "4A07020000001501", type: "item", item: { id: "tfmg:steel_distillation_controller", count: 1 } }, { id: "4A07020000001502", type: "item", item: { id: "tfmg:steel_distillation_output", count: 1 }, count: 6L }]
+			rewards: [] }
+		{ id: "4A07010000000016", x: 42.37d, y: 10.08d, shape: "circle", size: 1.75d, dependencies: ["4A07010000000015"]
+			tasks: [{ id: "4A07020000001601", type: "item", item: { id: "tfmg:kerosene_bucket", count: 1 } }]
+			rewards: [] }
+		{ id: "4A07010000000017", x: 42.37d, y: 5.05d, optional: true, dependencies: ["4A07010000000015"]
+			tasks: [{ id: "4A07020000001701", type: "item", item: { id: "tfmg:gasoline_bucket", count: 1 } }]
+			rewards: [] }
+		{ id: "4A07010000000018", x: 42.37d, y: 8.15d, dep_line_visibility: { "4A0701000000001A": false }, dependencies: ["4A07010000000015", "4A0701000000001A"]
+			tasks: [{ id: "4A07020000001801", type: "item", item: { id: "tfmg:plastic_sheet", count: 1 }, count: 4L }]
+			rewards: [] }
+		{ id: "4A07010000000019", x: 47.75d, y: 8.15d, dep_line_visibility: { "4A07010000000086": false, "4A0701000000001C": false }, dependencies: ["4A0701000000002E", "4A07010000000086", "4A0701000000008A", "4A0701000000001C"]
+			tasks: [{ id: "4A07020000001901", type: "item", item: { id: "tfmg:circuit_board", count: 1 }, count: 2L }]
+			rewards: [] }
+		{ id: "4A0701000000001A", x: 31.10d, y: 4.85d, dep_line_visibility: { "4A0701000000000D": false }, dependencies: ["4A07010000000012", "4A0701000000000D"]
+			tasks: [{ id: "4A07020000001A01", type: "item", item: { id: "tfmg:steel_chemical_vat", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0701000000001B", x: 25.55d, y: 1.55d, dependencies: ["4A0701000000002C"]
+			tasks: [{ id: "4A07020000001B01", type: "item", item: { id: "tfmg:bauxite_powder", count: 1 }, count: 8L }]
+			rewards: [] }
+		{ id: "4A0701000000001C", x: 33.60d, y: 4.85d, dep_line_visibility: { "4A0701000000001B": false }, dependencies: ["4A0701000000001A", "4A0701000000001B"]
+			tasks: [{ id: "4A07020000001C01", type: "item", item: { id: "tfmg:aluminum_ingot", count: 1 }, count: 4L }]
+			rewards: [] }
+		{ id: "4A0701000000001D", x: 25.55d, y: 5.05d, dependencies: ["4A0701000000002D"]
+			tasks: [{ id: "4A07020000001D01", type: "item", item: { id: "tfmg:lithium_ingot", count: 1 }, count: 4L }]
+			rewards: [] }
+		{ id: "4A0701000000001E", x: 25.55d, y: 6.60d, dependencies: ["4A07010000000007"]
+			tasks: [{ id: "4A07020000001E01", type: "item", item: { id: "tfmg:air_intake", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0701000000001F", x: 31.10d, y: 6.40d, optional: true, dep_line_visibility: { "4A07010000000077": false, "4A0701000000007A": false }, dependencies: ["4A07010000000011", "4A07010000000077", "4A0701000000007A"]
+			tasks: [{ id: "4A07020000001F01", type: "item", item: { id: "tfmg:electric_motor", count: 1 } }]
+			rewards: [] }
+		{ id: "4A07010000000020", x: 31.10d, y: 9.90d, optional: true, dependencies: ["4A07010000000011", "4A0B010000000011"]
+			tasks: [{ id: "4A07020000002001", type: "item", item: { id: "computercraft:turtle_normal", count: 1 } }]
+			rewards: [] }
+		{ id: "4A07010000000021", x: 39.32d, y: 4.85d, optional: true, dep_line_visibility: { "4A0701000000000F": false }, dependencies: ["4A0701000000000F", "4A0701000000009C"]
+			tasks: [{ id: "4A07020000002101", type: "item", item: { id: "tfmg:electricians_wrench", count: 1 } }]
+			rewards: [] }
+		{ id: "4A07010000000022", x: 50.30d, y: 8.15d, optional: true, dependencies: ["4A07010000000019"]
+			tasks: [{ id: "4A07020000002201", type: "item", item: { id: "tfmg:pipe_bomb", count: 1 } }, { id: "4A07020000002202", type: "item", item: { id: "tfmg:napalm_bomb", count: 1 } }]
+			rewards: [] }
+		{ id: "4A07010000000023", x: 50.30d, y: 9.70d, optional: true, dependencies: ["4A07010000000019"]
+			tasks: [{ id: "4A07020000002301", type: "item", item: { id: "tfmg:advanced_potato_cannon", count: 1 } }]
+			rewards: [] }
+		{ id: "4A07010000000024", x: 45.25d, y: 5.05d, optional: true, dep_line_visibility: { "4A07010000000011": false }, dependencies: ["4A07010000000011", "4A07010000000017"]
+			tasks: [{ id: "4A07020000002401", type: "item", item: { id: "tfmg:regular_engine", count: 1 } }]
+			rewards: [] }
+		{ id: "4A07010000000064", x: 15.00d, y: 9.70d, dependencies: ["4A07010000000003"]
+			tasks: [{ id: "4A07020000006401", type: "item", item: { id: "tfmg:coal_coke", count: 1 } }]
+			rewards: [] }
+		{ id: "4A070100000000A1", x: 20.17d, y: 11.45d, optional: true, dependencies: ["4A0701000000000C"]
+			tasks: [{ id: "4A0702000000A101", type: "item", item: { id: "tfmg:lead_pickaxe", count: 1 } }]
+			rewards: [] }
+		{ id: "4A070100000000A2", x: 33.60d, y: 3.30d, optional: true, dep_line_visibility: { "4A07010000000011": false }, dependencies: ["4A07010000000011", "4A0701000000006D"]
+			tasks: [{ id: "4A0702000000A201", type: "item", item: { id: "tfmg:quad_potato_cannon", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0701000000006D", x: 31.10d, y: 3.30d, dependencies: ["4A07010000000012"]
+			tasks: [{ id: "4A07020000006D01", type: "item", item: { id: "tfmg:steel_pipe", count: 1 } }]
+			rewards: [] }
+		{ id: "4A07010000000077", x: 20.17d, y: 6.60d, optional: true, dependencies: ["4A07010000000005"]
+			tasks: [{ id: "4A07020000007701", type: "item", item: { id: "tfmg:empty_spool", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0701000000007A", x: 25.55d, y: 3.30d, optional: true, dep_line_visibility: { "4A0701000000000D": false }, dependencies: ["4A0701000000000D", "4A07010000000086"]
+			tasks: [{ id: "4A07020000007A01", type: "item", item: { id: "tfmg:magnetic_alloy_ingot", count: 1 } }, { id: "4A07020000007A02", type: "item", item: { id: "tfmg:magnetic_alloy_sheet", count: 1 } }]
+			rewards: [] }
+		{ id: "4A07010000000086", x: 23.05d, y: 3.30d, dependencies: ["4A0701000000000B"]
+			tasks: [{ id: "4A07020000008601", type: "item", item: { id: "tfmg:silicon_ingot", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0701000000008A", x: 45.25d, y: 9.90d, dependencies: ["4A07010000000018"]
+			tasks: [{ id: "4A07020000008A01", type: "item", item: { id: "tfmg:empty_circuit_board", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0701000000008E", x: 47.75d, y: 6.60d, optional: true, dep_line_visibility: { "4A0701000000009C": false }, dependencies: ["4A07010000000024", "4A0701000000009C"]
+			tasks: [{ id: "4A07020000008E01", type: "item", item: { id: "tfmg:engine_cylinder", count: 1 } }, { id: "4A07020000008E02", type: "item", item: { id: "tfmg:simple_engine_cylinder", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0701000000009C", x: 36.28d, y: 4.85d, dependencies: ["4A0701000000001C"]
+			tasks: [{ id: "4A07020000009C01", type: "item", item: { id: "tfmg:aluminum_sheet", count: 1 } }]
+			rewards: [] }
+		{ id: "4A07010000000074", x: 36.28d, y: 3.30d, optional: true, dependencies: ["4A0701000000001C"]
+			tasks: [{ id: "4A07020000007401", type: "item", item: { id: "tfmg:aluminum_fluid_tank", count: 1 } }]
+			rewards: [] }
+		{ id: "4A07010000000093", x: 47.75d, y: 5.05d, optional: true, dependencies: ["4A07010000000024"]
+			tasks: [{ id: "4A07020000009301", type: "item", item: { id: "tfmg:exhaust", count: 1 } }]
+			rewards: [] }
+		{ id: "4A070100000000A0", x: 20.17d, y: 13.40d, optional: true, dependencies: ["4A0701000000000D"]
+			tasks: [{ id: "4A0702000000A001", type: "item", item: { id: "tfmg:constantan_ingot", count: 1 } }, { id: "4A0702000000A002", type: "item", item: { id: "tfmg:constantan_wire", count: 1 } }]
+			rewards: [] }
+		{ id: "4A070100000000DC", x: 50.30d, y: 6.60d, optional: true, dependencies: ["4A07010000000019"]
+			tasks: [{ id: "4A0702000000DC01", type: "item", item: { id: "create_sa:brass_jetpack_chestplate", count: 1 } }]
+			rewards: [] }
+		{ id: "4A070100000000DD", x: 50.30d, y: 11.25d, optional: true, dependencies: ["4A07010000000019"]
+			tasks: [{ id: "4A0702000000DD01", type: "item", item: { id: "create_sa:curios_jetpack", count: 1 } }]
+			rewards: [] }
+		{ id: "4A07010000000028", x: 0.00d, y: 8.15d, shape: "diamond", size: 1.40d, dependencies: ["4A0501000000000C"]
+			tasks: [{ id: "4A07020000002801", type: "item", item: { id: "minecraft:raw_iron", count: 1 }, count: 64L }]
+			rewards: [] }
+		{ id: "4A07010000000029", x: 2.70d, y: 8.15d, shape: "diamond", size: 1.40d, dependencies: ["4A07010000000028"]
+			tasks: [{ id: "4A07020000002901", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 32L }]
+			rewards: [] }
+		{ id: "4A0701000000002A", x: 15.00d, y: 11.45d, shape: "diamond", size: 1.40d, dependencies: ["4A07010000000003"]
+			tasks: [{ id: "4A07020000002A01", type: "item", item: { id: "tfmg:raw_lead", count: 1 }, count: 8L }]
+			rewards: [] }
+		{ id: "4A0701000000002B", x: 15.00d, y: 13.40d, shape: "diamond", size: 1.40d, dependencies: ["4A07010000000003"]
+			tasks: [{ id: "4A07020000002B01", type: "item", item: { id: "tfmg:raw_nickel", count: 1 }, count: 8L }]
+			rewards: [] }
+		{ id: "4A0701000000002C", x: 23.05d, y: 1.55d, shape: "diamond", size: 1.40d, dependencies: ["4A0701000000000B"]
+			tasks: [{ id: "4A07020000002C01", type: "item", item: { id: "tfmg:bauxite", count: 1 }, count: 6L }]
+			rewards: [] }
+		{ id: "4A0701000000002D", x: 23.05d, y: 5.05d, shape: "diamond", size: 1.40d, dependencies: ["4A0701000000000B"]
+			tasks: [{ id: "4A07020000002D01", type: "item", item: { id: "tfmg:raw_lithium", count: 1 }, count: 4L }]
+			rewards: [] }
+		{ id: "4A0701000000002E", x: 45.25d, y: 8.15d, shape: "diamond", size: 1.40d, dependencies: ["4A07010000000018"]
+			tasks: [{ id: "4A07020000002E01", type: "item", item: { id: "tfmg:sulfur", count: 1 }, count: 30L }]
+			rewards: [] }
+		{ id: "4A0701000000002F", x: 31.10d, y: 8.15d, shape: "diamond", size: 1.40d, dependencies: ["4A07010000000011"]
+			tasks: [{ id: "4A07020000002F01", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 28L }, { id: "4A07020000002F02", type: "item", item: { id: "minecraft:amethyst_shard", count: 1 }, count: 14L }]
+			rewards: [] }
+	]
+	quest_links: [
+
+	]
+	images: [ ]
+}

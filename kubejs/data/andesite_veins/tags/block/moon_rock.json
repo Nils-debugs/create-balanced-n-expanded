@@ -1,0 +1,30 @@
+{
+  "values": [
+    {
+      "id": "rocketnautics:lunar_rock",
+      "required": false
+    },
+    {
+      "id": "rocketnautics:lunar_regolith",
+      "required": false
+    },
+    {
+      "id": "rocketnautics:lunar_loose_regolith",
+      "required": false
+    },
+    {
+      "id": "rocketnautics:lunar_fragmented_rock",
+      "required": false
+    },
+    {
+      "id": "rocketnautics:lunar_shattered_regolith",
+      "required": false
+    },
+    {
+      "id": "rocketnautics:lunar_aged_basalt",
+      "required": false
+    },
+    "minecraft:basalt",
+    "minecraft:smooth_basalt"
+  ]
+}

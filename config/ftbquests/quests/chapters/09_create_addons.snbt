@@ -1,0 +1,93 @@
+{
+	id: "4A09000000000000"
+	group: "4A00000000000002"
+	order_index: 10
+	filename: "09_create_addons"
+	icon: { id: "createdeco:andesite_catwalk" }
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{ id: "4A09010000000001", x: 0.00d, y: 9.30d, shape: "gear", size: 1.50d, icon: { id: "minecraft:andesite", count: 1 }, dependencies: ["4A03010000000008"]
+			tasks: [{ id: "4A09020000000101", type: "checkmark", icon: { id: "minecraft:andesite", count: 1 } }]
+			rewards: [] }
+		{ id: "4A09010000000002", x: 7.05d, y: 0.00d, optional: true, dependencies: ["4A09010000000001"]
+			tasks: [{ id: "4A09020000000201", type: "item", item: { id: "copycats:copycat_block", count: 1 } }]
+			rewards: [] }
+		{ id: "4A09010000000003", x: 7.05d, y: 1.55d, optional: true, dependencies: ["4A09010000000001"]
+			tasks: [{ id: "4A09020000000301", type: "item", item: { id: "createdeco:andesite_catwalk", count: 1 } }, { id: "4A09020000000302", type: "item", item: { id: "createdeco:industrial_iron_ingot", count: 1 } }]
+			rewards: [] }
+		{ id: "4A09010000000004", x: 7.05d, y: 3.10d, optional: true, dependencies: ["4A09010000000001"]
+			tasks: [{ id: "4A09020000000401", type: "item", item: { id: "create_connected:parallel_gearbox", count: 1 } }]
+			rewards: [] }
+		{ id: "4A09010000000005", x: 7.05d, y: 4.65d, optional: true, dependencies: ["4A09010000000001"]
+			tasks: [{ id: "4A09020000000501", type: "item", item: { id: "dndesires:hydraulic_press", count: 1 } }]
+			rewards: [] }
+		{ id: "4A09010000000006", x: 7.05d, y: 6.20d, optional: true, dependencies: ["4A09010000000001", "4A0401000000000C"]
+			tasks: [{ id: "4A09020000000601", type: "item", item: { id: "railways:handcar", count: 1 } }]
+			rewards: [] }
+		{ id: "4A09010000000007", x: 7.05d, y: 7.75d, optional: true, dependencies: ["4A09010000000001"]
+			tasks: [{ id: "4A09020000000701", type: "item", item: { id: "bits_n_bobs:chain_pulley", count: 1 } }]
+			rewards: [] }
+		{ id: "4A09010000000008", x: 7.05d, y: 10.85d, optional: true, dependencies: ["4A09010000000001"]
+			tasks: [{ id: "4A09020000000801", type: "item", item: { id: "create_submarine:ballast_tank", count: 1 } }, { id: "4A09020000000802", type: "item", item: { id: "create_submarine:submarine_propeller", count: 1 } }]
+			rewards: [] }
+		{ id: "4A09010000000009", x: 7.05d, y: 12.40d, optional: true, dependencies: ["4A09010000000001"]
+			tasks: [{ id: "4A09020000000901", type: "item", item: { id: "create_radar:radar_dish_block", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0901000000000A", x: 7.05d, y: 13.95d, optional: true, dependencies: ["4A09010000000001"]
+			tasks: [{ id: "4A09020000000A01", type: "item", item: { id: "create_enchantment_industry:mechanical_grindstone", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0901000000000B", x: 7.05d, y: 15.50d, optional: true, dependencies: ["4A09010000000001"]
+			tasks: [{ id: "4A09020000000B01", type: "item", item: { id: "create_dragons_plus:fluid_hatch", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0901000000000C", x: 7.05d, y: 9.30d, shape: "gear", icon: { id: "minecraft:andesite", count: 1 }, dependencies: ["4A09010000000001", "4A04010000000003"]
+			tasks: [{ id: "4A09020000000C01", type: "checkmark", icon: { id: "minecraft:andesite", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0901000000000D", x: 14.10d, y: 0.00d, optional: true, dependencies: ["4A0901000000000C"]
+			tasks: [{ id: "4A09020000000D01", type: "item", item: { id: "railways:track_monorail", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0901000000000E", x: 14.10d, y: 1.55d, optional: true, dependencies: ["4A0901000000000C"]
+			tasks: [{ id: "4A09020000000E01", type: "item", item: { id: "create_connected:kinetic_bridge", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0901000000000F", x: 14.10d, y: 3.10d, optional: true, dependencies: ["4A0901000000000C"]
+			tasks: [{ id: "4A09020000000F01", type: "item", item: { id: "dndesires:stirling_engine", count: 1 } }]
+			rewards: [] }
+		{ id: "4A09010000000010", x: 14.10d, y: 4.65d, optional: true, dependencies: ["4A0901000000000C"]
+			tasks: [{ id: "4A09020000001001", type: "item", item: { id: "bits_n_bobs:flywheel_bearing", count: 1 } }]
+			rewards: [] }
+		{ id: "4A09010000000011", x: 14.10d, y: 6.20d, optional: true, dependencies: ["4A0901000000000C"]
+			tasks: [{ id: "4A09020000001101", type: "item", item: { id: "createcobblestone:mechanical_generator", count: 1 } }]
+			rewards: [] }
+		{ id: "4A09010000000012", x: 14.10d, y: 7.75d, optional: true, dependencies: ["4A0901000000000C"]
+			tasks: [{ id: "4A09020000001201", type: "item", item: { id: "numismatics:vendor", count: 1 } }]
+			rewards: [] }
+		{ id: "4A09010000000014", x: 14.10d, y: 10.85d, optional: true, dependencies: ["4A0901000000000C"]
+			tasks: [{ id: "4A09020000001401", type: "item", item: { id: "create_mobile_packages:mobile_packager", count: 1 } }]
+			rewards: [] }
+		{ id: "4A09010000000015", x: 14.10d, y: 12.40d, optional: true, dependencies: ["4A0901000000000C"]
+			tasks: [{ id: "4A09020000001501", type: "item", item: { id: "create_tweaked_controllers:tweaked_linked_controller", count: 1 } }]
+			rewards: [] }
+		{ id: "4A09010000000016", x: 14.10d, y: 13.95d, optional: true, dependencies: ["4A0901000000000C"]
+			tasks: [{ id: "4A09020000001601", type: "item", item: { id: "create_enchantment_industry:blaze_enchanter", count: 1 } }]
+			rewards: [] }
+		{ id: "4A09010000000017", x: 14.10d, y: 9.30d, optional: true, dep_line_visibility: { "4A09010000000009": false }, dependencies: ["4A0901000000000C", "4A09010000000009"]
+			tasks: [{ id: "4A09020000001701", type: "item", item: { id: "create_radar:monitor", count: 1 } }, { id: "4A09020000001702", type: "item", item: { id: "create_radar:radar_bearing", count: 1 } }]
+			rewards: [] }
+		{ id: "4A09010000000018", x: 16.40d, y: 9.30d, optional: true, dependencies: ["4A09010000000017"]
+			tasks: [{ id: "4A09020000001801", type: "item", item: { id: "create_radar:fire_controller", count: 1 } }]
+			rewards: [] }
+		{ id: "4A09010000000019", x: 14.10d, y: 15.50d, optional: true, dep_line_visibility: { "4A09010000000008": false }, dependencies: ["4A0901000000000C", "4A09010000000008"]
+			tasks: [{ id: "4A09020000001901", type: "item", item: { id: "create_submarine:sonar", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0901000000001A", x: 14.10d, y: 17.05d, optional: true, dependencies: ["4A0901000000000C", "4A05010000000001"]
+			tasks: [{ id: "4A09020000001A01", type: "item", item: { id: "drivebywire:controller_hub", count: 1 } }, { id: "4A09020000001A02", type: "item", item: { id: "drivebywire:wire", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0901000000001E", x: 7.05d, y: 17.05d, optional: true, icon: { id: "simulated:physics_assembler", count: 1 }, dependencies: ["4A09010000000001", "4A05010000000001"]
+			tasks: [{ id: "4A09020000001E01", type: "checkmark", icon: { id: "simulated:physics_assembler", count: 1 } }]
+			rewards: [] }
+	]
+	quest_links: [
+
+	]
+	images: [ ]
+}

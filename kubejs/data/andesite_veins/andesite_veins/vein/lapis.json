@@ -1,0 +1,54 @@
+{
+  "shape": "pipe",
+  "rarity": 145,
+  "density": 0.27,
+  "depth": {
+    "min": 30,
+    "max": 90
+  },
+  "salt": 982538357080621781,
+  "dimensions": [
+    "minecraft:overworld"
+  ],
+  "sizes": [
+    {
+      "weight": 45,
+      "min": 500,
+      "max": 800
+    },
+    {
+      "weight": 45,
+      "min": 800,
+      "max": 1150
+    },
+    {
+      "weight": 10,
+      "min": 1150,
+      "max": 1250
+    }
+  ],
+  "blocks": [
+    {
+      "replace": [
+        "#andesite_veins:overworld_stone"
+      ],
+      "with": [
+        {
+          "block": "minecraft:lapis_ore",
+          "weight": 10000
+        }
+      ]
+    },
+    {
+      "replace": [
+        "#andesite_veins:overworld_deepslate"
+      ],
+      "with": [
+        {
+          "block": "minecraft:deepslate_lapis_ore",
+          "weight": 10000
+        }
+      ]
+    }
+  ]
+}

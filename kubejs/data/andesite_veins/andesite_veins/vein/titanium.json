@@ -1,0 +1,54 @@
+{
+  "shape": "cluster",
+  "rarity": 420,
+  "density": 0.15,
+  "depth": {
+    "min": 50,
+    "max": 110
+  },
+  "salt": -6512936864513058157,
+  "dimensions": [
+    "minecraft:overworld"
+  ],
+  "sizes": [
+    {
+      "weight": 1,
+      "min": 100,
+      "max": 400
+    }
+  ],
+  "blocks": [
+    {
+      "replace": [
+        "#andesite_veins:overworld_stone"
+      ],
+      "with": [
+        {
+          "block": "rocketnautics:titanium_ore",
+          "weight": 9700
+        },
+        {
+          "block": "rocketnautics:raw_titanium_block",
+          "weight": 300,
+          "counts_as": "rocketnautics:titanium_ore"
+        }
+      ]
+    },
+    {
+      "replace": [
+        "#andesite_veins:overworld_deepslate"
+      ],
+      "with": [
+        {
+          "block": "rocketnautics:deepslate_titanium_ore",
+          "weight": 9700
+        },
+        {
+          "block": "rocketnautics:raw_titanium_block",
+          "weight": 300,
+          "counts_as": "rocketnautics:titanium_ore"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "shape": "cluster",
+  "rarity": 71,
+  "density": 0.25,
+  "min_y": 10,
+  "max_y": 70,
+  "salt": -1468788184850638040,
+  "dimensions": [
+    "minecraft:the_nether"
+  ],
+  "sizes": [
+    {
+      "weight": 45,
+      "min": 200,
+      "max": 680
+    },
+    {
+      "weight": 45,
+      "min": 680,
+      "max": 1400
+    },
+    {
+      "weight": 10,
+      "min": 1400,
+      "max": 1700
+    }
+  ],
+  "blocks": [
+    {
+      "replace": [
+        "#andesite_veins:nether_rock"
+      ],
+      "with": [
+        {
+          "block": "createmetallurgy:wolframite_ore",
+          "weight": 9700
+        },
+        {
+          "block": "createmetallurgy:raw_wolframite_block",
+          "weight": 300,
+          "counts_as": "createmetallurgy:wolframite_ore"
+        }
+      ]
+    }
+  ],
+  "indicator": {
+    "blocks": [
+      {
+        "block": "minecraft:lilac",
+        "weight": 1
+      }
+    ],
+    "chance": 0.55,
+    "max_depth": 24,
+    "beds": 1,
+    "patch": "minecraft:coarse_dirt",
+    "ore_chance": 0.5,
+    "ores": 5
+  }
+}

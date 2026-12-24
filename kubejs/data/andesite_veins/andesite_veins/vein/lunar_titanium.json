@@ -1,0 +1,57 @@
+{
+  "shape": "cluster",
+  "rarity": 23,
+  "density": 0.3,
+  "depth": {
+    "min": 8,
+    "max": 60
+  },
+  "salt": 3061341610493703622,
+  "dimensions": [
+    "rocketnautics:moon"
+  ],
+  "sizes": [
+    {
+      "weight": 45,
+      "min": 640,
+      "max": 1960
+    },
+    {
+      "weight": 45,
+      "min": 1960,
+      "max": 3920
+    },
+    {
+      "weight": 10,
+      "min": 3920,
+      "max": 3980
+    }
+  ],
+  "blocks": [
+    {
+      "replace": [
+        "#andesite_veins:moon_rock"
+      ],
+      "with": [
+        {
+          "block": "rocketnautics:titanium_ore",
+          "weight": 7275
+        },
+        {
+          "block": "rocketnautics:raw_titanium_block",
+          "weight": 225,
+          "counts_as": "rocketnautics:titanium_ore"
+        },
+        {
+          "block": "create:zinc_ore",
+          "weight": 2425
+        },
+        {
+          "block": "create:raw_zinc_block",
+          "weight": 75,
+          "counts_as": "create:zinc_ore"
+        }
+      ]
+    }
+  ]
+}

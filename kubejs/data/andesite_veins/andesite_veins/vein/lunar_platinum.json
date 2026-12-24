@@ -1,0 +1,57 @@
+{
+  "shape": "cluster",
+  "rarity": 26,
+  "density": 0.3,
+  "depth": {
+    "min": 8,
+    "max": 60
+  },
+  "salt": -8342323599848530491,
+  "dimensions": [
+    "rocketnautics:moon"
+  ],
+  "sizes": [
+    {
+      "weight": 45,
+      "min": 410,
+      "max": 1300
+    },
+    {
+      "weight": 45,
+      "min": 1300,
+      "max": 2700
+    },
+    {
+      "weight": 10,
+      "min": 2700,
+      "max": 4100
+    }
+  ],
+  "blocks": [
+    {
+      "replace": [
+        "#andesite_veins:moon_rock"
+      ],
+      "with": [
+        {
+          "block": "createpropulsion:platinum_ore",
+          "weight": 7275
+        },
+        {
+          "block": "createpropulsion:raw_platinum_block",
+          "weight": 225,
+          "counts_as": "createpropulsion:platinum_ore"
+        },
+        {
+          "block": "minecraft:gold_ore",
+          "weight": 2425
+        },
+        {
+          "block": "minecraft:raw_gold_block",
+          "weight": 75,
+          "counts_as": "minecraft:gold_ore"
+        }
+      ]
+    }
+  ]
+}

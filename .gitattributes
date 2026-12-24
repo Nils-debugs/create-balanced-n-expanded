@@ -1,0 +1,6 @@
+# Every file stays byte for byte the same on every system
+* -text
+
+# Not needed in the download
+.gitattributes export-ignore
+.gitignore export-ignore

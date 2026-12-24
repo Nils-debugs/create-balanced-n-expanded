@@ -1,0 +1,47 @@
+{
+  "shape": "cluster",
+  "rarity": 36,
+  "density": 0.35,
+  "depth": {
+    "min": 8,
+    "max": 60
+  },
+  "salt": 2086635585887286982,
+  "dimensions": [
+    "rocketnautics_addon:mars"
+  ],
+  "sizes": [
+    {
+      "weight": 45,
+      "min": 490,
+      "max": 1600
+    },
+    {
+      "weight": 45,
+      "min": 1600,
+      "max": 3500
+    },
+    {
+      "weight": 10,
+      "min": 3500,
+      "max": 4800
+    }
+  ],
+  "blocks": [
+    {
+      "replace": [
+        "#andesite_veins:mars_rock"
+      ],
+      "with": [
+        {
+          "block": "rocketnautics_addon:mars_desh_ore",
+          "weight": 7500
+        },
+        {
+          "block": "rocketnautics_addon:mars_tridymite_ore",
+          "weight": 2500
+        }
+      ]
+    }
+  ]
+}
