@@ -22,14 +22,14 @@ This one file is all you need to play. It is small, because your launcher downlo
 
 1. Click the plus (**Create new instance**), then **Upload a modpack**, and choose the file.
 2. The app says that some files aren't published on Modrinth. That is true: two mods are my own, and a few come from CurseForge or GitHub. Click **Install anyway**.
-3. Open **Instance settings**, then **Java and memory**, and set **Memory allocation** to 8192 MB.
+3. Open **Instance settings**, then **Java and memory**. Click **Customize** and set **Memory allocation** to 8192 MB.
 4. Click **Play**.
 
 ### Prism Launcher
 
-1. Click **Add Instance**, then **Import**, and choose the file.
-2. Tick **I trust this modpack and wish to proceed regardless**. Prism asks because a few mods don't come from Modrinth.
-3. Click **Edit**, then **Settings**, then **Java**, and set **Maximum Memory Usage** to 8192 MiB.
+1. Click **Add Instance**, then **Import**. Choose the file with **Browse** and click **OK**.
+2. Tick **I trust this modpack and wish to proceed regardless** and click **OK**. Prism asks because a few mods don't come from Modrinth.
+3. Click **Edit**, then **Settings**, then **Java**. Tick **Memory** and set **Maximum Memory Usage** to 8192 MiB.
 4. Click **Launch**.
 
 ### CurseForge App
