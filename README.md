@@ -4,7 +4,7 @@
 
 # Create: Balanced & Expanded
 
-A tech modpack that bridges the gap between the usual Create pack and big tech packs like TerraFirmaGreg. Huge ore veins, a climb from age to age, ships with real physics and space travel, without the boring stuff.
+A tech modpack that bridges the gap between the usual Create pack and big tech packs like TerraFirmaGreg. Huge ore veins, a climb from age to age, ships with real physics and space travel, without the boring stuff. this modpack will continue to recieve updates and additions, maybe ill introduce multiblocks as the key way of producing materials (instead of having normal blocks, since right now theres a general surplus of all ores, of wich very little you re-invest, maybe adding multiblocks and making recipes harder will fix the issue.) right now expect bugs or maybe problems with your pc, try to contact me for problems.
 
 ## Download
 
