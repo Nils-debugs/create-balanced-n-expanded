@@ -1,7 +1,7 @@
 {
  "formatVersion": 1,
  "game": "minecraft",
- "versionId": "0.1",
+ "versionId": "0.2",
  "name": "Create: Balanced & Expanded",
  "summary": "Bridges the gap between the usual Create pack and big tech packs like TerraFirmaGreg: big ore veins, a progression from age to age, physics ships and space travel, on NeoForge 1.21.1.",
  "files": [
@@ -156,21 +156,6 @@
    "fileSize": 85738
   },
   {
-   "path": "mods/BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar",
-   "hashes": {
-    "sha1": "294ae397c011980623bf155f9dfce82bb81865a0",
-    "sha512": "1569d9ed5b619f99d61a7cf1b2d886b278df2905b3ce9324f8e7a17c5c960312ec681cc06f1ad96644bde2cdc60440d8be9952f0ee0f84f7937210f46fbb21d7"
-   },
-   "env": {
-    "client": "required",
-    "server": "required"
-   },
-   "downloads": [
-    "https://cdn.modrinth.com/data/HXF82T3G/versions/BtZKRp69/BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar"
-   ],
-   "fileSize": 22338156
-  },
-  {
    "path": "mods/bits_n_bobs-2.3.5.jar",
    "hashes": {
     "sha1": "50119ba6849f2b165ab692ab312dbe4867444ac0",
@@ -184,21 +169,6 @@
     "https://cdn.modrinth.com/data/T8bvmqVZ/versions/g9Lmjjc5/bits_n_bobs-2.3.5.jar"
    ],
    "fileSize": 2433531
-  },
-  {
-   "path": "mods/bonsaitrees4-4.0.9.jar",
-   "hashes": {
-    "sha1": "06926c7dc020fa89737c3f2e4a0a722e36b89c81",
-    "sha512": "cb95a64e481cb65683bde37ccfb2647f45e9a48b1a20b3fe85246ed5533aaba8e73b731db139de2dbbb65413ffd66ad4d36a01740122826c4d04d92f11c7ac1f"
-   },
-   "env": {
-    "client": "required",
-    "server": "required"
-   },
-   "downloads": [
-    "https://edge.forgecdn.net/files/7094/632/bonsaitrees4-4.0.9.jar"
-   ],
-   "fileSize": 3812146
   },
   {
    "path": "mods/c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar",
@@ -1131,21 +1101,6 @@
    "fileSize": 121559
   },
   {
-   "path": "mods/fffoodspoilageandpreservation-0.13.3+1.21.1-neoforge.jar",
-   "hashes": {
-    "sha1": "cb9bc46d57f4f1d2d590c353a8a8510533e6b062",
-    "sha512": "dcab9747bb8e910df35452b0bb8e2572faf7cf50e739d7f931e1058c632383e29bc765f1368da70979485f10437015b9ae7dff9ca068b2ab006582417cdbf911"
-   },
-   "env": {
-    "client": "required",
-    "server": "required"
-   },
-   "downloads": [
-    "https://cdn.modrinth.com/data/pJMBPwbX/versions/6pdnwpI2/fffoodspoilageandpreservation-0.13.3%2B1.21.1-neoforge.jar"
-   ],
-   "fileSize": 346693
-  },
-  {
    "path": "mods/forgified-fabric-api-0.116.14+2.3.0+1.21.1.jar",
    "hashes": {
     "sha1": "f03504497d29c72a4a7747515d7aa06bbc78c93d",
@@ -1234,21 +1189,6 @@
     "https://cdn.modrinth.com/data/8BmcQJ2H/versions/k7D9pAsm/geckolib-neoforge-1.21.1-4.9.6.jar"
    ],
    "fileSize": 639024
-  },
-  {
-   "path": "mods/GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
-   "hashes": {
-    "sha1": "e3d4bb80a06f619be989ab529d0cd4e33e076943",
-    "sha512": "7a009ed163d03536fdfaee7b37cb1ec3073204dffcb06a683369aa88da8dbc3780b0ac69d466bb32a3ad9394c97b698d0fda676e1b4dd4edfc50ac5aa2283c32"
-   },
-   "env": {
-    "client": "required",
-    "server": "required"
-   },
-   "downloads": [
-    "https://cdn.modrinth.com/data/s3dmwKy5/versions/S2TfWrZR/GlitchCore-neoforge-1.21.1-2.1.0.2.jar"
-   ],
-   "fileSize": 90717
   },
   {
    "path": "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
@@ -1986,21 +1926,6 @@
    "fileSize": 16172
   },
   {
-   "path": "mods/structurify-neoforge-2.0.43+mc1.21.1.jar",
-   "hashes": {
-    "sha1": "efd954533911c8a63f96cad82b96bcde47120ca2",
-    "sha512": "2a7ee8d9776c9d9557b0de931d9680e3b99b79b0648799f0314a97e2a10067e05fe0ae8a7059cb53a68e1786e057d2d37dcd6bbaaca6f688f22ebb31b057d2e5"
-   },
-   "env": {
-    "client": "required",
-    "server": "required"
-   },
-   "downloads": [
-    "https://cdn.modrinth.com/data/yz7AM2zx/versions/KDqZzIc2/structurify-neoforge-2.0.43%2Bmc1.21.1.jar"
-   ],
-   "fileSize": 530369
-  },
-  {
    "path": "mods/struts-1.3.1.jar",
    "hashes": {
     "sha1": "131663d29e0dd944e03299b35bda18aefacd1932",
@@ -2014,21 +1939,6 @@
     "https://cdn.modrinth.com/data/sHO3MhQx/versions/BOTN7zzN/struts-1.3.1.jar"
    ],
    "fileSize": 216678
-  },
-  {
-   "path": "mods/TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
-   "hashes": {
-    "sha1": "744394d979b422be560babf9df7a6800ede9ac5b",
-    "sha512": "9d4b2a1be5139c0fb2fad92ed21805b17d9e83b6ea48e637e018bb14063c1823a206390755dbfe8d025c20fd62ac11cdd84db53ddb956dabaeda01bff57bac50"
-   },
-   "env": {
-    "client": "required",
-    "server": "required"
-   },
-   "downloads": [
-    "https://cdn.modrinth.com/data/kkmrDlKT/versions/6e8GCrLb/TerraBlender-neoforge-1.21.1-4.1.0.8.jar"
-   ],
-   "fileSize": 120365
   },
   {
    "path": "mods/tfmg-1.21.1-1.3.3a-community.jar",
@@ -2164,21 +2074,6 @@
     "https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar"
    ],
    "fileSize": 1427078
-  },
-  {
-   "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
-   "hashes": {
-    "sha1": "fe270c9f6e0a8142cf316944087f5109cef08bbb",
-    "sha512": "583de19b927ce8050c2b7d5e60b75accc69e325e5aac85c27994c82a9dec2e4e078343fa1d4c3a10d4bd7e0e524e0b3b246a18cf03db01e363a1e6f865adcf48"
-   },
-   "env": {
-    "client": "required",
-    "server": "required"
-   },
-   "downloads": [
-    "https://cdn.modrinth.com/data/1eAoo2KR/versions/7TVdVtxF/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar"
-   ],
-   "fileSize": 1118651
   }
  ],
  "dependencies": {

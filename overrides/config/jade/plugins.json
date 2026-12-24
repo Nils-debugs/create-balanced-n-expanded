@@ -73,9 +73,6 @@
     "millstone": true,
     "enamel_basin": true
   },
-  "bonsaitrees4": {
-    "jade/bonsai_pot": true
-  },
   "jade": {
     "coordinates.rel": false,
     "registry_name.special": false,

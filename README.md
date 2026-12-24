@@ -14,7 +14,7 @@ This one file is all you need to play. It is small, because your launcher downlo
 
 | Minecraft | Mod loader | Mods | Pack version |
 |---|---|---|---|
-| 1.21.1 | NeoForge 21.1.266 | 149, [full list](MODS.md) | 0.1 |
+| 1.21.1 | NeoForge 21.1.266 | 142, [full list](MODS.md) | 0.2 |
 
 ## Install
 
@@ -46,7 +46,7 @@ It can't open this kind of file. Use one of the two launchers above, or install 
 ### If something goes wrong
 
 - **A download fails:** try again. Now and then a download server is busy.
-- **The first start seems stuck:** give it a few minutes. 149 mods take a while to load.
+- **The first start seems stuck:** give it a few minutes. 142 mods take a while to load.
 
 ## What is inside
 
@@ -56,7 +56,7 @@ It can't open this kind of file. Use one of the two launchers above, or install 
 
 ### Ages
 
-A quest book with 352 quests leads you through seven ages:
+A quest book with 351 quests leads you through seven ages:
 
 1. Stone
 2. Copper and Bronze
@@ -69,7 +69,7 @@ A quest book with 352 quests leads you through seven ages:
 ### Survival
 
 - **Ore veins:** ore comes in big, rare veins, the largest with many thousand blocks. Flowers above some of them and seven prospector's picks help you find one.
-- **Food:** food spoils, and there is a lot to cook.
+- **Food:** there is a lot to cook, from simple meals to drinks.
 - **World:** big mountains, many biomes, and buildings to find.
 
 ### Machines
@@ -135,7 +135,7 @@ My custom mods, configs, and scripts are licensed under the [MIT License](LICENS
 |---|---|
 | `overrides` | settings, scripts, quests and my two mods |
 | `custom-mods-src` | the source of my two mods |
-| `modrinth.index.json` | the download link and checksum of the 145 mods that your launcher fetches |
+| `modrinth.index.json` | the download link and checksum of the 138 mods that your launcher fetches |
 
 ## Credits
 

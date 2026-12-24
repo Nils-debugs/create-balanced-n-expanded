@@ -1,6 +1,6 @@
 # Mods
 
-All 149 mods of the pack, for Minecraft 1.21.1 and NeoForge 21.1.266. They belong to the people who made them. The file links lead to the exact versions I use.
+All 142 mods of the pack, for Minecraft 1.21.1 and NeoForge 21.1.266. They belong to the people who made them. The file links lead to the exact versions I use.
 
 ## My own mods
 
@@ -27,7 +27,6 @@ Your launcher gets these from their official pages.
 | Mod | Made by | License | File |
 |---|---|---|---|
 | [ArcadiaGuard](https://github.com/Team-Arcadia/arcadia-guard) | Blushister | MIT | [ArcadiaGuard-NeoForge-1.21.1-1.6.1.jar](https://github.com/Team-Arcadia/arcadia-guard/releases/download/v1.6.1-neoforge-1.21.1/ArcadiaGuard-NeoForge-1.21.1-1.6.1.jar) |
-| [Bonsai Trees 4](https://www.curseforge.com/minecraft/mc-mods/bonsai-trees) | Davenonymous | All rights reserved | [bonsaitrees4-4.0.9.jar](https://edge.forgecdn.net/files/7094/632/bonsaitrees4-4.0.9.jar) |
 | [Create: Addictives](https://www.curseforge.com/minecraft/mc-mods/create-addictives) | 5d79 | All rights reserved | [addictives-4.0.5-neoforge.jar](https://edge.forgecdn.net/files/9565/338/addictives-4.0.5-neoforge.jar) |
 | [Create: Numismatics Starter Pack](https://www.curseforge.com/minecraft/mc-mods/create-numismatics-starter-pack) | EnderMan2187287 | All rights reserved | [createnumismaticsplus-1.1.0-neoforge-1.21.1.jar](https://edge.forgecdn.net/files/8039/409/createnumismaticsplus-1.1.0-neoforge-1.21.1.jar) |
 | [FTB Library](https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge) | FTB Team | All rights reserved | [ftb-library-neoforge-2101.1.41.jar](https://edge.forgecdn.net/files/10116/940/ftb-library-neoforge-2101.1.41.jar) |
@@ -46,7 +45,6 @@ Your launcher gets these from their official pages.
 | [Azimuth API](https://modrinth.com/mod/azimuth-api) | Cake | MIT | [azimuth-1.4.10.jar](https://cdn.modrinth.com/data/RpH8tmT1/versions/dxtZVosY/azimuth-1.4.10.jar) |
 | [AzureLib](https://modrinth.com/mod/azurelib) | AzureDoom, Bvanseg, DerToaster, ZigyTheBird, Gecko, Eliot, Chappie, Tslat | MIT | [azurelib-neo-1.21.1-3.2.9.jar](https://cdn.modrinth.com/data/7zlUOZvb/versions/LgylIFAa/azurelib-neo-1.21.1-3.2.9.jar) |
 | [BaguetteLib](https://modrinth.com/mod/baguettelib) | Leclowndu93150 | MIT | [baguettelib-1.21.1-NeoForge-2.0.7.jar](https://cdn.modrinth.com/data/OfKzpbRU/versions/5RiJQA1Z/baguettelib-1.21.1-NeoForge-2.0.7.jar) |
-| [Biomes O' Plenty](https://modrinth.com/mod/biomes-o-plenty) | Adubbz, Forstride | All rights reserved | [BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar](https://cdn.modrinth.com/data/HXF82T3G/versions/BtZKRp69/BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar) |
 | [Camera Mod](https://modrinth.com/mod/camera-mod) | Max Henkel | All rights reserved | [camera-neoforge-1.21.1-1.0.22.jar](https://cdn.modrinth.com/data/oiuNWinn/versions/VKavoCru/camera-neoforge-1.21.1-1.0.22.jar) |
 | [CC: Tweaked](https://modrinth.com/mod/cc-tweaked) | Daniel Ratcliffe, Aaron Mills, SquidDev | CCPL | [cc-tweaked-1.21.1-forge-1.122.0.jar](https://cdn.modrinth.com/data/gu7yAYhd/versions/2jhB1Ii4/cc-tweaked-1.21.1-forge-1.122.0.jar) |
 | [Climbable Ropes for Create Aeronautics](https://modrinth.com/mod/create-aeronautics-climbable-rope) | saunhardy | MIT | [climbable_ropes-2.2.3.jar](https://cdn.modrinth.com/data/jImqv1M5/versions/MQNJGin9/climbable_ropes-2.2.3.jar) |
@@ -117,10 +115,8 @@ Your launcher gets these from their official pages.
 | [Farmer's Delight](https://modrinth.com/mod/farmers-delight) | vectorwing | MIT | [FarmersDelight-1.21.1-1.3.4.jar](https://cdn.modrinth.com/data/R2OftAxM/versions/XTVZDOol/FarmersDelight-1.21.1-1.3.4.jar) |
 | [FastWorkbench](https://modrinth.com/mod/fastworkbench) | Shadows_of_Fire | All rights reserved | [FastWorkbench-1.21.1-9.1.3.jar](https://cdn.modrinth.com/data/5NYPwQRn/versions/IwciHwPN/FastWorkbench-1.21.1-9.1.3.jar) |
 | [FerriteCore](https://modrinth.com/mod/ferrite-core) | malte0811 | MIT | [ferritecore-7.0.3-neoforge.jar](https://cdn.modrinth.com/data/uXXizFIs/versions/x7kQWVju/ferritecore-7.0.3-neoforge.jar) |
-| [FFFoodSpoilageAndPreservation](https://modrinth.com/mod/fffoodspoilageandpreservation) | FyxeINC | All rights reserved | [fffoodspoilageandpreservation-0.13.3+1.21.1-neoforge.jar](https://cdn.modrinth.com/data/pJMBPwbX/versions/6pdnwpI2/fffoodspoilageandpreservation-0.13.3%2B1.21.1-neoforge.jar) |
 | [Forgified Fabric API](https://modrinth.com/mod/forgified-fabric-api) | Sinytra, FabricMC | Apache-2.0 | [forgified-fabric-api-0.116.14+2.3.0+1.21.1.jar](https://cdn.modrinth.com/data/Aqlf1Shp/versions/dAxle9F7/forgified-fabric-api-0.116.14%2B2.3.0%2B1.21.1.jar) |
 | [Geckolib](https://modrinth.com/mod/geckolib) | Gecko, Eliot, AzureDoom, DerToaster, Tslat, Witixin | MIT | [geckolib-neoforge-1.21.1-4.9.6.jar](https://cdn.modrinth.com/data/8BmcQJ2H/versions/k7D9pAsm/geckolib-neoforge-1.21.1-4.9.6.jar) |
-| [GlitchCore](https://modrinth.com/mod/glitchcore) | Adubbz | All rights reserved | [GlitchCore-neoforge-1.21.1-2.1.0.2.jar](https://cdn.modrinth.com/data/s3dmwKy5/versions/S2TfWrZR/GlitchCore-neoforge-1.21.1-2.1.0.2.jar) |
 | [HT's TreeChop](https://modrinth.com/mod/treechop) | hammertater | MIT | [TreeChop-1.21.1-neoforge-0.19.3.jar](https://cdn.modrinth.com/data/gHoB7SHO/versions/iLXWmfax/TreeChop-1.21.1-neoforge-0.19.3.jar) |
 | [ImmediatelyFast](https://modrinth.com/mod/immediatelyfast) | RK_01 | LGPL-3.0 | [ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar](https://cdn.modrinth.com/data/5ZwdcRci/versions/EJzmEPZV/ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar) |
 | [Iris & Oculus Flywheel Compat](https://modrinth.com/mod/iris-flw-compat) | Leon | CC0-1.0 | [iris-flywheel-compat-NeoForge-2.4.0.jar](https://cdn.modrinth.com/data/ndHYMY2K/versions/6ZQz5Ow2/iris-flywheel-compat-NeoForge-2.4.0.jar) |
@@ -167,12 +163,9 @@ Your launcher gets these from their official pages.
 | [Steam 'n' Rails Neoforge](https://modrinth.com/mod/create-steam-n-rails-1.21.1) | PoppyBlossom, Chameleon538, gblfxt | LGPL-3.0 | [railways-0.2.1+neoforge-mc1.21.1.jar](https://cdn.modrinth.com/data/L3Jv0QZI/versions/HOPX5oro/railways-0.2.1%2Bneoforge-mc1.21.1.jar) |
 | [Still Life](https://modrinth.com/mod/still-life) | Jayzet | All rights reserved | [still-life-0.1.1.jar](https://cdn.modrinth.com/data/fK6aflho/versions/Jerfht2T/still-life-0.1.1.jar) |
 | [Still Life Restoned](https://modrinth.com/mod/still-life-restoned) | Ppengy | MIT | [still_life_restoned-1.0.2.jar](https://cdn.modrinth.com/data/md7dxO9G/versions/ERrQh2Ar/still_life_restoned.jar) |
-| [Structurify - Structure Control](https://modrinth.com/mod/structurify) | Faboslav | CC BY NC ND 4.0 | [structurify-neoforge-2.0.43+mc1.21.1.jar](https://cdn.modrinth.com/data/yz7AM2zx/versions/KDqZzIc2/structurify-neoforge-2.0.43%2Bmc1.21.1.jar) |
 | [Strut Your Stuff (Struts)](https://modrinth.com/mod/strut-your-stuff) | Cake | MIT | [struts-1.3.1.jar](https://cdn.modrinth.com/data/sHO3MhQx/versions/BOTN7zzN/struts-1.3.1.jar) |
-| [TerraBlender](https://modrinth.com/mod/terrablender) | Adubbz | LGPL-3.0 | [TerraBlender-neoforge-1.21.1-4.1.0.8.jar](https://cdn.modrinth.com/data/kkmrDlKT/versions/6e8GCrLb/TerraBlender-neoforge-1.21.1-4.1.0.8.jar) |
 | [TxniLib](https://modrinth.com/mod/txnilib) | ol1v3 | MIT | [txnilib-2.1.0+1.21.1-neoforge.jar](https://cdn.modrinth.com/data/vBbPDuOs/versions/fqFbbxlH/txnilib-2.1.0%2B1.21.1-neoforge.jar) |
 | [voxy](https://modrinth.com/mod/voxy) | cortex | All rights reserved | [voxy-0.2.16-beta+1.21.11.jar](https://cdn.modrinth.com/data/fxxUqruK/versions/H3w2nVdU/voxy-0.2.16-beta%2B1.21.11.jar) |
 | [Voxy Server Side](https://modrinth.com/mod/voxy-server-side) | Xantha, VoX | MIT | [voxy-server-side-neoforge.jar](https://cdn.modrinth.com/data/84zcagOb/versions/fXhtq52H/voxy-server-side-neoforge.jar) |
 | [Xaero's Minimap](https://modrinth.com/mod/xaeros-minimap) | xaero96 | All rights reserved | [xaerominimap-neoforge-1.21.1-26.6.0.jar](https://cdn.modrinth.com/data/1bokaNcj/versions/irjR7dHk/xaerominimap-neoforge-1.21.1-26.6.0.jar) |
 | [Xaero's World Map](https://modrinth.com/mod/xaeros-world-map) | xaero96 | All rights reserved | [xaeroworldmap-neoforge-1.21.1-1.47.0.jar](https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar) |
-| [YetAnotherConfigLib (YACL)](https://modrinth.com/mod/yacl) | isXander | LGPL-3.0 | [yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar](https://cdn.modrinth.com/data/1eAoo2KR/versions/7TVdVtxF/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar) |

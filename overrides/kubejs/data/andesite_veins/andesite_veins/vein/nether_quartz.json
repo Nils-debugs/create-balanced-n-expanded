@@ -41,7 +41,7 @@
   "indicator": {
     "blocks": [
       {
-        "block": "biomesoplenty:white_petals",
+        "block": "minecraft:pink_petals",
         "weight": 1,
         "properties": {
           "flower_amount": "4"

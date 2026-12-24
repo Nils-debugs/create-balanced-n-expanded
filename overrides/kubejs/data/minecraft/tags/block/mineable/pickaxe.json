@@ -13,14 +13,6 @@
    "required": false
   },
   {
-   "id": "bonsaitrees4:bonsaipot",
-   "required": false
-  },
-  {
-   "id": "bonsaitrees4:bonsaipot_small",
-   "required": false
-  },
-  {
    "id": "create_aero_radar:mechanical_yaw_controller",
    "required": false
   },

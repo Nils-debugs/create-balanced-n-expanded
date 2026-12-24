@@ -1,6 +1,6 @@
 // ADDON MODS: one item per metal, no way around an age, and an age for every addon.
 // Every id below is checked against the jars (names, recipes, tags). Recipe JSON copies each mod's own format.
-//   Age 3 (iron)   : bonsai pot, aeroclaims claim block
+//   Age 3 (iron)   : aeroclaims claim block
 //   Age 4 (steel+brass): createaddition electricity, Iron's Artifice firearms
 //   Age 5 (aero)   : missiles, CBC:AT moulds + rocket rails, aeronautics/Sable addons (steel + brass + precision)
 
@@ -188,8 +188,4 @@ ServerEvents.recipes(event => {
   event.shaped('aeroclaims:claim_block', [' G ', 'IRI', 'OIB'],
     { G: 'create:framed_glass_pane', I: 'create:iron_sheet', R: 'minecraft:compass', O: 'minecraft:orange_dye', B: 'minecraft:black_dye' })
     .id('kubejs:aero/claim_block')
-
-  // ---------- 9. Bonsai pot: infinite wood/saplings only from the Iron Age ----------
-  event.remove({ id: 'bonsaitrees4:bonsaipot' })
-  event.shaped('bonsaitrees4:bonsaipot', ['b b', 'bPb'], { b: '#c:bricks', P: '#c:plates/iron' }).id('kubejs:iron_age/bonsai_pot')
 })
