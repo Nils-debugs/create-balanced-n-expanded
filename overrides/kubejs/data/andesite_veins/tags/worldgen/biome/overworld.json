@@ -1,0 +1,9 @@
+{
+  "values": [
+    "#minecraft:is_overworld",
+    {
+      "id": "terrablender:deferred_placeholder",
+      "required": false
+    }
+  ]
+}

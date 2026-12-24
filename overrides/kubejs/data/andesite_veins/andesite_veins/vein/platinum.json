@@ -1,0 +1,69 @@
+{
+  "shape": "pipe",
+  "rarity": 420,
+  "density": 0.15,
+  "depth": {
+    "min": 50,
+    "max": 110
+  },
+  "salt": -8225188784480979408,
+  "dimensions": [
+    "minecraft:overworld"
+  ],
+  "sizes": [
+    {
+      "weight": 85,
+      "min": 60,
+      "max": 400
+    },
+    {
+      "weight": 10,
+      "min": 400,
+      "max": 800
+    },
+    {
+      "weight": 4,
+      "min": 800,
+      "max": 1400
+    },
+    {
+      "weight": 1,
+      "min": 1400,
+      "max": 2000
+    }
+  ],
+  "blocks": [
+    {
+      "replace": [
+        "#andesite_veins:overworld_stone"
+      ],
+      "with": [
+        {
+          "block": "createpropulsion:platinum_ore",
+          "weight": 9700
+        },
+        {
+          "block": "createpropulsion:raw_platinum_block",
+          "weight": 300,
+          "counts_as": "createpropulsion:platinum_ore"
+        }
+      ]
+    },
+    {
+      "replace": [
+        "#andesite_veins:overworld_deepslate"
+      ],
+      "with": [
+        {
+          "block": "createpropulsion:deepslate_platinum_ore",
+          "weight": 9700
+        },
+        {
+          "block": "createpropulsion:raw_platinum_block",
+          "weight": 300,
+          "counts_as": "createpropulsion:platinum_ore"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[prospecting]
+	#One line per prospector's pick: item, length, width, detail, chance to miss everything (0 to 1).
+	#The pick reads a box that starts at the player's eyes and runs along the view: length blocks ahead, width blocks across and high.
+	#detail: names (which ores), counts (and how many blocks), centers (and marks the middle of each vein), blocks (and marks every ore block).
+	picks = ["kubejs:stone_prospectors_pick, 24, 16, names, 0.0", "kubejs:copper_prospectors_pick, 30, 20, names, 0.0", "kubejs:bronze_prospectors_pick, 40, 32, names, 0.0", "kubejs:iron_prospectors_pick, 60, 40, counts, 0.0", "kubejs:steel_prospectors_pick, 80, 48, counts, 0.0", "kubejs:titanium_prospectors_pick, 100, 60, centers, 0.0", "kubejs:netherite_prospectors_pick, 150, 60, blocks, 0.0"]
+	#Ticks between two readings, the same for every pick. A reading puts all picks on cooldown, so carrying several does not help.
+	# Default: 40
+	# Range: 0 ~ 72000
+	cooldown_ticks = 40
+	#Durability used per reading, as a share of the pick's total durability (3.0 = three in a hundred).
+	# Default: 3.0
+	# Range: 0.0 ~ 100.0
+	wear_per_reading = 3.0
+	#How long marks stay visible, in seconds.
+	# Default: 6
+	# Range: 1 ~ 60
+	mark_seconds = 6
+	#Most ore blocks marked by one reading; the nearest ones are kept.
+	# Default: 4096
+	# Range: 16 ~ 20000
+	max_marks = 4096
+
+[generation]
+	#Turns off the large copper and iron veins of the vanilla noise generator.
+	disable_vanilla_large_veins = true
+
+[commands]
+	#The /veins command: list, near, locate, check, census, read.
+	enabled = true
+	# Default: 2
+	# Range: 0 ~ 4
+	permission_level = 2

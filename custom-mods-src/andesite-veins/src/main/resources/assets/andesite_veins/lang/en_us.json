@@ -1,0 +1,12 @@
+{
+  "andesite_veins.reading.header": "Veins ahead:",
+  "andesite_veins.reading.none": "No veins ahead.",
+  "andesite_veins.reading.failed": "The reading failed. The server log has the details.",
+  "andesite_veins.pick.area": "Right-click to read %s blocks ahead, %s wide.",
+  "andesite_veins.pick.names": "Names the veins in front of you.",
+  "andesite_veins.pick.counts": "Names the veins and counts their ore.",
+  "andesite_veins.pick.centers": "Counts the ore and marks the middle of each vein.",
+  "andesite_veins.pick.blocks": "Counts the ore and marks every block of it.",
+  "andesite_veins.pick.only_veins": "Finds ore veins only, never scattered ore.",
+  "andesite_veins.pick.cost": "Uses %s durability per reading."
+}

@@ -1,0 +1,28 @@
+{
+  "values": {
+    "create:brass_block": "create:zinc_block",
+    "create:brass_hand": "create:andesite_alloy",
+    "create:brass_ingot": "create:zinc_ingot",
+    "create:brass_nugget": "create:zinc_nugget",
+    "create:empty_blaze_burner": "create:andesite_alloy",
+    "create:iron_sheet": "minecraft:raw_iron",
+    "create:propeller": "create:andesite_alloy",
+    "create:sturdy_sheet": "minecraft:obsidian",
+    "minecraft:blast_furnace": "minecraft:campfire",
+    "minecraft:furnace": "minecraft:campfire",
+    "minecraft:iron_block": "minecraft:raw_iron_block",
+    "minecraft:iron_ingot": "minecraft:raw_iron",
+    "minecraft:iron_nugget": "create:copper_nugget",
+    "minecraft:netherite_axe": "minecraft:diamond_axe",
+    "minecraft:netherite_block": "minecraft:ancient_debris",
+    "minecraft:netherite_boots": "minecraft:diamond_boots",
+    "minecraft:netherite_chestplate": "minecraft:diamond_chestplate",
+    "minecraft:netherite_helmet": "minecraft:diamond_helmet",
+    "minecraft:netherite_hoe": "minecraft:diamond_hoe",
+    "minecraft:netherite_ingot": "minecraft:ancient_debris",
+    "minecraft:netherite_leggings": "minecraft:diamond_leggings",
+    "minecraft:netherite_pickaxe": "minecraft:diamond_pickaxe",
+    "minecraft:netherite_shovel": "minecraft:diamond_shovel",
+    "minecraft:netherite_sword": "minecraft:diamond_sword"
+  }
+}

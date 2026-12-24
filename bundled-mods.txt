@@ -1,0 +1,2 @@
+b94c4b5ef7186cc97b5382f3985eb9c357cf1bbf3abfb61a4d81d8f85727f4af create-collision-fix-1.0.1.jar https://www.curseforge.com/minecraft/mc-mods/create-collision-fix/files/8584761
+fb382451219dae95d355d800f54ac424db08ca4e3d6095125f00fe13e39fd231 opac-team-claims-neoforge-1.21.1-v1.5.0.jar https://www.curseforge.com/minecraft/mc-mods/open-parties-and-claims-team-claims/files/9566847

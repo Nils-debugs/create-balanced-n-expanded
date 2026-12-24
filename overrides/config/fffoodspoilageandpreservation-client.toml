@@ -1,0 +1,99 @@
+[tooltips]
+	#When to show the current spoilage stage name.
+	#BASIC = always, ALT = hold Shift, NEITHER = never. Default: BASIC
+	#Allowed Values: BASIC, ALT, NEITHER
+	showStage = "BASIC"
+	#When to show percent progress within the current stage.
+	#BASIC = always, ALT = hold Shift, NEITHER = never. Default: ALT
+	#Allowed Values: BASIC, ALT, NEITHER
+	showProgress = "ALT"
+	#When to show active spoil modifiers (Cured, Candied, Frozen).
+	#BASIC = always, ALT = hold Shift, NEITHER = never. Default: ALT
+	#Allowed Values: BASIC, ALT, NEITHER
+	showModifiers = "BASIC"
+	#When to show each modifier's spoil-rate multiplier next to its name
+	#(e.g. Frozen (0.13)). Requires the modifier line to be visible.
+	#BASIC = always, ALT = hold Shift, NEITHER = never. Default: ALT
+	#Allowed Values: BASIC, ALT, NEITHER
+	showModifierAmount = "ALT"
+	#When to show how close food is to freezing or thawing.
+	#BASIC = always, ALT = hold Shift, NEITHER = never. Default: ALT
+	#Allowed Values: BASIC, ALT, NEITHER
+	showTemperatureProgress = "ALT"
+	#When to show the container spoil-rate modifier on food in an open container
+	#(Barrel, Chest, Ender Chest, Icebox, Boiler, etc.).
+	#BASIC = always, ALT = hold Shift, NEITHER = never. Default: ALT
+	#Allowed Values: BASIC, ALT, NEITHER
+	showContainerModifier = "BASIC"
+	#When to show the container rate amount next to the container name
+	#(e.g. Barrel (0.60)). Requires the container modifier line to be visible.
+	#BASIC = always, ALT = hold Shift, NEITHER = never. Default: ALT
+	#Allowed Values: BASIC, ALT, NEITHER
+	showContainerModifierAmount = "ALT"
+	#When to show effective nutrition / saturation after stage decay.
+	#BASIC = always, ALT = hold Shift, NEITHER = never. Default: ALT
+	#Allowed Values: BASIC, ALT, NEITHER
+	showEffectiveFood = "ALT"
+	#When to show all factors affecting the current spoil rate
+	#(item override, modifiers, ambient/temperature, container).
+	#BASIC = always, ALT = hold Shift, NEITHER = never. Default: ALT
+	#Allowed Values: BASIC, ALT, NEITHER
+	showRateFactors = "NEITHER"
+	#When to show remaining time in the current stage.
+	#BASIC = always, ALT = hold Shift, NEITHER = never. Default: ALT
+	#Allowed Values: BASIC, ALT, NEITHER
+	showRemainingTime = "ALT"
+
+	[visuals.modifiers]
+		#Show modifier visuals (tints, gradients, textures, desaturation, outlines) on food in inventories
+		#and hands. Each modifier's datapack lists its own layers. Does not affect the spoilage noise. Default: true
+		modifierVisuals = true
+		#Strength of all modifier visual layers, in percent of the opacity each modifier's data gives them.
+		#100 = as designed, 0 = invisible. Default: 100
+		# Default: 100
+		# Range: 0 ~ 100
+		modifierVisualOpacity = 100
+		#Draw modifier tints, gradients and textures on food in inventories, hotbar and the ground.
+		#Outlines are not affected. Default: true
+		modifierTintInventory = true
+		#Draw modifier tints, gradients and textures on food held in a player's hands. Default: true
+		modifierTintHeld = true
+
+	[visuals.spoilage]
+		#Draw the spoilage noise overlay (between the icon and the modifier tint) in inventories.
+		#Stages before spoilageNoiseStartStage have no noise; it then ramps between the start and end intensities. Default: true
+		spoilageNoiseInventory = true
+		#Draw the spoilage noise overlay on food held in a player's hands. Default: true
+		spoilageNoiseHeld = true
+		#The spoilage stage (1 = freshest) at which the noise begins; earlier stages have none.
+		#Stages past the last one disable the noise. Default: 3
+		# Default: 2
+		# Range: 1 ~ 100
+		spoilageNoiseStartStage = 2
+		#Noise strength in percent at the start stage; stages after it scale linearly toward the end value.
+		#Default: 20
+		# Default: 5
+		# Range: 0 ~ 100
+		spoilageNoiseStartIntensity = 5
+		#Noise strength in percent at the last stage. Default: 100
+		# Default: 50
+		# Range: 0 ~ 100
+		spoilageNoiseEndIntensity = 50
+		#Opacity of the spoilage noise, in percent. Default: 80
+		# Default: 50
+		# Range: 0 ~ 100
+		spoilageNoiseOpacity = 50
+		#How the noise color combines with the icon's colors.
+		#NORMAL = replace, MULTIPLY = darken, SCREEN = lighten, OVERLAY = multiply shadows and screen highlights.
+		#Default: MULTIPLY
+		#Allowed Values: NORMAL, MULTIPLY, SCREEN, OVERLAY
+		spoilageNoiseBlend = "MULTIPLY"
+		#Noise color (hex RRGGBB) at the first noisy stage. Default: #1F4A1A (dark green)
+		spoilageNoiseColorStart = "#1F4A1A"
+		#Noise color (hex RRGGBB) at the last stage; stages between blend from the start color.
+		#Default: #4A2F17 (dark brown)
+		spoilageNoiseColorEnd = "#1F4A1A"
+
+[DEBUG]
+	#Enable extra client-side debug logging.
+	debugLogging = false

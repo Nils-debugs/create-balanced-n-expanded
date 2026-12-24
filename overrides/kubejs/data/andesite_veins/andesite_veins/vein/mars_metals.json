@@ -1,0 +1,51 @@
+{
+  "shape": "cluster",
+  "rarity": 39,
+  "density": 0.3,
+  "depth": {
+    "min": 8,
+    "max": 60
+  },
+  "salt": -8028171480397338170,
+  "dimensions": [
+    "rocketnautics_addon:mars"
+  ],
+  "sizes": [
+    {
+      "weight": 50,
+      "min": 1400,
+      "max": 4700
+    },
+    {
+      "weight": 50,
+      "min": 4700,
+      "max": 7500
+    }
+  ],
+  "blocks": [
+    {
+      "replace": [
+        "#andesite_veins:mars_rock"
+      ],
+      "with": [
+        {
+          "block": "rocketnautics_addon:mars_iron_ore",
+          "weight": 5000
+        },
+        {
+          "block": "rocketnautics_addon:mars_hematite_ore",
+          "weight": 3300
+        },
+        {
+          "block": "minecraft:copper_ore",
+          "weight": 1649
+        },
+        {
+          "block": "minecraft:raw_copper_block",
+          "weight": 51,
+          "counts_as": "minecraft:copper_ore"
+        }
+      ]
+    }
+  ]
+}

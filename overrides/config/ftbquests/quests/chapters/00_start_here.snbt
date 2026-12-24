@@ -1,0 +1,30 @@
+{
+	id: "4A00000000000000"
+	group: "4A00000000000001"
+	order_index: 0
+	filename: "00_start_here"
+	icon: { id: "ftbquests:book" }
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{ id: "4A00010000000001", x: 0.00d, y: 0.00d, shape: "gear", icon: { id: "minecraft:andesite", count: 1 }, dependencies: []
+			tasks: [{ id: "4A00020000000101", type: "checkmark", icon: { id: "minecraft:andesite", count: 1 } }]
+			rewards: [] }
+		{ id: "4A00010000000002", x: 2.40d, y: -1.50d, icon: { id: "minecraft:andesite", count: 1 }, dependencies: ["4A00010000000001"]
+			tasks: [{ id: "4A00020000000201", type: "checkmark", icon: { id: "minecraft:andesite", count: 1 } }]
+			rewards: [] }
+		{ id: "4A00010000000003", x: 2.40d, y: 0.00d, icon: { id: "minecraft:andesite", count: 1 }, dependencies: ["4A00010000000001"]
+			tasks: [{ id: "4A00020000000301", type: "checkmark", icon: { id: "minecraft:andesite", count: 1 } }]
+			rewards: [] }
+		{ id: "4A00010000000005", x: 4.80d, y: 0.00d, icon: { id: "minecraft:andesite", count: 1 }, dependencies: ["4A00010000000002", "4A00010000000003"]
+			tasks: [{ id: "4A00020000000501", type: "checkmark", icon: { id: "minecraft:andesite", count: 1 } }]
+			rewards: [] }
+		{ id: "4A00010000000006", x: 7.20d, y: 0.00d, shape: "diamond", icon: { id: "minecraft:andesite", count: 1 }, dependencies: ["4A00010000000005"]
+			tasks: [{ id: "4A00020000000601", type: "checkmark", icon: { id: "minecraft:andesite", count: 1 } }]
+			rewards: [] }
+	]
+	quest_links: [
+
+	]
+	images: [ ]
+}

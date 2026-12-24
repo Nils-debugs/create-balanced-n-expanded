@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "kubejs:ore_gravel_upper",
+    "kubejs:disk_gravel"
+  ],
+  "step": "underground_ores"
+}

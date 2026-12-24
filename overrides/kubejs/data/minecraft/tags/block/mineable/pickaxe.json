@@ -1,0 +1,820 @@
+{
+ "values": [
+  {
+   "id": "createbigcannons:mortar_stone",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:mortar_stone_projectile",
+   "required": false
+  },
+  {
+   "id": "railways:semaphore",
+   "required": false
+  },
+  {
+   "id": "bonsaitrees4:bonsaipot",
+   "required": false
+  },
+  {
+   "id": "bonsaitrees4:bonsaipot_small",
+   "required": false
+  },
+  {
+   "id": "create_aero_radar:mechanical_yaw_controller",
+   "required": false
+  },
+  {
+   "id": "create_aero_radar:mechanical_pitch_controller",
+   "required": false
+  },
+  {
+   "id": "linearbearing:linear_bearing",
+   "required": false
+  },
+  {
+   "id": "linearbearing:linear_casing",
+   "required": false
+  },
+  {
+   "id": "linearbearing:magnetic_port",
+   "required": false
+  },
+  {
+   "id": "linearbearing:torsional_anchor",
+   "required": false
+  },
+  {
+   "id": "linearbearing:andesite_lamp",
+   "required": false
+  },
+  {
+   "id": "linearbearing:redstone_converter",
+   "required": false
+  },
+  {
+   "id": "bits_n_bobs:andesite_encased_flanged_cogwheel",
+   "required": false
+  },
+  {
+   "id": "bits_n_bobs:andesite_encased_large_flanged_cogwheel",
+   "required": false
+  },
+  {
+   "id": "bits_n_bobs:brass_encased_flanged_cogwheel",
+   "required": false
+  },
+  {
+   "id": "bits_n_bobs:brass_encased_large_flanged_cogwheel",
+   "required": false
+  },
+  {
+   "id": "bits_n_bobs:industrial_iron_encased_flanged_cogwheel",
+   "required": false
+  },
+  {
+   "id": "bits_n_bobs:industrial_iron_encased_large_flanged_cogwheel",
+   "required": false
+  },
+  {
+   "id": "bits_n_bobs:weathered_iron_encased_flanged_cogwheel",
+   "required": false
+  },
+  {
+   "id": "bits_n_bobs:weathered_iron_encased_large_flanged_cogwheel",
+   "required": false
+  },
+  {
+   "id": "cbc_at:bronze_muzzle_brake",
+   "required": false
+  },
+  {
+   "id": "cbc_at:bronze_fume_extractor",
+   "required": false
+  },
+  {
+   "id": "cbc_at:bronze_silencer",
+   "required": false
+  },
+  {
+   "id": "cbc_at:bronze_rifled_barrel",
+   "required": false
+  },
+  {
+   "id": "cbc_at:cast_iron_muzzle_brake",
+   "required": false
+  },
+  {
+   "id": "cbc_at:cast_iron_fume_extractor",
+   "required": false
+  },
+  {
+   "id": "cbc_at:cast_iron_silencer",
+   "required": false
+  },
+  {
+   "id": "cbc_at:cast_iron_rifled_barrel",
+   "required": false
+  },
+  {
+   "id": "cbc_at:steel_muzzle_brake",
+   "required": false
+  },
+  {
+   "id": "cbc_at:steel_fume_extractor",
+   "required": false
+  },
+  {
+   "id": "cbc_at:steel_silencer",
+   "required": false
+  },
+  {
+   "id": "cbc_at:steel_rifled_barrel",
+   "required": false
+  },
+  {
+   "id": "cbc_at:nethersteel_muzzle_brake",
+   "required": false
+  },
+  {
+   "id": "cbc_at:nethersteel_fume_extractor",
+   "required": false
+  },
+  {
+   "id": "cbc_at:nethersteel_silencer",
+   "required": false
+  },
+  {
+   "id": "cbc_at:nethersteel_rifled_barrel",
+   "required": false
+  },
+  {
+   "id": "cbc_at:built_up_steel_silencer",
+   "required": false
+  },
+  {
+   "id": "cbc_at:built_up_steel_rifled_barrel",
+   "required": false
+  },
+  {
+   "id": "cbc_at:built_up_nethersteel_silencer",
+   "required": false
+  },
+  {
+   "id": "cbc_at:built_up_nethersteel_rifled_barrel",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_bronze_muzzle_brake",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_bronze_fume_extractor",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_bronze_silencer",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_bronze_rifled_barrel",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_cast_iron_muzzle_brake",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_cast_iron_fume_extractor",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_cast_iron_silencer",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_cast_iron_rifled_barrel",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_steel_muzzle_brake",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_steel_fume_extractor",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_steel_silencer",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_steel_rifled_barrel",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_nethersteel_muzzle_brake",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_nethersteel_fume_extractor",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_nethersteel_silencer",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_nethersteel_rifled_barrel",
+   "required": false
+  },
+  {
+   "id": "cbc_at:bronze_twin_autocannon_barrel",
+   "required": false
+  },
+  {
+   "id": "cbc_at:bronze_twin_autocannon_recoil_spring",
+   "required": false
+  },
+  {
+   "id": "cbc_at:bronze_twin_autocannon_breech",
+   "required": false
+  },
+  {
+   "id": "cbc_at:bronze_twin_autocannon_silencer",
+   "required": false
+  },
+  {
+   "id": "cbc_at:bronze_twin_autocannon_muzzle_brake",
+   "required": false
+  },
+  {
+   "id": "cbc_at:cast_iron_twin_autocannon_barrel",
+   "required": false
+  },
+  {
+   "id": "cbc_at:cast_iron_twin_autocannon_recoil_spring",
+   "required": false
+  },
+  {
+   "id": "cbc_at:cast_iron_twin_autocannon_breech",
+   "required": false
+  },
+  {
+   "id": "cbc_at:cast_iron_twin_autocannon_silencer",
+   "required": false
+  },
+  {
+   "id": "cbc_at:cast_iron_twin_autocannon_muzzle_brake",
+   "required": false
+  },
+  {
+   "id": "cbc_at:steel_twin_autocannon_barrel",
+   "required": false
+  },
+  {
+   "id": "cbc_at:steel_twin_autocannon_recoil_spring",
+   "required": false
+  },
+  {
+   "id": "cbc_at:steel_twin_autocannon_breech",
+   "required": false
+  },
+  {
+   "id": "cbc_at:steel_twin_autocannon_silencer",
+   "required": false
+  },
+  {
+   "id": "cbc_at:steel_twin_autocannon_muzzle_brake",
+   "required": false
+  },
+  {
+   "id": "cbc_at:bronze_vert_twin_autocannon_barrel",
+   "required": false
+  },
+  {
+   "id": "cbc_at:bronze_vert_twin_autocannon_recoil_spring",
+   "required": false
+  },
+  {
+   "id": "cbc_at:bronze_vert_twin_autocannon_breech",
+   "required": false
+  },
+  {
+   "id": "cbc_at:bronze_vert_twin_autocannon_silencer",
+   "required": false
+  },
+  {
+   "id": "cbc_at:bronze_vert_twin_autocannon_muzzle_brake",
+   "required": false
+  },
+  {
+   "id": "cbc_at:cast_iron_vert_twin_autocannon_barrel",
+   "required": false
+  },
+  {
+   "id": "cbc_at:cast_iron_vert_twin_autocannon_recoil_spring",
+   "required": false
+  },
+  {
+   "id": "cbc_at:cast_iron_vert_twin_autocannon_breech",
+   "required": false
+  },
+  {
+   "id": "cbc_at:cast_iron_vert_twin_autocannon_silencer",
+   "required": false
+  },
+  {
+   "id": "cbc_at:cast_iron_vert_twin_autocannon_muzzle_brake",
+   "required": false
+  },
+  {
+   "id": "cbc_at:steel_vert_twin_autocannon_barrel",
+   "required": false
+  },
+  {
+   "id": "cbc_at:steel_vert_twin_autocannon_recoil_spring",
+   "required": false
+  },
+  {
+   "id": "cbc_at:steel_vert_twin_autocannon_breech",
+   "required": false
+  },
+  {
+   "id": "cbc_at:steel_vert_twin_autocannon_silencer",
+   "required": false
+  },
+  {
+   "id": "cbc_at:steel_vert_twin_autocannon_muzzle_brake",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_bronze_twin_autocannon_barrel",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_bronze_twin_autocannon_recoil_spring",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_bronze_twin_autocannon_breech",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_bronze_twin_autocannon_silencer",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_bronze_twin_autocannon_muzzle_brake",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_cast_iron_twin_autocannon_barrel",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_cast_iron_twin_autocannon_recoil_spring",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_cast_iron_twin_autocannon_breech",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_cast_iron_twin_autocannon_silencer",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_cast_iron_twin_autocannon_muzzle_brake",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_steel_twin_autocannon_barrel",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_steel_twin_autocannon_recoil_spring",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_steel_twin_autocannon_breech",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_steel_twin_autocannon_silencer",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_steel_twin_autocannon_muzzle_brake",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_bronze_vert_twin_autocannon_barrel",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_bronze_vert_twin_autocannon_recoil_spring",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_bronze_vert_twin_autocannon_breech",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_bronze_vert_twin_autocannon_silencer",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_bronze_vert_twin_autocannon_muzzle_brake",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_cast_iron_vert_twin_autocannon_barrel",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_cast_iron_vert_twin_autocannon_recoil_spring",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_cast_iron_vert_twin_autocannon_breech",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_cast_iron_vert_twin_autocannon_silencer",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_cast_iron_vert_twin_autocannon_muzzle_brake",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_steel_vert_twin_autocannon_barrel",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_steel_vert_twin_autocannon_recoil_spring",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_steel_vert_twin_autocannon_breech",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_steel_vert_twin_autocannon_silencer",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_steel_vert_twin_autocannon_muzzle_brake",
+   "required": false
+  },
+  {
+   "id": "cbc_at:bronze_autocannon_silencer",
+   "required": false
+  },
+  {
+   "id": "cbc_at:bronze_autocannon_muzzle_brake",
+   "required": false
+  },
+  {
+   "id": "cbc_at:cast_iron_autocannon_silencer",
+   "required": false
+  },
+  {
+   "id": "cbc_at:cast_iron_autocannon_muzzle_brake",
+   "required": false
+  },
+  {
+   "id": "cbc_at:steel_autocannon_silencer",
+   "required": false
+  },
+  {
+   "id": "cbc_at:steel_autocannon_muzzle_brake",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_bronze_autocannon_silencer",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_bronze_autocannon_muzzle_brake",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_cast_iron_autocannon_silencer",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_cast_iron_autocannon_muzzle_brake",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_steel_autocannon_silencer",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_steel_autocannon_muzzle_brake",
+   "required": false
+  },
+  {
+   "id": "cbc_at:bronze_heavy_autocannon_barrel",
+   "required": false
+  },
+  {
+   "id": "cbc_at:bronze_heavy_autocannon_muzzle_brake",
+   "required": false
+  },
+  {
+   "id": "cbc_at:bronze_heavy_autocannon_silencer",
+   "required": false
+  },
+  {
+   "id": "cbc_at:bronze_heavy_autocannon_recoil_spring",
+   "required": false
+  },
+  {
+   "id": "cbc_at:bronze_heavy_autocannon_breech",
+   "required": false
+  },
+  {
+   "id": "cbc_at:bronze_heavy_autocannon_qfbreech",
+   "required": false
+  },
+  {
+   "id": "cbc_at:cast_iron_heavy_autocannon_barrel",
+   "required": false
+  },
+  {
+   "id": "cbc_at:cast_iron_heavy_autocannon_muzzle_brake",
+   "required": false
+  },
+  {
+   "id": "cbc_at:cast_iron_heavy_autocannon_silencer",
+   "required": false
+  },
+  {
+   "id": "cbc_at:cast_iron_heavy_autocannon_recoil_spring",
+   "required": false
+  },
+  {
+   "id": "cbc_at:cast_iron_heavy_autocannon_breech",
+   "required": false
+  },
+  {
+   "id": "cbc_at:cast_iron_heavy_autocannon_qfbreech",
+   "required": false
+  },
+  {
+   "id": "cbc_at:steel_heavy_autocannon_barrel",
+   "required": false
+  },
+  {
+   "id": "cbc_at:steel_heavy_autocannon_muzzle_brake",
+   "required": false
+  },
+  {
+   "id": "cbc_at:steel_heavy_autocannon_silencer",
+   "required": false
+  },
+  {
+   "id": "cbc_at:steel_heavy_autocannon_recoil_spring",
+   "required": false
+  },
+  {
+   "id": "cbc_at:steel_heavy_autocannon_breech",
+   "required": false
+  },
+  {
+   "id": "cbc_at:steel_heavy_autocannon_qfbreech",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_bronze_heavy_autocannon_barrel",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_bronze_heavy_autocannon_muzzle_brake",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_bronze_heavy_autocannon_silencer",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_bronze_heavy_autocannon_recoil_spring",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_bronze_heavy_autocannon_breech",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_bronze_heavy_autocannon_qfbreech",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_cast_iron_heavy_autocannon_barrel",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_cast_iron_heavy_autocannon_muzzle_brake",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_cast_iron_heavy_autocannon_silencer",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_cast_iron_heavy_autocannon_recoil_spring",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_cast_iron_heavy_autocannon_breech",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_cast_iron_heavy_autocannon_qfbreech",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_steel_heavy_autocannon_barrel",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_steel_heavy_autocannon_muzzle_brake",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_steel_heavy_autocannon_silencer",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_steel_heavy_autocannon_recoil_spring",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_steel_heavy_autocannon_breech",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_steel_heavy_autocannon_qfbreech",
+   "required": false
+  },
+  {
+   "id": "cbc_at:armor_piercing_cartridge",
+   "required": false
+  },
+  {
+   "id": "cbc_at:armor_piercing_caseless",
+   "required": false
+  },
+  {
+   "id": "cbc_at:armor_piercing_shell_cartridge",
+   "required": false
+  },
+  {
+   "id": "cbc_at:armor_piercing_shell_caseless",
+   "required": false
+  },
+  {
+   "id": "cbc_at:bronze_rocket_pod_breech",
+   "required": false
+  },
+  {
+   "id": "cbc_at:bronze_rocket_pod_rail",
+   "required": false
+  },
+  {
+   "id": "cbc_at:cast_iron_rocket_pod_breech",
+   "required": false
+  },
+  {
+   "id": "cbc_at:cast_iron_rocket_pod_rail",
+   "required": false
+  },
+  {
+   "id": "cbc_at:cluster",
+   "required": false
+  },
+  {
+   "id": "cbc_at:cluster_cartridge",
+   "required": false
+  },
+  {
+   "id": "cbc_at:cluster_caseless",
+   "required": false
+  },
+  {
+   "id": "cbc_at:creative_heavy_autocannon_ammo_box",
+   "required": false
+  },
+  {
+   "id": "cbc_at:fluid_shell_cartridge",
+   "required": false
+  },
+  {
+   "id": "cbc_at:fluid_shell_caseless",
+   "required": false
+  },
+  {
+   "id": "cbc_at:grapeshot_cartridge",
+   "required": false
+  },
+  {
+   "id": "cbc_at:grapeshot_caseless",
+   "required": false
+  },
+  {
+   "id": "cbc_at:heavy_autocannon_ammo_box",
+   "required": false
+  },
+  {
+   "id": "cbc_at:heavy_autocannon_muzzle_brake_mould",
+   "required": false
+  },
+  {
+   "id": "cbc_at:heavy_autocannon_silencer_mould",
+   "required": false
+  },
+  {
+   "id": "cbc_at:high_explosive_cartridge",
+   "required": false
+  },
+  {
+   "id": "cbc_at:high_explosive_caseless",
+   "required": false
+  },
+  {
+   "id": "cbc_at:rocket_pod_breech_mould",
+   "required": false
+  },
+  {
+   "id": "cbc_at:rocket_pod_rail_mould",
+   "required": false
+  },
+  {
+   "id": "cbc_at:shrapnel_cartridge",
+   "required": false
+  },
+  {
+   "id": "cbc_at:shrapnel_caseless",
+   "required": false
+  },
+  {
+   "id": "cbc_at:smoke_cartridge",
+   "required": false
+  },
+  {
+   "id": "cbc_at:smoke_caseless",
+   "required": false
+  },
+  {
+   "id": "cbc_at:solid_cartridge",
+   "required": false
+  },
+  {
+   "id": "cbc_at:solid_caseless",
+   "required": false
+  },
+  {
+   "id": "cbc_at:steel_rocket_pod_breech",
+   "required": false
+  },
+  {
+   "id": "cbc_at:steel_rocket_pod_rail",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_bronze_rocket_pod_breech",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_bronze_rocket_pod_rail",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_cast_iron_rocket_pod_breech",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_cast_iron_rocket_pod_rail",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_steel_rocket_pod_breech",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_steel_rocket_pod_rail",
+   "required": false
+  },
+  {
+   "id": "cbc_at:wrought_iron_medium_rocket_rail",
+   "required": false
+  },
+  {
+   "id": "cbc_at:wrought_iron_medium_rocket_rail_breech",
+   "required": false
+  }
+ ]
+}

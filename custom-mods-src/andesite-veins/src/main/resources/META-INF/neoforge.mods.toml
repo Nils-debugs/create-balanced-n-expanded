@@ -1,0 +1,29 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "andesite_veins"
+version = "1.0.0"
+displayName = "Andesite Veins"
+description = '''
+Ore veins described by datapack files, flowers that mark them, and prospector's picks that find them.
+Written for Create: Balanced & Expanded. Shapes and rarities follow the ideas of TerraFirmaCraft and TerraFirmaGreg; no code was taken from either.
+'''
+
+[[mixins]]
+config = "andesite_veins.mixins.json"
+
+[[dependencies.andesite_veins]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.andesite_veins]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"

@@ -1,0 +1,64 @@
+{
+  "shape": "disc",
+  "rarity": 245,
+  "density": 0.23,
+  "depth": {
+    "min": 30,
+    "max": 90
+  },
+  "salt": -8827742263753297252,
+  "dimensions": [
+    "minecraft:overworld"
+  ],
+  "sizes": [
+    {
+      "weight": 45,
+      "min": 270,
+      "max": 520
+    },
+    {
+      "weight": 45,
+      "min": 520,
+      "max": 780
+    },
+    {
+      "weight": 10,
+      "min": 780,
+      "max": 910
+    }
+  ],
+  "blocks": [
+    {
+      "replace": [
+        "#andesite_veins:overworld_stone"
+      ],
+      "with": [
+        {
+          "block": "tfmg:lithium_ore",
+          "weight": 9700
+        },
+        {
+          "block": "tfmg:raw_lithium_block",
+          "weight": 300,
+          "counts_as": "tfmg:lithium_ore"
+        }
+      ]
+    },
+    {
+      "replace": [
+        "#andesite_veins:overworld_deepslate"
+      ],
+      "with": [
+        {
+          "block": "tfmg:deepslate_lithium_ore",
+          "weight": 9700
+        },
+        {
+          "block": "tfmg:raw_lithium_block",
+          "weight": 300,
+          "counts_as": "tfmg:lithium_ore"
+        }
+      ]
+    }
+  ]
+}

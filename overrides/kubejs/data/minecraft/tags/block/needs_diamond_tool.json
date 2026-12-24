@@ -1,0 +1,44 @@
+{
+ "values": [
+  {
+   "id": "cbc_at:nethersteel_muzzle_brake",
+   "required": false
+  },
+  {
+   "id": "cbc_at:nethersteel_fume_extractor",
+   "required": false
+  },
+  {
+   "id": "cbc_at:nethersteel_silencer",
+   "required": false
+  },
+  {
+   "id": "cbc_at:nethersteel_rifled_barrel",
+   "required": false
+  },
+  {
+   "id": "cbc_at:built_up_nethersteel_silencer",
+   "required": false
+  },
+  {
+   "id": "cbc_at:built_up_nethersteel_rifled_barrel",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_nethersteel_muzzle_brake",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_nethersteel_fume_extractor",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_nethersteel_silencer",
+   "required": false
+  },
+  {
+   "id": "cbc_at:unbored_nethersteel_rifled_barrel",
+   "required": false
+  }
+ ]
+}

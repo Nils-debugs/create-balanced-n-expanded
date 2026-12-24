@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "andesite.veins.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["LevelChunkMixin", "NoiseGeneratorSettingsMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

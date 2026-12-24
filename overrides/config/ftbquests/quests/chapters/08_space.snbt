@@ -1,0 +1,135 @@
+{
+	id: "4A08000000000000"
+	group: "4A00000000000001"
+	order_index: 8
+	filename: "08_space"
+	icon: { id: "rocketnautics:rocket_thruster" }
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{ id: "4A08010000000001", x: 2.88d, y: 2.35d, shape: "circle", size: 1.75d, dependencies: ["4A08010000000028"]
+			tasks: [{ id: "4A08020000000101", type: "item", item: { id: "rocketnautics:titanium_ingot", count: 1 }, count: 8L }]
+			rewards: [] }
+		{ id: "4A08010000000002", x: 5.92d, y: 2.35d, dependencies: ["4A08010000000001"]
+			tasks: [{ id: "4A08020000000201", type: "item", item: { id: "rocketnautics:titanium_sheet", count: 1 }, count: 8L }]
+			rewards: [] }
+		{ id: "4A08010000000003", x: 2.88d, y: 6.40d, dependencies: ["4A08010000000029"]
+			tasks: [{ id: "4A08020000000301", type: "item", item: { id: "minecraft:netherite_scrap", count: 1 }, count: 2L }]
+			rewards: [] }
+		{ id: "4A08010000000004", x: 5.92d, y: 6.40d, shape: "circle", size: 1.75d, dep_line_visibility: { "4A08010000000001": false }, dependencies: ["4A08010000000001", "4A08010000000003", "4A0701000000001D"]
+			tasks: [{ id: "4A08020000000401", type: "item", item: { id: "rocketnautics:titanium_alloy", count: 1 }, count: 4L }]
+			rewards: [] }
+		{ id: "4A08010000000005", x: 8.60d, y: 6.40d, dependencies: ["4A08010000000004"]
+			tasks: [{ id: "4A08020000000501", type: "item", item: { id: "rocketnautics:titanium_alloy_sheet", count: 1 }, count: 4L }]
+			rewards: [] }
+		{ id: "4A08010000000006", x: 2.88d, y: 0.40d, dependencies: ["4A0801000000002A"]
+			tasks: [{ id: "4A08020000000601", type: "item", item: { id: "create:sturdy_sheet", count: 1 }, count: 6L }]
+			rewards: [] }
+		{ id: "4A08010000000007", x: 11.28d, y: 6.40d, shape: "circle", size: 1.75d, dep_line_visibility: { "4A08010000000002": false, "4A08010000000006": false }, dependencies: ["4A08010000000002", "4A08010000000005", "4A08010000000006"]
+			tasks: [{ id: "4A08020000000701", type: "item", item: { id: "rocketnautics:titanium_nozzle", count: 1 } }]
+			rewards: [] }
+		{ id: "4A08010000000008", x: 14.70d, y: 6.40d, shape: "hexagon", size: 2.50d, dependencies: ["4A08010000000007", "4A07010000000011", "4A0B010000000001"]
+			tasks: [{ id: "4A08020000000801", type: "item", item: { id: "rocketnautics:rocket_thruster", count: 1 } }]
+			rewards: [] }
+		{ id: "4A08010000000009", x: 0.00d, y: 8.15d, icon: { id: "tfmg:kerosene_bucket", count: 1 }, dependencies: ["4A07010000000016", "4A0701000000001E"]
+			tasks: [{ id: "4A08020000000901", type: "checkmark", icon: { id: "tfmg:kerosene_bucket", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0801000000000A", x: 11.28d, y: 3.90d, dependencies: ["4A08010000000005"]
+			tasks: [{ id: "4A08020000000A01", type: "item", item: { id: "rocketnautics:titanium_casing", count: 1 }, count: 2L }]
+			rewards: [] }
+		{ id: "4A0801000000000B", x: 17.75d, y: 3.90d, dependencies: ["4A08010000000008", "4A0801000000002B"]
+			tasks: [{ id: "4A08020000000B01", type: "item", item: { id: "rocketnautics:magnetic_stabilizer", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0801000000000C", x: 17.75d, y: 6.40d, optional: true, dependencies: ["4A08010000000008"]
+			tasks: [{ id: "4A08020000000C01", type: "item", item: { id: "rocketnautics:separator", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0801000000000D", x: 20.43d, y: 3.90d, shape: "hexagon", size: 1.75d, icon: { id: "rocketnautics:sputnik", count: 1 }, dep_line_visibility: { "4A08010000000009": false }, dependencies: ["4A08010000000008", "4A08010000000009", "4A0801000000000B"]
+			tasks: [{ id: "4A08020000000D01", type: "dimension", dimension: "rocketnautics:deep_space" }]
+			rewards: [] }
+		{ id: "4A0801000000000E", x: 23.48d, y: 1.98d, icon: { id: "rocketnautics:raw_titanium", count: 1 }, dependencies: ["4A0801000000000D"]
+			tasks: [{ id: "4A08020000000E01", type: "checkmark", icon: { id: "rocketnautics:raw_titanium", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0801000000000F", x: 23.48d, y: 3.90d, shape: "circle", size: 1.75d, icon: { id: "rocketnautics:lunar_regolith", count: 1 }, dependencies: ["4A0801000000000D"]
+			tasks: [{ id: "4A08020000000F01", type: "dimension", dimension: "rocketnautics:moon" }]
+			rewards: [{ id: "4A08040000000F01", type: "item", item: { id: "rocketnautics:titanium_alloy", count: 4 } }] }
+		{ id: "4A08010000000010", x: 26.52d, y: 0.22d, shape: "diamond", size: 1.40d, dependencies: ["4A0801000000000F"]
+			tasks: [{ id: "4A08020000001001", type: "item", item: { id: "rocketnautics:raw_titanium", count: 1 }, count: 32L }]
+			rewards: [] }
+		{ id: "4A08010000000011", x: 26.52d, y: 1.98d, icon: { id: "createoreexcavation:drilling_machine", count: 1 }, dependencies: ["4A0801000000000F", "4A0B01000000000F"]
+			tasks: [{ id: "4A08020000001101", type: "checkmark", icon: { id: "createoreexcavation:drilling_machine", count: 1 } }]
+			rewards: [] }
+		{ id: "4A08010000000012", x: 26.52d, y: 3.90d, shape: "hexagon", size: 1.75d, icon: { id: "rocketnautics_addon:mars_soil", count: 1 }, dependencies: ["4A0801000000000F"]
+			tasks: [{ id: "4A08020000001201", type: "dimension", dimension: "rocketnautics_addon:mars" }]
+			rewards: [] }
+		{ id: "4A08010000000013", x: 29.65d, y: 0.00d, shape: "diamond", size: 1.40d, dependencies: ["4A08010000000012"]
+			tasks: [{ id: "4A08020000001301", type: "item", item: { id: "rocketnautics_addon:desh_ingot", count: 1 }, count: 4L }]
+			rewards: [] }
+		{ id: "4A08010000000014", x: 29.65d, y: 3.90d, shape: "diamond", size: 1.40d, dependencies: ["4A08010000000012"]
+			tasks: [{ id: "4A08020000001401", type: "item", item: { id: "rocketnautics_addon:siderite_ingot", count: 1 }, count: 4L }]
+			rewards: [] }
+		{ id: "4A08010000000015", x: 29.65d, y: 1.95d, shape: "diamond", size: 1.40d, dependencies: ["4A08010000000012"]
+			tasks: [{ id: "4A08020000001501", type: "item", item: { id: "rocketnautics_addon:tridymite_ingot", count: 1 }, count: 2L }]
+			rewards: [] }
+		{ id: "4A08010000000016", x: 26.52d, y: 7.20d, shape: "diamond", size: 1.40d, dependencies: ["4A0801000000000F"]
+			tasks: [{ id: "4A08020000001601", type: "item", item: { id: "createpropulsion:platinum_ingot", count: 1 }, count: 8L }]
+			rewards: [] }
+		{ id: "4A08010000000017", x: 32.15d, y: 3.90d, dep_line_visibility: { "4A0801000000000B": false }, dependencies: ["4A08010000000014", "4A0801000000000B"]
+			tasks: [{ id: "4A08020000001701", type: "item", item: { id: "cosmonauticsdeepair:gravity_generator", count: 1 } }]
+			rewards: [] }
+		{ id: "4A08010000000018", x: 32.15d, y: 1.95d, dep_line_visibility: { "4A08010000000007": false, "4A0801000000002C": false, "4A0801000000008D": false }, dependencies: ["4A08010000000007", "4A08010000000015", "4A0801000000002C", "4A0801000000008D"]
+			tasks: [{ id: "4A08020000001801", type: "item", item: { id: "rocketnautics:jetpack", count: 1 } }]
+			rewards: [] }
+		{ id: "4A08010000000019", x: 34.45d, y: 3.90d, shape: "gear", icon: { id: "minecraft:andesite", count: 1 }, dep_line_visibility: { "4A08010000000011": false, "4A0801000000000E": false }, dependencies: ["4A08010000000017", "4A08010000000018", "4A08010000000011", "4A0801000000000E"]
+			tasks: [{ id: "4A08020000001901", type: "checkmark", icon: { id: "minecraft:andesite", count: 1 } }]
+			rewards: [{ id: "4A08040000001901", type: "item", item: { id: "minecraft:firework_rocket", count: 16 } }] }
+		{ id: "4A0801000000001A", x: 5.92d, y: 8.32d, optional: true, dependencies: ["4A08010000000003"]
+			tasks: [{ id: "4A08020000001A01", type: "item", item: { id: "irons_artifice:clockwork_rifle", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0801000000001B", x: 8.60d, y: 2.35d, optional: true, dependencies: ["4A08010000000002"]
+			tasks: [{ id: "4A08020000001B01", type: "item", item: { id: "kubejs:titanium_prospectors_pick", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0801000000001C", x: 11.28d, y: 2.35d, optional: true, dep_line_visibility: { "4A0801000000008D": false }, dependencies: ["4A0801000000001B", "4A0801000000008D"]
+			tasks: [{ id: "4A08020000001C01", type: "item", item: { id: "kubejs:netherite_prospectors_pick", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0801000000008D", x: 5.92d, y: 4.47d, dependencies: ["4A08010000000003"]
+			tasks: [{ id: "4A08020000008D01", type: "item", item: { id: "minecraft:netherite_ingot", count: 1 } }]
+			rewards: [] }
+		{ id: "4A08010000000067", x: 5.92d, y: 0.80d, dependencies: ["4A08010000000001"]
+			tasks: [{ id: "4A08020000006701", type: "item", item: { id: "rocketnautics:titanium_block", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0801000000006E", x: 8.60d, y: 3.90d, dependencies: ["4A08010000000002"]
+			tasks: [{ id: "4A08020000006E01", type: "item", item: { id: "rocketnautics:copper_nozzle", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0801000000007E", x: 29.65d, y: 5.65d, optional: true, dependencies: ["4A08010000000012"]
+			tasks: [{ id: "4A08020000007E01", type: "item", item: { id: "rocketnautics_addon:raw_platinum", count: 1 } }]
+			rewards: [] }
+		{ id: "4A08010000000072", x: 29.65d, y: 7.20d, optional: true, dependencies: ["4A08010000000016"]
+			tasks: [{ id: "4A08020000007201", type: "item", item: { id: "createpropulsion:vector_thruster", count: 1 } }]
+			rewards: [] }
+		{ id: "4A080100000000A1", x: 11.28d, y: 8.32d, optional: true, dependencies: ["4A08010000000005"]
+			tasks: [{ id: "4A0802000000A101", type: "item", item: { id: "rocketnautics:copper_anchor_boots", count: 1 } }]
+			rewards: [] }
+		{ id: "4A080100000000A4", x: 34.45d, y: 1.95d, optional: true, dependencies: ["4A08010000000018"]
+			tasks: [{ id: "4A0802000000A401", type: "item", item: { id: "create_sa:copper_magnet", count: 1 } }]
+			rewards: [] }
+		{ id: "4A08010000000028", x: 0.00d, y: 2.35d, shape: "diamond", size: 1.40d, dependencies: ["4A0701000000000B"]
+			tasks: [{ id: "4A08020000002801", type: "item", item: { id: "rocketnautics:raw_titanium", count: 1 }, count: 8L }]
+			rewards: [] }
+		{ id: "4A08010000000029", x: 0.00d, y: 6.40d, shape: "diamond", size: 1.40d, dependencies: ["4A0701000000000B"]
+			tasks: [{ id: "4A08020000002901", type: "item", item: { id: "minecraft:ancient_debris", count: 1 }, count: 2L }]
+			rewards: [] }
+		{ id: "4A0801000000002A", x: 0.00d, y: 0.40d, shape: "diamond", size: 1.40d, dependencies: ["4A0B01000000000C"]
+			tasks: [{ id: "4A08020000002A01", type: "item", item: { id: "minecraft:obsidian", count: 1 }, count: 6L }]
+			rewards: [] }
+		{ id: "4A0801000000002B", x: 14.70d, y: 3.90d, shape: "diamond", size: 1.40d, dependencies: ["4A0801000000000A"]
+			tasks: [{ id: "4A08020000002B01", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 24L }, { id: "4A08020000002B02", type: "item", item: { id: "minecraft:raw_copper", count: 1 }, count: 16L }, { id: "4A08020000002B03", type: "item", item: { id: "minecraft:raw_iron", count: 1 }, count: 16L }]
+			rewards: [] }
+		{ id: "4A0801000000002C", x: 2.88d, y: 4.65d, shape: "diamond", size: 1.40d, dependencies: ["4A08010000000029"]
+			tasks: [{ id: "4A08020000002C01", type: "item", item: { id: "minecraft:netherite_upgrade_smithing_template", count: 1 } }, { id: "4A08020000002C02", type: "item", item: { id: "minecraft:diamond", count: 1 }, count: 7L }]
+			rewards: [] }
+	]
+	quest_links: [
+
+	]
+	images: [ ]
+}

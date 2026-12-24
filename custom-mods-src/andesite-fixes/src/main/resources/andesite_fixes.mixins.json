@@ -1,0 +1,13 @@
+{
+  "required": false,
+  "package": "andesite.fixes.mixin",
+  "plugin": "andesite.fixes.FixPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "AutoSaveMixin", "BackpackPumpMixin", "BlueprintMixin", "BoatManagerMixin", "BookMixin", "ChainEditMixin", "ChunkSaveMixin", "ComparatorMixin", "ContraptionMixin", "CreateBreakMixin", "CreateDupeFixMixin",
+    "FoundBuildingMixin", "FoundLootMixin", "ItemRequirementMixin", "LargeTransformerMixin", "LocateBiomeMixin", "PistonMixin", "PackAddressMixin", "PackHostMixin", "PlaceSpringMixin", "PortableEngineMixin", "ShipSplitMixin", "TfmgReservoirMixin", "TorsionalAnchorMixin",
+    "ChainPackageMixin", "ChainPaymentMixin", "CoinPriceMixin", "MailBoxMixin", "MobilePackagerMixin", "OneBackpackPumpMixin", "ReleaseItemMixin", "TickerEditMixin", "TickerMenuMixin", "TickerRefundMixin", "TickerSlotMixin"
+  ],
+  "client": ["ClientExtensionsMixin", "SkewerModelMixin", "StarTextureMixin"],
+  "injectors": { "defaultRequire": 0 }
+}

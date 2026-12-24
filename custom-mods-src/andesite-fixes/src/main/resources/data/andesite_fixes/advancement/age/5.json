@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "simulated"
+    }
+  ],
+  "criteria": {
+    "physics_assembler": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "simulated:physics_assembler"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "physics_assembler"
+    ]
+  ]
+}

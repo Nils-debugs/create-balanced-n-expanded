@@ -1,0 +1,48 @@
+# Mods of other people never go into git.
+# My own two are the exception. The two in bundled-mods.txt are only needed on the PC that builds the pack.
+*.jar
+*.jar.*
+!/overrides/mods/andesite-fixes-*.jar
+!/overrides/mods/andesite-veins-*.jar
+
+# The finished pack is a download on the releases page
+/dist/
+*.mrpack
+*.zip
+
+# Worlds, logs and other things the game writes
+crash-reports/
+logs/
+saves/
+backups/
+screenshots/
+journeymap/
+XaeroWaypoints/
+/xaero/
+.mixin.out/
+*.log
+*.db
+
+# Personal settings and lists
+/options.txt
+/overrides/options.txt
+servers.dat
+usercache.json
+usernamecache.json
+username-cache.json
+player-volumes.properties
+**/config/jei/world/
+ops.json
+whitelist.json
+banned-ips.json
+banned-players.json
+.env
+*.key
+*.pem
+
+# Build leftovers
+/custom-mods-src/*/build/
+/custom-mods-src/*/logs/
+__pycache__/
+.DS_Store
+Thumbs.db

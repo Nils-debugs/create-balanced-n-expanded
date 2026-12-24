@@ -1,0 +1,43 @@
+{
+  "values": [
+    "minecraft:jagged_peaks",
+    "minecraft:frozen_peaks",
+    "minecraft:stony_peaks",
+    "minecraft:snowy_slopes",
+    "minecraft:grove",
+    "minecraft:meadow",
+    "minecraft:cherry_grove",
+    {
+      "id": "still_life:barren_peaks",
+      "required": false
+    },
+    {
+      "id": "still_life:snowy_peaks",
+      "required": false
+    },
+    {
+      "id": "still_life:snowy_barren_peaks",
+      "required": false
+    },
+    {
+      "id": "still_life:alpine_tundra",
+      "required": false
+    },
+    {
+      "id": "still_life:alpine_plains",
+      "required": false
+    },
+    {
+      "id": "still_life:alpine_heathlands",
+      "required": false
+    },
+    {
+      "id": "still_life:boreal_alpine_tundra",
+      "required": false
+    },
+    {
+      "id": "still_life:snowy_boreal_alpine_tundra",
+      "required": false
+    }
+  ]
+}

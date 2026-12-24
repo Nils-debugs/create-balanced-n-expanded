@@ -1,0 +1,767 @@
+{
+	chapter_group.4A00000000000001.title: "The Ages"
+	chapter_group.4A00000000000002.title: "Optional Ages"
+	chapter.4A00000000000000.title: "Start Here"
+	quest.4A00010000000001.title: "Welcome"
+	quest.4A00010000000001.quest_desc: ["Welcome to Create: Balanced \\& Expanded. This pack bridges the gap between the usual Create pack and big tech packs like TerraFirmaGreg: it adds ore veins, a progression from age to age, airships and space travel. You go from your first stone pickaxe all the way to rockets, one age at a time. Each age has its own chapter in the list on the left.", "", "The ages go Stone, Copper and Bronze, Iron and Mechanical, Steel and Brass, Electricity and Industry, Aeronautics, Petrochemicals and finally Space.", "", "There are no shortcuts between ages. Each one ends with a gate quest, the big hexagon with a star in its name, and the gate item always needs something from the age before. Work through the quests from left to right and you'll never run out of things to do.", "", "Tick the box below when you're ready."]
+	quest.4A00010000000002.title: "How to Read This Book"
+	quest.4A00010000000002.quest_desc: ["Lines show what comes after what. A quest opens once every quest leading into it is done.", "", "The shapes tell you what kind of quest it is:", "- A diamond is a raw material, something to dig, pick or hunt for. Its task asks for a first load, and the line under the title tells you roughly how much the whole age takes.", "- The big hexagon is the age gate. You need it to move on.", "- A large circle is a key item. A lot of the age is built from it.", "- A small circle is a step along the way, a tool or a side product.", "- Faded quests are optional.", "", "Everything you craft has a line that starts with You'll need. It lists what goes in, for the whole amount the quest asks for. Click the item in the task to open the recipe itself in JEI.", "", "If a quest needs several earlier ones, only one line is drawn. Open the quest to see the full list.", "", "A team shares its progress. If your friends are already further along, join their team and the quests they finished count for you as well."]
+	quest.4A00010000000003.title: "JEI and Ponder"
+	quest.4A00010000000003.quest_desc: ["JEI is the item list on the right side of your inventory. Hover over anything and press R to see how it's made, or U to see what it's used for.", "", "Create machines also come with Ponder scenes. Hover a Create block in your inventory and hold W, and a short animation shows you how to place and power it. It's worth watching the first few.", "", "Sometimes two mods use the same recipe. At a crafting table a small button next to the result lets you pick the one you want. Crafters and saws can't ask you, so put a filter in a saw when it makes the wrong thing."]
+	quest.4A00010000000005.title: "Rules of the Land"
+	quest.4A00010000000005.quest_desc: ["A few things work differently here than in the normal game:", "", "- Ore comes in veins hidden in the rock. Small ones turn up every few chunks, big ones far less often. Now and then a bed of flowers gives a small one away. Between veins there's only a thin scatter of loose ore.", "- A plain furnace won't turn iron ore into ingots. You'll need the Bloomery from Age 2.", "- Ore Excavation veins never run out, on Earth or in space, but you'll need a drilling machine to tap them.", "- Every player can claim 20 chunks, and a team gets 16 more on top."]
+	quest.4A00010000000006.title: "Credits"
+	quest.4A00010000000006.quest_desc: ["Create: Balanced \\& Expanded is made by nilsart: pack design, scripts, quests and two mods.", "", "It stands on the work of a lot of mod authors. The main ones:", "- Create: simibubi and the Create team", "- Create Aeronautics: Simulated Team", "- Create: Cosmonautics: webyep-art, M_W_K", "- Create Cosmonautics Expansion (Mars): Devina_X", "- Cosmonautics Deep Air: borbop", "- Create: The Factory Must Grow: DrMangoTea, Pepa, Luna", "- Create: Ironworks and Create: Ultimate Factory: robinfrt", "- Create Crafts and Additions: MRH0", "- Create Metallurgy: Luc_Creeper74", "- Create Ore Excavation: tom5454", "- Create Propulsion: Sergey Feduk and contributors", "- Create: Dreams n' Desires: LopyLuna", "- Create Big Cannons: rbasamoyai", "- Create: Flight Control: AceVolca", "- Andesite Veins: made for this pack, with vein shapes and numbers after TerraFirmaCraft and TerraFirmaGreg", "- Still Life and Lithosphere: Jayzet", "- Still Life Restoned: Ppengy", "- Biomes O' Plenty: Adubbz, Forstride", "- Farmer's Delight: vectorwing", "- CC: Tweaked: Daniel Ratcliffe, Aaron Mills, SquidDev", "- Open Parties and Claims: Xaero96 and contributors", "- FTB Quests: FTB Team", "- KubeJS: latvian.dev", "- Just Enough Items: mezz", "", "Every other mod belongs to its own authors. The Mods button on the title screen has the full list."]
+	chapter.4A06000000000000.title: "Optional Age: Comforts"
+	quest.4A06010000000001.title: "Comforts"
+	quest.4A06010000000001.quest_desc: ["Nothing in this chapter is required. These are the little things that make life nicer, and each row opens when you reach the age it belongs to."]
+	quest.4A06010000000002.title: "Cooking Pot"
+	quest.4A06010000000002.quest_desc: ["Full meals fill you up for much longer than raw food. The cooking pot is where they're made.", "", "You'll need: Brick x2, Wooden Shovel x1, Iron Ingot x5, Water Bucket x1."]
+	quest.4A06010000000003.title: "Kitchen Knife"
+	quest.4A06010000000003.quest_desc: ["Cuts food on the cutting board and gets straw from grass.", "", "You'll need: Iron Ingot x1, Stick x1."]
+	quest.4A06010000000004.title: "Wok and Stockpot"
+	quest.4A06010000000004.quest_desc: ["More pots, more recipes. Worth it if you enjoy cooking.", "", "You'll need: Iron Ingot x7."]
+	quest.4A06010000000005.title: "Bonsai Pot"
+	quest.4A06010000000005.quest_desc: ["Grows a tiny tree that drops logs and saplings forever. No more chopping forests for charcoal.", "", "You'll need: Brick x4, Iron Sheet x1."]
+	quest.4A06010000000006.title: "Claim Block"
+	quest.4A06010000000006.quest_desc: ["Protects the blocks of your ship so nobody else can take it apart. It needs a compass.", "", "You'll need: Framed Glass Pane x1, Iron Sheet x3, Compass x1, Orange Dye x1, Black Dye x1."]
+	quest.4A0601000000001E.title: "Backpack"
+	quest.4A0601000000001E.quest_desc: ["Leather, string and a chest. More room in your pocket, and you can upgrade it with better metals later."]
+	quest.4A0601000000001F.title: "Stove"
+	quest.4A0601000000001F.quest_desc: ["Cooks on top like a campfire, without the smoke.", "", "You'll need: Iron Ingot x3, Bricks x4, Campfire x1."]
+	chapter.4A01000000000000.title: "Age 1: Stone"
+	quest.4A01010000000001.title: "Replacement Books"
+	quest.4A01010000000001.quest_desc: ["Lost your quest book? Tick the box and you'll get a new one. This quest resets, so you can come back whenever you need another.", "", "You can also craft one from a book and a piece of string."]
+	quest.4A01010000000002.title: "Wood and Sticks"
+	quest.4A01010000000002.quest_subtitle: "The whole age takes about 12 logs"
+	quest.4A01010000000002.quest_desc: ["Every journey starts by punching a tree. It's slow by hand, but it works. Turn the logs into planks and the planks into sticks.", "", "Keep chopping for a bit. Wood goes into your tools, your first charcoal and your chests.", "", "You'll need: Planks x4.", "", "In Age 2 it goes into Smith's Hammer, Bronze Pickaxe and Bronze Prospector's Pick.", "Later it shows up again in Age 3 (Iron Hammer and Iron Pickaxe) and Age 4a (Wrench and Steel Hammer)."]
+	quest.4A01010000000003.title: "Flint"
+	quest.4A01010000000003.quest_desc: ["Gravel drops a piece of flint now and then when you dig it up. One is enough for a campfire, and a second one makes a kitchen knife."]
+	quest.4A01010000000006.title: "Stone Sword"
+	quest.4A01010000000006.quest_desc: ["A stone sword, made the usual way. It won't win any duels, but it keeps the zombies honest on your first nights.", "", "You'll need: Cobblestone x2, Stick x1."]
+	quest.4A01010000000007.title: "Stone Pickaxe"
+	quest.4A01010000000007.quest_desc: ["This one can mine copper, tin, coal and iron ore, so it carries you through the first two ages.", "", "You'll need: Cobblestone x3, Stick x2.", "", "In Age 2 it mines the copper and tin you need for bronze."]
+	quest.4A01010000000008.title: "Stone Axe"
+	quest.4A01010000000008.quest_desc: ["Gets through logs a lot quicker than your fists. You'll be chopping plenty of wood for charcoal soon.", "", "You'll need: Cobblestone x3, Stick x2."]
+	quest.4A01010000000009.title: "Stone Shovel"
+	quest.4A01010000000009.quest_desc: ["Not strictly needed, but Age 2 has you digging clay, and a shovel makes that a lot less dull.", "", "You'll need: Cobblestone x1, Stick x2."]
+	quest.4A0101000000000A.title: "Campfire"
+	quest.4A0101000000000A.quest_desc: ["A cheap way to cook your first meals without burning fuel. With flint in the middle you can build one before you've found any coal. Once you have coal, the normal recipe works too.", "", "You'll need: Stick x3, Flint x1, Logs x3."]
+	quest.4A0101000000000D.title: "★ Furnace"
+	quest.4A0101000000000D.quest_desc: ["The first age gate, and an easy one: eight cobblestone in a ring. Once it's standing, Age 2 is open.", "", "You'll need: Cobblestone x8.", "", "In Age 2 it goes into The Bloomery."]
+	quest.4A0101000000000E.title: "Charcoal"
+	quest.4A0101000000000E.quest_desc: ["Smelt logs in your new furnace to get charcoal. It's your fuel until you find coal, and it's also the carbon that goes into bronze.", "", "You'll need: Logs x8.", "", "In Age 2 it goes into Bronze Blend and Blackpowder.", "Later it shows up again in Age 3 (Graphite)."]
+	quest.4A0101000000000F.title: "Torches"
+	quest.4A0101000000000F.quest_desc: ["Charcoal on a stick gives you four torches. You'll want a stack before heading underground.", "", "You'll need: Coal or Charcoal x4, Stick x4."]
+	quest.4A01010000000010.title: "Prospecting"
+	quest.4A01010000000010.quest_desc: ["Ore here comes in veins. A vein can hold a few dozen blocks or many thousands, and the bigger it is, the rarer it is and the deeper it lies. Small veins sit 5 to 45 blocks under the ground, wherever the ground is, even in a mountain. Veins of a few hundred blocks lie around Y 0 to 20, the big ones below Y 0 and the giant ones close to the bottom of the world.", "", "Big veins often hold two or three ores that belong together, like copper with zinc or tin, or iron with coal. The land above matters too: deserts are full of coal and gold, and the other landscapes each lean a little towards one or two ores. In between the veins there's only a thin scatter of loose ore in the stone, and none at all of lead, nickel, lithium, diamond, emerald or platinum.", "", "Now and then a small vein just under the ground gives itself away with a flower bed: a ragged dry patch of coarse dirt with grass growing back in from the edge, three or four blocks across, thick with one kind of flower. The flower tells you the ore:", "", "- Coal: peony", "- Copper: orange tulip", "- Tin: oxeye daisy", "- Iron: red tulip", "- Zinc: blue orchid", "- Gold: dandelion", "- Lead: azure bluet", "- Nickel: lily of the valley", "", "Dig into the patch first. Half of them hide a handful of ore right under the dirt. The vein itself lies deeper, so keep going down.", "", "On sand there are no flowers, only a small patch of sand with a few dead bushes on it. There's a vein below, but you'll have to dig or read with a pick to find out which ore.", "", "Most veins have no flowers at all, and the deeper ones never do. That's what the prospector's pick in the next quest is for. Tick the box once you've read this."]
+	quest.4A01010000000011.title: "A Place for Your Things"
+	quest.4A01010000000011.quest_desc: ["Eight planks around an empty middle. Your inventory will thank you.", "", "You'll need: Planks x8.", "", "Later it shows up again in Age 4a (Toolbox) and Age 4b (Vein Atlas)."]
+	quest.4A01010000000013.title: "Flint Kitchen Knife"
+	quest.4A01010000000013.quest_desc: ["Farmer's Delight's kitchen knife: flint on a stick. Use it on a cutting board, or on grass to collect straw.", "", "You'll need: Flint x1, Stick x1."]
+	quest.4A01010000000012.title: "Stone Prospector's Pick"
+	quest.4A01010000000012.quest_desc: ["Two pieces of cobblestone, a stick and some string. Right-click, either on a block or into the air, and the pick reads a box in the direction you're looking: 24 blocks ahead, 16 wide and 16 high.", "", "The best way to use it is to look straight down, read, walk about 25 blocks and read again. You'll hit a vein every few tries. A certain ore takes longer, so pick it up and make a second one if you have to.", "", "It names every ore that has a vein inside that box. Loose ore doesn't count. A pick lasts about 33 readings, one every two seconds.", "", "String comes from spiders, or three straw in a crafting grid make one. Cutting grass with a kitchen knife drops straw.", "", "You'll need: Cobblestone x2, Stick x1, String x1."]
+	quest.4A01010000000014.title: "Wooden Pickaxe"
+	quest.4A01010000000014.quest_desc: ["Three planks over two sticks, the same as always. It won't last long, but it gets you to stone, and stone is what this age is about.", "", "You'll need: Planks x3, Stick x2."]
+	quest.4A01010000000028.title: "Stone"
+	quest.4A01010000000028.quest_subtitle: "That covers the whole age"
+	quest.4A01010000000028.quest_desc: ["Dig down a few blocks and fill up on cobblestone. Nearly everything in this age is made from it: the pickaxe, the axe, the furnace and your first prospector's pick.", "", "Bring a little more than you think you need. You'll want some for a wall and a roof, too."]
+	quest.4A01010000000029.title: "String"
+	quest.4A01010000000029.quest_subtitle: "That covers the whole age"
+	quest.4A01010000000029.quest_desc: ["Spiders drop it at night, and cobwebs give it up to a sword. Every prospector's pick needs one piece to tie the head to the stick, so pick up spares while you're at it.", "", "Three straw in a crafting grid make one too. Cutting grass with a kitchen knife drops straw.", "", "In Age 2 it goes into Bronze Prospector's Pick and Copper Prospector's Pick.", "Later it shows up again in Age 3 (Engineer's Goggles and Iron Prospector's Pick) and Age 4a (Steel Prospector's Pick)."]
+	chapter.4A02000000000000.title: "Age 2: Copper and Bronze"
+	quest.4A02010000000001.title: "Find Copper"
+	quest.4A02010000000001.quest_subtitle: "About 40 for the whole age"
+	quest.4A02010000000001.quest_desc: ["A bed of orange tulips means copper below. You won't find one over every vein, so keep your prospector's pick at hand.", "", "Small copper veins lie 5 to 45 blocks under the ground. The big ones sit deeper and often come with zinc or tin. Plains and highlands have a bit more of it. Most of it ends up as bronze, so stay a while once you've found a vein.", "", "Later it shows up again in Age 4b (Crushed Copper)."]
+	quest.4A02010000000002.title: "Copper Ingots"
+	quest.4A02010000000002.quest_desc: ["Raw copper smelts straight into copper ingots in your furnace.", "", "You'll need: Raw Copper x9.", "", "In Age 3 it goes into Diving Gear.", "Later it shows up again in Age 4a (Brass and Copper Casing) and Age 4b (Iron and Copper Rods)."]
+	quest.4A02010000000003.title: "Find Tin"
+	quest.4A02010000000003.quest_subtitle: "About 16 for the whole age"
+	quest.4A02010000000003.quest_desc: ["Oxeye daisies on a flower bed mean tin, usually 5 to 25 blocks down. Highlands, beaches, rivers and the cold north have a bit more of it.", "", "You only need one tin for every three copper, so this is the shorter trip."]
+	quest.4A02010000000004.title: "Tin Ingots"
+	quest.4A02010000000004.quest_desc: ["Smelt the raw tin and you've got tin ingots. Bronze is only a step away.", "", "You'll need: Raw Tin x4."]
+	quest.4A02010000000005.title: "Bronze Blend"
+	quest.4A02010000000005.quest_desc: ["Bronze starts as a blend: three copper ingots, one tin ingot and a piece of coal or charcoal give you two Bronze Blend.", "", "Four blend takes six copper, two tin and two charcoal.", "", "You'll need: Copper Ingot x6, Tin Ingot x2, Coal or Charcoal x2."]
+	quest.4A02010000000006.title: "Bronze"
+	quest.4A02010000000006.quest_desc: ["Smelt the blend and each one becomes a bronze ingot.", "", "Once you have a mixer in Age 3 you can skip the blend: three copper and one tin make four bronze there, which is a much better deal.", "", "You'll need: Bronze Blend x8.", "", "Later it shows up again everywhere: bronze shafts, bronze tools and the bronze prospector's pick carry you through Age 3."]
+	quest.4A02010000000007.title: "Smith's Hammer"
+	quest.4A02010000000007.quest_desc: ["Hammers are crafting tools here. They flatten ingots into sheets and lose a bit of durability each time.", "", "A hammer also mines a 3 by 3 area, a little slower than a pickaxe. Copper hammers do the same job but wear out sooner.", "", "You'll need: Bronze Ingot x5, Stick x2.", "", "In Age 3 it goes into Iron Sheets.", "Later it shows up again in Age 4a (Golden Sheets)."]
+	quest.4A02010000000008.title: "Hammered Sheets"
+	quest.4A02010000000008.quest_desc: ["Two ingots and a hammer give you one sheet. Five bronze sheets take ten ingots.", "", "Hammering by hand wastes half the metal. The mechanical press in Age 3 makes sheets one for one, so only hammer what you actually need right now.", "", "You'll need: Bronze Ingot x10, Bronze Hammer x1."]
+	quest.4A02010000000009.title: "Bronze Pickaxe"
+	quest.4A02010000000009.quest_desc: ["Three bronze ingots over two sticks. It's quicker and tougher than stone, and it'll be your main pickaxe for a while.", "", "You'll need: Bronze Ingot x3, Stick x2."]
+	quest.4A0201000000000A.title: "Bronze Axe"
+	quest.4A0201000000000A.quest_desc: ["A bronze axe makes short work of trees. Handy, since charcoal eats a lot of logs.", "", "You'll need: Bronze Ingot x3, Stick x2."]
+	quest.4A0201000000000B.title: "Bronze Shafts"
+	quest.4A0201000000000B.quest_desc: ["Two bronze ingots stacked give you four shafts. Shafts carry rotation from block to block.", "", "Create's own recipe needs andesite alloy, which you can't make until Age 3, so bronze stands in for now.", "", "You'll need: Bronze Ingot x4.", "", "In Age 3 it goes into Mechanical Press, Mechanical Bearing and Gantry Shaft.", "Later it shows up again in Age 4a (A Pile of Cogwheels) and Age 4b (Rolling Mill)."]
+	quest.4A0201000000000C.title: "Cogwheels"
+	quest.4A0201000000000C.quest_desc: ["A shaft with four planks around it makes a cogwheel. Eight planks make a large one.", "", "Cogwheels carry rotation around corners and change its speed.", "", "You'll need: Planks x16, Shaft x4.", "", "In Age 3 it goes into Mechanical Mixer and Millstone.", "Later it shows up again in Age 4a (Precision Mechanism and A Pile of Cogwheels) and Age 4b (Launch Pad)."]
+	quest.4A0201000000000D.title: "Hand Crank"
+	quest.4A0201000000000D.quest_desc: ["Wooden slabs over a shaft. Hold right-click to turn it. It's not much power, but it's great for testing a machine before you have a real source.", "", "You'll need: Wooden Slab x3, Shaft x1."]
+	quest.4A0201000000000E.title: "Water Wheel"
+	quest.4A0201000000000E.quest_desc: ["Your first proper power source. Place it so flowing water runs over one side and it'll keep turning forever.", "", "The mechanical press in Age 3 runs happily on one of these.", "", "You'll need: Bronze or Iron Nugget x4, Stripped Wood x4, Shaft x1.", "", "In Age 3 it powers your first Create machines: the press, the mixer and the millstone."]
+	quest.4A0201000000000F.title: "★ The Bloomery"
+	quest.4A0201000000000F.quest_desc: ["The second age gate. In this pack the blast furnace is your Bloomery, and it's the only block that turns iron ore into iron ingots. Building it opens Age 3.", "", "You'll need: Bronze Sheet x5, Furnace x1, Bricks x3.", "", "Later it shows up again in Age 5 (Solid Burner)."]
+	quest.4A02010000000010.title: "Copper Tools"
+	quest.4A02010000000010.quest_desc: ["Copper tools are a small step up from stone. Bronze is better, so don't put too much into these. One pickaxe is plenty.", "", "The copper hammer works like the bronze one, it just wears out faster.", "", "You'll need: Copper Ingot x3, Stick x2."]
+	quest.4A02010000000011.title: "Blackpowder"
+	quest.4A02010000000011.quest_desc: ["Two charcoal in a grid make blackpowder, and adding redstone gets you more.", "", "You'll need it for the firearms in Age 4a. A bullet is a copper or iron ingot plus blackpowder.", "", "You'll need: Charcoal x8.", "", "Later it shows up again in Age 4a (Flintlock and Musket)."]
+	quest.4A02010000000012.title: "Bronze Prospector's Pick"
+	quest.4A02010000000012.quest_desc: ["A bronze sheet, a bronze ingot, a stick and string. It reads further than the stone one: 40 blocks ahead, 32 wide and 32 high.", "", "Same as before, it names every ore with a vein in that box, and loose ore doesn't count. About 33 readings per pick, one every two seconds.", "", "String comes from spiders, or three straw in a crafting grid make one. Cutting grass with a kitchen knife drops straw.", "", "You'll need: Bronze Sheet x1, Bronze Ingot x1, Stick x1, String x1."]
+	quest.4A02010000000013.title: "Copper Prospector's Pick"
+	quest.4A02010000000013.quest_desc: ["A copper sheet, a copper ingot, a stick and string. It reads a box 30 blocks ahead, 20 wide and 20 high.", "", "It names every ore with a vein in that box, loose ore aside. About 33 readings per pick, one every two seconds.", "", "String comes from spiders, or three straw in a crafting grid make one. Cutting grass with a kitchen knife drops straw.", "", "You'll need: Copper Sheet x1, Copper Ingot x1, Stick x1, String x1."]
+	quest.4A02010000000064.title: "Copper Sheets"
+	quest.4A02010000000064.quest_desc: ["Copper sheets go into pipes, casings and most fluid parts, so expect to make a lot of them. Two ingots and a hammer give one sheet by hand. From Age 3 on the press does it with one ingot.", "", "You'll need: Copper Ingot x2, Bronze Hammer x1.", "", "In Age 3 it goes into Fluid Tank and Diving Gear.", "Later it shows up again in Age 4b (Copper Wire and Capacitor) and Age 5 (Solid Burner and Propulsion Thruster)."]
+	quest.4A0201000000007B.title: "Fireproof Bricks"
+	quest.4A0201000000007B.quest_desc: ["Fire a fireclay ball in the furnace to get a fireproof brick. They're for anything that has to stand up to real heat.", "Fireclay is in the stone between Y minus 30 and 70. One block drops one ball.", "", "You'll need: Fireclay Ball x1."]
+	quest.4A02010000000065.title: "Tin Sheets"
+	quest.4A02010000000065.quest_desc: ["Tin sheets turn up in several Create Ironworks parts. Two tin ingots and a hammer give you one.", "", "You'll need: Tin Ingot x2, Bronze Hammer x1."]
+	quest.4A02010000000067.title: "Tin Nuggets"
+	quest.4A02010000000067.quest_desc: ["A ninth of a tin ingot, for the recipes that only want a little.", "", "You'll need: Tin Ingot x1."]
+	quest.4A02010000000068.title: "Bronze Nuggets"
+	quest.4A02010000000068.quest_desc: ["A ninth of a bronze ingot. The water wheel needs four of them.", "", "You'll need: Bronze Ingot x1.", "", "In Age 3 it goes into Depot."]
+	quest.4A02010000000073.title: "Large Cogwheel"
+	quest.4A02010000000073.quest_desc: ["Mesh a large cogwheel with a small one and the speed doubles or halves, depending on which way round they are.", "", "You'll need: Planks x4, Cogwheel x1.", "", "In Age 3 it goes into Chain Conveyor.", "Later it shows up again in Age 4a (Precision Mechanism) and Age 5 (The Helm)."]
+	quest.4A02010000000074.title: "Large Water Wheel"
+	quest.4A02010000000074.quest_desc: ["A bigger wheel gives more stress capacity, so it can drive heavier machines than the small one.", "", "You'll need: Bronze or Iron Nugget x4, Stripped Wood x4, Water Wheel x1."]
+	quest.4A0201000000007A.title: "Fireclay"
+	quest.4A0201000000007A.quest_desc: ["Fireclay is where fireproof bricks begin. It sits in the stone between Y minus 30 and 70, and in the Nether. Each block you dig drops one fireclay ball, and four balls make the block again."]
+	quest.4A0201000000006A.title: "Raw Tin Block"
+	quest.4A0201000000006A.quest_desc: ["Nine raw tin packed into one block. Good for saving chest space.", "", "You'll need: Raw Tin x9."]
+	quest.4A02010000000075.title: "Cog Crank"
+	quest.4A02010000000075.quest_desc: ["A hand crank and a cogwheel in one block. It saves you a placement and looks tidier.", "", "The Crank Wheel has the same recipe. Pick the one you want with the small button next to the result.", "", "You'll need: Hand Crank x1, Cogwheel x1."]
+	quest.4A0201000000007C.title: "Brick Reinforcement"
+	quest.4A0201000000007C.quest_desc: ["A sturdier fireproof brick, meant to go around hot machinery.", "", "You'll need: Fireproof Bricks x6."]
+	quest.4A02010000000081.title: "Copper Axe"
+	quest.4A02010000000081.quest_desc: ["Cuts wood faster than a stone axe. A fine stopgap until bronze.", "", "You'll need: Copper Ingot x3, Stick x2."]
+	quest.4A02010000000082.title: "Copper Paxel"
+	quest.4A02010000000082.quest_desc: ["Pickaxe, axe and shovel in one handle. Carry one tool instead of three.", "", "You'll need: Copper Ingot x4, Stick x2."]
+	quest.4A02010000000028.title: "Clay"
+	quest.4A02010000000028.quest_subtitle: "That covers the whole age"
+	quest.4A02010000000028.quest_desc: ["Clay sits on the bottom of rivers, lakes and swamps. Look for the grey-blue blocks under shallow water. Each block breaks into four clay balls, so three blocks are enough.", "", "It's for the bricks in the Bloomery.", "", "In Age 3 it goes into Graphite."]
+	quest.4A02010000000029.title: "Bricks"
+	quest.4A02010000000029.quest_desc: ["Fire the clay balls in your furnace, then put four bricks together to make a block. The Bloomery takes three of those blocks.", "", "You'll need: Brick x12.", "", "In Age 3 it goes into Empty Blaze Burner."]
+	chapter.4A03000000000000.title: "Age 3: Iron and Mechanical"
+	quest.4A03010000000001.title: "Find Iron"
+	quest.4A03010000000001.quest_subtitle: "About 40 for the whole age"
+	quest.4A03010000000001.quest_desc: ["Red tulips on a flower bed mean iron underneath, usually 5 to 25 blocks down. The big veins lie below Y 0, often with coal or nickel, and mountains and swamps hold the most. No tulips around? Your bronze pick reads 40 blocks deep. Your stone or bronze pickaxe can handle the ore.", "", "The mechanical press alone eats nine ingots, and andesite alloy keeps nibbling at your nuggets, so bring plenty home.", "", "Later it shows up again in Age 4b (Crushed Iron)."]
+	quest.4A03010000000003.title: "Iron Ingots"
+	quest.4A03010000000003.quest_desc: ["Put raw iron or iron ore in the Bloomery and you get iron ingots. A plain furnace won't do it, so this is why you built the Bloomery.", "", "Crushed iron from Create's crushing wheels works in the Bloomery too, once you have them.", "", "You'll need: Raw Iron x16.", "", "In Age 4a it goes into Steel and Cannon Ammunition.", "Later it shows up again in Age 4b (Iron and Copper Rods and Drill Head) and Age 6 (Industrial Iron Block and Cast Iron)."]
+	quest.4A03010000000004.title: "Iron Hammer"
+	quest.4A03010000000004.quest_desc: ["Same shape as the bronze hammer, just in iron. It works a little faster but wears out sooner, so keep the bronze one if you have it.", "", "You'll need: Iron Ingot x5, Stick x2.", "", "In Age 4a it goes into Golden Sheets."]
+	quest.4A03010000000005.title: "Andesite Alloy"
+	quest.4A03010000000005.quest_desc: ["Andesite and iron nuggets in a 2 by 2 checker pattern make andesite alloy, the backbone of nearly every Create machine.", "", "One iron ingot breaks into nine nuggets. There's also a zinc version, but only a mixer can make that one.", "", "You'll need: Iron Nugget x32, Andesite x32.", "", "In Age 4a it goes into Steam Engine, Brass Hand and The Foundry.", "Later it shows up again in Age 4b (Rolling Mill and Crushing Wheels) and Age 5 (Solid Burner and Navigation Terminal)."]
+	quest.4A03010000000006.title: "Andesite Casing"
+	quest.4A03010000000006.quest_desc: ["Strip a log with an axe, place it, then right-click it with andesite alloy. It turns into andesite casing.", "", "Most machines in this age are built around it, so make a stack.", "", "You'll need: Stripped Log x8, Andesite Alloy x8.", "", "In Age 4a it goes into Deployer and Cannon Mount.", "Later it shows up again in Age 5 (Compact Flaps)."]
+	quest.4A03010000000007.title: "Block of Iron"
+	quest.4A03010000000007.quest_desc: ["Nine iron ingots in one block. The mechanical press needs one.", "", "You'll need: Iron Ingot x9.", "", "Later it shows up again in Age 4b (Drill Head) and Age 7 (Magnetic Stabilizer)."]
+	quest.4A03010000000008.title: "Mechanical Press"
+	quest.4A03010000000008.quest_desc: ["The press is the first machine that really changes how you work. Hook it up to your water wheel with shafts and put a depot or belt two blocks below it.", "", "Anything on the depot gets pressed. Ingots become sheets one for one, with no hammer and no waste.", "", "You'll need: Shaft x1, Andesite Casing x1, Block of Iron x1.", "", "In Age 4a it makes Steel Sheets, Brass Sheets and Golden Sheets.", "Later it shows up again in Age 4b (A Lot of Andesite) and Age 5 (Platinum Sheet)."]
+	quest.4A03010000000009.title: "Depot"
+	quest.4A03010000000009.quest_desc: ["A depot holds one stack of items for a machine to work on. Put it under your press.", "", "You'll need: Andesite Alloy x1, Bronze or Iron Nugget x3, Andesite Casing x1."]
+	quest.4A0301000000000A.title: "Iron Sheets"
+	quest.4A0301000000000A.quest_desc: ["Drop iron ingots on the depot under the press and collect the sheets. You'll need a lot of these from here on.", "", "You'll need: Iron Ingot x8.", "", "In Age 4a it goes into Electron Tubes and Cannon Mount.", "Later it shows up again in Age 4b (Empty Spool and Spring Wire) and Age 5 (Super Glue)."]
+	quest.4A0301000000000B.title: "Mechanical Saw"
+	quest.4A0301000000000B.quest_desc: ["The saw cuts wood, and in this pack it also cuts belts out of dried kelp blocks, so you'll want one early.", "", "You'll need: Iron Sheet x3, Iron Ingot x1, Andesite Casing x1."]
+	quest.4A0301000000000C.title: "Belts"
+	quest.4A0301000000000C.quest_desc: ["Smelt kelp, pack nine dried kelp into a block and feed it to the saw. Out comes a belt.", "", "Belts move items between machines. Put one under your press and the whole thing runs by itself.", "", "You'll need: Dried Kelp Block x4.", "", "Later it shows up again in Age 5 (Tracks and Andesite Jetpack)."]
+	quest.4A0301000000000D.title: "Andesite Alloy Block"
+	quest.4A0301000000000D.quest_desc: ["Nine andesite alloy in one block. The basin needs one.", "", "You'll need: Andesite Alloy x9.", "", "Later it shows up again in Age 4b (Crushing Wheels)."]
+	quest.4A0301000000000E.title: "Basin"
+	quest.4A0301000000000E.quest_desc: ["The basin holds items and fluids for the mixer and the press to work on.", "", "You'll need: Andesite Alloy x2, Iron Sheet x2, Block of Andesite Alloy x1."]
+	quest.4A0301000000000F.title: "Mechanical Mixer"
+	quest.4A0301000000000F.quest_desc: ["Place the mixer two blocks above a basin and it'll mix whatever you put in. Check JEI for the whisk and the piston extension pole.", "", "In Age 4 a blaze burner under the basin heats it, and that's when the mixer really comes into its own.", "", "You'll need: Piston Extension Pole x1, Andesite Casing x2, Cogwheel x1, Whisk x1."]
+	quest.4A03010000000010.title: "Millstone"
+	quest.4A03010000000010.quest_desc: ["The millstone grinds grain into flour and gravel into flint. Ore is too hard for it. You'll need crushing wheels in Age 4b for that.", "", "You'll need: Wooden Slab x1, Andesite Casing x2, Cogwheel x1, Andesite x3."]
+	quest.4A03010000000011.title: "Windmill"
+	quest.4A03010000000011.quest_desc: ["A windmill bearing with sails on it gives power wherever there's room to spin. Hold W on the bearing to see how to put one together.", "It takes a slimeball. Slimes come out at night in swamps.", "", "You'll need: Wooden Slab x2, Slimeball x1, Andesite x1, Shaft x1."]
+	quest.4A03010000000012.title: "Mechanical Drill"
+	quest.4A03010000000012.quest_desc: ["A drill breaks whatever block is in front of it. It's great for cobblestone generators, and later for mining from a moving ship.", "", "You'll need: Andesite Alloy x3, Iron Ingot x1, Andesite Casing x1.", "", "Later it shows up again in Age 4b (Drilling Machine and Extractor)."]
+	quest.4A03010000000013.title: "Zinc Ingots"
+	quest.4A03010000000013.quest_desc: ["Smelt the raw zinc into ingots. In Age 4 zinc and copper make brass.", "", "You'll need: Raw Zinc x8.", "", "In Age 4a it goes into Brass.", "Later it shows up again in Age 5 (Copycat Wing and Andesite Jetpack) and Age 7 (Stage Separator)."]
+	quest.4A03010000000014.title: "Gold Ingots"
+	quest.4A03010000000014.quest_desc: ["Smelt it and put it aside. You'll press gold into golden sheets, and every precision mechanism starts as one.", "", "You'll need: Raw Gold x4.", "", "In Age 4a it goes into Golden Sheets.", "Later it shows up again in Age 7 (Netherite Ingot)."]
+	quest.4A03010000000015.title: "Coal"
+	quest.4A03010000000015.quest_subtitle: "That covers the whole age"
+	quest.4A03010000000015.quest_desc: ["Peonies on a flower bed point to coal, 5 to 25 blocks down. Deserts are full of it and forests have plenty, and big coal veins often carry iron too. Nine pieces become coke, and the rest keeps your furnaces going.", "", "Later it shows up again in Age 6 (Cast Iron and Coal Coke)."]
+	quest.4A03010000000016.title: "Coke"
+	quest.4A03010000000016.quest_desc: ["Smelt coal in a furnace or the Bloomery to get coke. Coke turns iron into steel, and a block of it brings a blaze burner to life.", "", "You'll need: Coal x9.", "", "In Age 4a it goes into Steel and Coke Block."]
+	quest.4A03010000000017.title: "Empty Blaze Burner"
+	quest.4A03010000000017.quest_desc: ["Iron bars in the corners, iron sheets on the sides and bricks in the middle. No trip to the Nether needed. You'll light it up in Age 4.", "", "You'll need: Iron Bars x4, Iron Sheet x4, Bricks x1.", "", "In Age 4a it goes into Blaze Burner."]
+	quest.4A03010000000018.title: "Fluid Tank"
+	quest.4A03010000000018.quest_desc: ["Copper sheets around a barrel. It holds water and lava now, and oil and fuel later on.", "", "You'll need: Copper Sheet x4, Barrel x1.", "", "Later it shows up again in Age 5 (Propulsion Thruster and Copper Jetpack)."]
+	quest.4A03010000000019.title: "Iron Pickaxe"
+	quest.4A03010000000019.quest_desc: ["Three iron ingots over two sticks. It mines everything your bronze pickaxe does, zinc, gold and redstone included. Stone and copper pickaxes break those ores without dropping a thing.", "", "You'll need: Iron Ingot x3, Stick x2."]
+	quest.4A0301000000001A.title: "Engineer's Goggles"
+	quest.4A0301000000001A.quest_desc: ["String, two glass and a golden sheet, which is one gold ingot under your press. Put them on and look at a machine to see its speed, stress and what's inside it.", "", "When something in your factory stops, these are the first thing to reach for.", "", "You'll need: String x1, Glass x2, Golden Sheet x1."]
+	quest.4A0301000000001B.title: "Diving Gear"
+	quest.4A0301000000001B.quest_desc: ["The backtank stores air and the helmet uses it under water. Without them you've got about 15 seconds of breath.", "", "Place the backtank and give it rotation to fill it up.", "", "You'll need: Copper Sheet x4, Shaft x1, Propeller x2, Block of Copper x2, Copper Ingot x5, Glass x1."]
+	quest.4A0301000000001C.title: "Iron Prospector's Pick"
+	quest.4A0301000000001C.quest_desc: ["An iron sheet, an iron ingot, a stick and string. This is the first pick that tells you how much is left: it names every vein in a box 60 blocks ahead, 40 wide and 40 high, and counts the blocks in each.", "", "Loose ore isn't listed. About 33 readings per pick, one every two seconds.", "", "String comes from spiders, or three straw in a crafting grid make one. Cutting grass with a kitchen knife drops straw.", "", "You'll need: Iron Sheet x1, Iron Ingot x1, Stick x1, String x1."]
+	quest.4A03010000000069.title: "Item Vault"
+	quest.4A03010000000069.quest_desc: ["Vaults merge into one big storage block when you place them next to each other. Great for bulk items.", "", "You'll need: Iron Sheet x2, Barrel x1."]
+	quest.4A03010000000080.title: "Mechanical Bearing"
+	quest.4A03010000000080.quest_desc: ["The mechanical bearing turns a whole structure around its axis. Windmills and lots of moving contraptions start here.", "", "It takes a slimeball. Slimes come out at night in swamps.", "", "You'll need: Wooden Slab x2, Slimeball x1, Andesite Casing x1, Shaft x1.", "", "Later it shows up again in Age 4b (Servo Motor)."]
+	quest.4A030100000000B8.title: "Clipboard"
+	quest.4A030100000000B8.quest_desc: ["Keeps notes and checklists, but its best trick is copying settings: right-click one Create block to copy, then left-click another to paste.", "", "You'll need: Andesite Alloy x1, Paper x1, Planks x1."]
+	quest.4A030100000000B9.title: "Zinc Tools"
+	quest.4A030100000000B9.quest_desc: ["Create Stuff and Additions' zinc tools: pickaxe, axe, shovel, sword and hoe. A decent set while you wait for steel.", "", "You'll need: Zinc Ingot x3, Stick x2."]
+	quest.4A03010000000064.title: "Andesite Funnel"
+	quest.4A03010000000064.quest_desc: ["Funnels pull items into or out of a container, a belt or a depot. You'll place dozens of these.", "", "You'll need: Andesite Alloy x1, Dried Kelp x1."]
+	quest.4A03010000000065.title: "Andesite Tunnel"
+	quest.4A03010000000065.quest_desc: ["A tunnel covers a belt and can split items off to the sides as they pass.", "", "You'll need: Andesite Alloy x2, Dried Kelp x2."]
+	quest.4A03010000000067.title: "Filter"
+	quest.4A03010000000067.quest_desc: ["Put a filter into a filter slot, on a saw or a basin for example, and only the items you choose get through. The brass funnels of Age 4 have a slot as well. Andesite funnels don't.", "", "You'll need: Iron Nugget x2, Wool x1."]
+	quest.4A0301000000009B.title: "Graphite"
+	quest.4A0301000000009B.quest_desc: ["Graphite is the carbon that casting moulds are made from. It's part of the Metallurgy chain.", "", "You'll need: Clay Ball x1, Coal or Charcoal x8."]
+	quest.4A030100000000AF.title: "Anvil"
+	quest.4A030100000000AF.quest_desc: ["Repairs and renames your gear. Expensive, but it'll pay for itself.", "", "You'll need: Block of Iron x3, Iron Ingot x4."]
+	quest.4A03010000000068.title: "Chain Conveyor"
+	quest.4A03010000000068.quest_desc: ["Chain conveyors carry items between shafts over long gaps where a belt won't reach.", "", "You'll need: Andesite Casing x4, Chain x4, Large Cogwheel x1."]
+	quest.4A030100000000DB.title: "Gantry Shaft"
+	quest.4A030100000000DB.quest_desc: ["Power a gantry shaft and the carriage on it slides back and forth. Handy for moving machines along a line.", "", "You'll need: Shaft x2, Redstone Dust x1."]
+	quest.4A03010000000028.title: "Andesite"
+	quest.4A03010000000028.quest_subtitle: "About 56 for the whole age"
+	quest.4A03010000000028.quest_desc: ["Andesite is the grey speckled stone you've been throwing away. Stop doing that. Two pieces go into every andesite alloy, and that alloy is in nearly every machine Create has.", "", "Later it shows up again in Age 4b (Crushing Wheels)."]
+	quest.4A03010000000029.title: "Kelp"
+	quest.4A03010000000029.quest_subtitle: "That covers the whole age"
+	quest.4A03010000000029.quest_desc: ["Belts are made of kelp here, nine pieces each. Swim out to the nearest ocean, cut the stalks at the bottom and they'll float up to you.", "", "Four belts take all 36. A small kelp farm saves you the next trip."]
+	quest.4A0301000000002A.title: "Find Zinc"
+	quest.4A0301000000002A.quest_subtitle: "That covers the whole age"
+	quest.4A0301000000002A.quest_desc: ["Blue orchids on a flower bed mean zinc, 5 to 25 blocks under the ground. Bigger veins deeper down often come with copper or lead. Use your bronze or iron pickaxe, because stone and copper ones break the ore without dropping a thing."]
+	quest.4A0301000000002B.title: "Find Gold"
+	quest.4A0301000000002B.quest_subtitle: "That covers the whole age"
+	quest.4A0301000000002B.quest_desc: ["Dandelions on a flower bed mean gold, 5 to 25 blocks down. Deserts are full of it. You don't need much of it yet."]
+	chapter.4A04000000000000.title: "Age 4a: Steel and Brass"
+	quest.4A04010000000001.title: "Coke Block"
+	quest.4A04010000000001.quest_desc: ["Nine coke in one block. It's what wakes up a blaze burner.", "", "You'll need: Coke x9."]
+	quest.4A04010000000002.title: "Lava"
+	quest.4A04010000000002.quest_subtitle: "That covers the whole age"
+	quest.4A04010000000002.quest_desc: ["Fill a bucket from a lava pool. The burner in the next step would take a magma block too, but this quest wants the bucket."]
+	quest.4A04010000000003.title: "★ Blaze Burner"
+	quest.4A04010000000003.quest_desc: ["The third age gate. Combine the empty blaze burner with a coke block and a bucket of lava or a magma block, and it comes alive.", "", "Put it under your basin and feed it coal, charcoal or coke. The mixer above becomes a heated mixer, and a whole new set of recipes opens up.", "", "You'll need: Empty Blaze Burner x1, Block of Coke x1, Lava Bucket x1."]
+	quest.4A04010000000004.title: "Steel"
+	quest.4A04010000000004.quest_desc: ["Two iron ingots and a coke in a heated mixer give you two steel ingots.", "", "There's only one steel in this pack, Create Ironworks' steel. Steel from other mods converts into it.", "", "You'll need: Iron Ingot x8, Coke x4.", "", "Later it shows up again in Age 5 (Walkers) and Age 6 (Pumpjack and Steel Cogwheels)."]
+	quest.4A04010000000005.title: "Steel Sheets"
+	quest.4A04010000000005.quest_desc: ["Press steel ingots into sheets. Airships go through a lot of them, so it's worth setting up a belt line.", "", "You'll need: Steel Ingot x8.", "", "In Age 4b it goes into Rolling Mill, Alternator and Electric Motor.", "Later it shows up again in Age 5 (Gyroscopic Mechanism and Propellers) and Age 6 (Pumpjack and Heavy Machinery Casing)."]
+	quest.4A04010000000006.title: "Brass"
+	quest.4A04010000000006.quest_desc: ["One copper and one zinc in a heated mixer give two brass ingots.", "", "You'll need: Copper Ingot x4, Zinc Ingot x4.", "", "Later it shows up again in Age 5 (Flight Control Unit and Navigation Terminal) and Age 6 (Screws and Screwdriver and Brass Jetpack)."]
+	quest.4A04010000000007.title: "Brass Sheets"
+	quest.4A04010000000007.quest_desc: ["Press brass ingots into sheets.", "", "You'll need: Brass Ingot x8.", "", "In Age 4b it goes into Alternator, Drilling Machine and Electric Motor.", "Later it shows up again in Age 5 (Solid Burner and Hot Air Burner)."]
+	quest.4A04010000000008.title: "Brass Casing"
+	quest.4A04010000000008.quest_desc: ["Right-click a placed stripped log with brass to turn it into brass casing. The more advanced machines are built on it.", "", "You'll need: Stripped Log x4, Brass Ingot x4.", "", "In Age 4b it goes into Rolling Mill, Mechanical Crafter and Drilling Machine.", "Later it shows up again in Age 5 (Physics Assembler and The Helm)."]
+	quest.4A04010000000009.title: "Rose Quartz"
+	quest.4A04010000000009.quest_desc: ["There are two ways to get rose quartz, so pick the one that suits you:", "- In the Nether: one quartz and eight redstone.", "- In the Overworld: two amethyst shards and four redstone in a heated mixer.", "", "Redstone veins lie deep, and amethyst comes from geodes.", "", "You'll need: Amethyst Shard x8, Redstone Dust x16."]
+	quest.4A0401000000000A.title: "Sand Paper"
+	quest.4A0401000000000A.quest_desc: ["Paper and sand. Hold it in your off-hand with the thing to polish in your main hand, then use it.", "", "You'll need: Paper x2, Sand x2."]
+	quest.4A0401000000000B.title: "Polished Rose Quartz"
+	quest.4A0401000000000B.quest_desc: ["Polish rose quartz with sand paper. A deployer holding sand paper can do it for you.", "", "You'll need: Rose Quartz x4."]
+	quest.4A0401000000000C.title: "Electron Tubes"
+	quest.4A0401000000000C.quest_desc: ["Polished rose quartz on an iron sheet makes an electron tube. Lots of brass machines need one.", "", "You'll need: Polished Rose Quartz x4, Iron Sheet x4.", "", "In Age 4b it goes into Mechanical Crafter, Drilling Machine and Vein Finder.", "Later it shows up again in Age 5 (Flight Control Unit and Control Desk) and Age 6 (Distillation Tower and Surface Scanner)."]
+	quest.4A0401000000000D.title: "Golden Sheets"
+	quest.4A0401000000000D.quest_desc: ["Press gold ingots into golden sheets. Every precision mechanism starts as one.", "", "You'll need: Gold Ingot x4.", "", "Later it shows up again in Age 5 (Flight Control Unit) and Age 7 (Copper Nozzle)."]
+	quest.4A0401000000000E.title: "Brass Hand"
+	quest.4A0401000000000E.quest_desc: ["Andesite alloy and four brass sheets. It's the hand that a deployer uses.", "", "You'll need: Andesite Alloy x1, Brass Sheet x4.", "", "In Age 4b it goes into Extendo Grip."]
+	quest.4A0401000000000F.title: "Deployer"
+	quest.4A0401000000000F.quest_desc: ["A deployer uses whatever it's holding on the block or belt in front of it, just like a player would.", "", "Line a few up along a belt and they'll build things step by step. That's how sequenced assembly works.", "", "You'll need: Electron Tube x2, Andesite Casing x2, Brass Hand x2.", "", "In Age 4b it makes First Sturdy Sheets.", "Later it shows up again in Age 5 (Envelopes and Gyroscopic Mechanism) and Age 6 (Steel Mechanism and Circuit Boards)."]
+	quest.4A04010000000010.title: "Steel Nuggets"
+	quest.4A04010000000010.quest_desc: ["One steel ingot breaks into nine nuggets. The precision mechanism needs them.", "", "You'll need: Steel Ingot x1."]
+	quest.4A04010000000011.title: "★ Precision Mechanism"
+	quest.4A04010000000011.quest_desc: ["The fourth age gate, and your first real assembly line. Start with a golden sheet on a belt and run it past three deployers holding, in order, a cogwheel, a large cogwheel and a steel nugget. It takes five laps.", "", "Press R on it in JEI to see every step.", "", "You'll need: Golden Sheet x2, Cogwheel x10, Large Cogwheel x10, Steel Nugget x10.", "", "In Age 4b it goes into Drilling Machine, Extractor and Mechanical Arm.", "Later it shows up again in Age 5 (Physics Assembler and The Helm)."]
+	quest.4A04010000000012.title: "Steel Hammer"
+	quest.4A04010000000012.quest_desc: ["Lasts three times as long as a bronze hammer. Only diamond and netherite hold out longer.", "", "You'll need: Steel Ingot x5, Stick x2."]
+	quest.4A04010000000013.title: "The Foundry"
+	quest.4A04010000000013.quest_desc: ["Create Metallurgy melts metal down and casts it in moulds, which gives you a second way to make steel and alloys. The foundry basin is where it starts.", "", "You'll need: Andesite Alloy x7, Refractory Mortar x1."]
+	quest.4A04010000000014.title: "Copper Casing"
+	quest.4A04010000000014.quest_desc: ["Right-click a placed stripped log with copper to get copper casing. Pumps, spouts and item drains are built on it.", "", "You'll need: Stripped Wood x4, Copper Ingot x4.", "", "In Age 4b it goes into Drilling Machine.", "Later it shows up again in Age 7 (Resilient Casing)."]
+	quest.4A04010000000015.title: "Wrench"
+	quest.4A04010000000015.quest_desc: ["Three brass sheets, a cogwheel and a stick. Right-click to rotate a block, or sneak and right-click to pick it up without breaking it. You'll use it constantly.", "", "You'll need: Brass Sheet x3, Cogwheel x1, Stick x1."]
+	quest.4A04010000000016.title: "Steel Tools"
+	quest.4A04010000000016.quest_desc: ["Steel tools outlast iron by a long way, and the steel sword is the best blade you'll get before netherite.", "", "You'll need: Steel Ingot x3, Stick x2."]
+	quest.4A04010000000017.title: "Flintlock"
+	quest.4A04010000000017.quest_desc: ["Your first firearm, made from steel, flint and steel, any log and blackpowder. It fires copper or iron bullets, and it's slow to reload.", "", "You'll need: Steel Ingot x2, Flint and Steel x1, Logs x1, Blackpowder x1."]
+	quest.4A04010000000018.title: "Musket"
+	quest.4A04010000000018.quest_desc: ["Reaches further than the flintlock. You'll need simple mechanical components for it.", "", "You'll need: Steel Ingot x1, Simple Mechanical Components x1, Flint and Steel x1, Logs x1, Blackpowder x1."]
+	quest.4A04010000000019.title: "Six-Shooter"
+	quest.4A04010000000019.quest_desc: ["Six shots before you reload. It takes mechanical components and a hopper.", "", "You'll need: Steel Ingot x2, Hopper x1, Mechanical Components x1, Logs x1."]
+	quest.4A0401000000001A.title: "Blunderbuss"
+	quest.4A0401000000001A.quest_desc: ["Short range, lots of pellets. Best up close.", "", "You'll need: Simple Mechanical Components x2, Steel Ingot x4, Logs x1."]
+	quest.4A0401000000001B.title: "Cannon Mount"
+	quest.4A0401000000001B.quest_desc: ["The cannon mount aims a Create Big Cannons barrel with rotation. The foundry lid goes on a heated basin and melts metal for casting barrels.", "", "Hold W on either item for a Ponder scene on casting and putting a cannon together.", "", "You'll need: Iron Sheet x2, Shaft x4, Andesite Casing x1, Gunpowder x2, Andesite Alloy x4."]
+	quest.4A0401000000001C.title: "Cannon Ammunition"
+	quest.4A0401000000001C.quest_desc: ["Solid shot is the simplest shell, and powder charges push it out of the barrel. More charges mean more range, and more chance of bursting a weak barrel.", "", "You'll need: Iron Nugget x2, Iron Ingot x4, Wooden Slab x1, Packed Gunpowder x1, Empty Powder Charge x1."]
+	quest.4A0401000000001D.title: "Autocannon Moulds"
+	quest.4A0401000000001D.quest_desc: ["Autocannon parts are cast in steel moulds. Make a steel-banded blank first, then cut it into the mould you need. One blank can become two dozen different moulds, so put the one you want into the filter slot of the saw first.", "", "You'll need: Steel Sheet x4, Logs x4."]
+	quest.4A0401000000001E.title: "Steel Prospector's Pick"
+	quest.4A0401000000001E.quest_desc: ["A steel sheet, a steel ingot, a stick and string. It reads 80 blocks ahead, 48 wide and 48 high, and counts what's left in every vein it finds.", "", "Loose ore isn't listed. About 33 readings per pick, one every two seconds.", "", "String comes from spiders, or three straw in a crafting grid make one. Cutting grass with a kitchen knife drops straw.", "", "You'll need: Steel Sheet x1, Steel Ingot x1, Stick x1, String x1."]
+	quest.4A0401000000007C.title: "Steam Engine"
+	quest.4A0401000000007C.quest_desc: ["A steam engine turns heat into a lot of rotation. It sits on the side of a fluid tank with lit blaze burners under it.", "", "Two things have to keep coming: coal for the burners and water for the tank. Pump the water in, a full tank alone runs dry.", "", "You'll need: Golden Sheet x1, Andesite Alloy x1, Block of Copper x1."]
+	quest.4A0401000000007E.title: "Rotation Speed Controller"
+	quest.4A0401000000007E.quest_desc: ["Set an exact speed on a shaft. Useful when a machine needs a particular rpm.", "", "You'll need: Precision Mechanism x1, Brass Casing x1."]
+	quest.4A04010000000096.title: "Train Track"
+	quest.4A04010000000096.quest_desc: ["Every train line starts with track. Lay it out and the rest follows.", "", "You'll need: Stone Slab x1, Iron Nugget x2."]
+	quest.4A040100000000A6.title: "Wand of Symmetry"
+	quest.4A040100000000A6.quest_desc: ["Mirrors every block you place across a line, a cross or a point. It halves the work on anything symmetric.", "", "It's made on mechanical crafters and takes two sturdy sheets, so you'll finish this one in Age 4b.", "", "You'll need: Glass x3, Eye of Ender x1, Precision Mechanism x1, Sturdy Sheet x2, Brass Ingot x1, Obsidian x1."]
+	quest.4A040100000000A7.title: "Toolbox"
+	quest.4A040100000000A7.quest_desc: ["Keeps your tools and parts in one block. Stand near it and hold the toolbox key to pull something into your hotbar. Any colour works.", "", "You'll need: Cogwheel x1, Golden Sheet x2, Chest x1, Leather x1."]
+	quest.4A04010000000064.title: "Foundry Mixer"
+	quest.4A04010000000064.quest_desc: ["The mixer for the Metallurgy foundry. It goes above a foundry basin.", "Its whisk takes a sturdy sheet, and you can't make those before the crushing wheels of Age 4b. Come back then.", "", "You'll need: Cogwheel x1, Copper Casing x1, Sturdy Whisk x1."]
+	quest.4A04010000000085.title: "Factory Gauge"
+	quest.4A04010000000085.quest_desc: ["Factory gauges request items from a stock network when you need them. The heart of Create's logistics.", "", "You'll need: Stock Link x1, Precision Mechanism x1."]
+	quest.4A04010000000028.title: "Iron for Steel"
+	quest.4A04010000000028.quest_subtitle: "About 32 for the whole age"
+	quest.4A04010000000028.quest_desc: ["Steel takes one iron ingot for every steel ingot, so go back to your iron vein, or find the next one with your pick.", "", "In Age 4b it goes into Crushed Iron."]
+	quest.4A04010000000029.title: "Copper and Zinc"
+	quest.4A04010000000029.quest_subtitle: "For the whole age: Raw Copper x16, Raw Zinc x8"
+	quest.4A04010000000029.quest_desc: ["Brass is half copper, half zinc. Bring equal parts, plus some extra copper for wires and casings.", "", "In Age 4b it goes into Crushed Copper."]
+	quest.4A0401000000002A.title: "Redstone"
+	quest.4A0401000000002A.quest_subtitle: "That covers the whole age"
+	quest.4A0401000000002A.quest_desc: ["Redstone only comes in bigger veins, from about 30 blocks under the ground down to Y -10, often with gold or lapis, and nothing above it gives it away. Take your iron pick along, it reads 60 blocks down. Mountains hold a bit more. Rose quartz swallows a lot of redstone, and so will the electronics in the next age.", "", "In Age 4b it goes into Vein Finder, Timed Fuze and Computers.", "Later it shows up again in Age 5 (Mounted Potato Cannon and Navigation Terminal) and Age 7 (Stage Separator)."]
+	quest.4A0401000000002B.title: "Amethyst"
+	quest.4A0401000000002B.quest_desc: ["Only if you want to make rose quartz in the Overworld. Geodes sit underground as round shells of calcite with the crystals inside. Break the full-grown clusters, and leave the budding blocks so they grow back.", "", "If you go through the Nether for quartz instead, you can skip this one.", "", "In Age 4b it goes into Vein Finder and Vein Atlas."]
+	quest.4A0401000000002C.title: "Sugar Cane and Sand"
+	quest.4A0401000000002C.quest_subtitle: "That covers the whole age"
+	quest.4A0401000000002C.quest_desc: ["Sugar cane grows next to water, and three of it make three sheets of paper. Add sand and you've got sand paper."]
+	quest.4A0401000000002D.title: "A Pile of Cogwheels"
+	quest.4A0401000000002D.quest_desc: ["The precision mechanism goes through cogwheels fast: five small and five large ones for each. Make the pile before you start the line, so it doesn't stop halfway.", "", "That's a lot of planks, about 30 logs, so take your axe for a walk first.", "", "You'll need: Planks x80, Shaft x10, Cogwheel x10.", "", "In Age 4b it goes into Launch Pad.", "Later it shows up again in Age 5 (Gyroscopic Mechanism and Mounted Potato Cannon) and Age 6 (Air Intake and Brass Jetpack)."]
+	chapter.4A0B000000000000.title: "Age 4b: Electricity and Industry"
+	quest.4A0B010000000001.title: "Mechanical Crafter"
+	quest.4A0B010000000001.quest_desc: ["Some recipes don't fit in a 3 by 3 grid. Place mechanical crafters side by side in the shape JEI shows, connect them with a wrench and give them power, and they'll craft the big stuff for you.", "", "One recipe gives three crafters. Nine is only the start: the electric motor takes 12 and the alternator 13, a crushing wheel 21, and the drilling machine 25.", "", "You'll need: Electron Tube x3, Brass Casing x3, Crafting Table x3.", "", "In Age 5 it makes Mounted Potato Cannon, Navigation Terminal and Andesite Jetpack.", "Later it shows up again in Age 6 (Advanced Potato Cannon and Quad Potato Cannon) and Age 7 (Rocket Thruster)."]
+	quest.4A0B010000000002.title: "Rolling Mill"
+	quest.4A0B010000000002.quest_desc: ["The rolling mill turns sheets into wire and ingots into rods. Nothing electric gets built without it.", "", "You'll need: Steel Sheet x2, Shaft x2, Andesite Alloy x4, Brass Casing x1."]
+	quest.4A0B010000000003.title: "Copper Wire"
+	quest.4A0B010000000003.quest_desc: ["Feed copper sheets into the rolling mill. Each sheet comes out as two copper wire.", "", "You'll need: Copper Sheet x4."]
+	quest.4A0B010000000004.title: "Empty Spool"
+	quest.4A0B010000000004.quest_desc: ["An empty spool to wind wire onto: two iron sheets and an iron rod. The rod is an iron ingot run through the rolling mill. One craft gives you 24 spools, so you won't need a second.", "", "You'll need: Iron Sheet x2, Iron Rod x1."]
+	quest.4A0B010000000005.title: "★ Copper Spools"
+	quest.4A0B010000000005.quest_desc: ["The fifth age gate. Wrap copper wire around an empty spool, one above, below, left and right.", "", "Copper wire only comes out of the rolling mill, so a spool is proof you've mastered this age. The physics assembler every airship needs takes one, and the engine assembly at the end of Age 5 takes six.", "", "You'll need: Copper Wire x16, Empty Spool x4.", "", "In Age 5 it goes into Physics Assembler, Engine Assembly and Propulsion Thruster."]
+	quest.4A0B010000000006.title: "Capacitor"
+	quest.4A0B010000000006.quest_desc: ["A capacitor goes into the electric motor and the accumulator.", "", "You'll need: Zinc Sheet x2, Copper Sheet x2, Redstone Torch x2."]
+	quest.4A0B010000000007.title: "Alternator"
+	quest.4A0B010000000007.quest_desc: ["The alternator turns rotation into electricity. It's built on 13 mechanical crafters from brass, steel, an iron rod and copper spools.", "", "You'll need: Brass Sheet x2, Steel Sheet x6, Copper Spool x4, Iron Rod x1.", "", "It turns rotation into electricity, and the electric motor and the chargers of this age all run on it."]
+	quest.4A0B010000000008.title: "Electric Motor"
+	quest.4A0B010000000008.quest_desc: ["The electric motor does the opposite of the alternator: electricity in, rotation out. It takes 12 mechanical crafters.", "", "Rather than running shafts for 200 blocks, put an alternator at your water wheels and a motor at the machine, and run a wire between them.", "", "You'll need: Steel Sheet x1, Brass Sheet x6, Copper Spool x3, Iron Rod x1, Capacitor x1."]
+	quest.4A0B010000000009.title: "Wire Connectors"
+	quest.4A0B010000000009.quest_desc: ["A copper rod, andesite alloy and a slimeball make three connectors. The rod is a copper ingot run through the rolling mill. Right-click two connectors with a copper spool to string a wire between.", "", "You'll need: Copper Rod x2, Andesite Alloy x2, Slimeball x2."]
+	quest.4A0B01000000000A.title: "Accumulator"
+	quest.4A0B01000000000A.quest_desc: ["Stores electricity for later, so your machines keep running when the wind drops. It needs electrum wire.", "", "You'll need: Copper Rod x1, Capacitor x2, Brass Casing x1, Steel Sheet x2, Electrum Wire x1."]
+	quest.4A0B01000000000B.title: "Tesla Coil"
+	quest.4A0B01000000000B.quest_desc: ["Charges items, and zaps any mob that wanders too close.", "", "You'll need: Copper Spool x3, Steel Sheet x1, Capacitor x2, Brass Casing x1, Brass Sheet x2, Electron Tube x1."]
+	quest.4A0B01000000000C.title: "Crushing Wheels"
+	quest.4A0B01000000000C.quest_desc: ["Two crushing wheels side by side, spinning towards each other, crush whatever falls between them. Each one is built on 21 mechanical crafters.", "", "You need them for sturdy sheets, and they pay off beyond that. Raw iron gives one crushed iron, but a whole iron ore block mined with Silk Touch gives 1.75 on average.", "", "You'll need: Andesite Alloy x24, Block of Andesite Alloy x8, Planks x8, Andesite x2."]
+	quest.4A0B01000000000D.title: "Mechanical Arm"
+	quest.4A0B01000000000D.quest_desc: ["The mechanical arm picks items up and puts them down between machines, no belts needed.", "", "You'll need: Brass Sheet x3, Andesite Alloy x1, Precision Mechanism x1, Brass Casing x1."]
+	quest.4A0B01000000000E.title: "Vein Finder"
+	quest.4A0B01000000000E.quest_desc: ["An electron tube, an amethyst shard, redstone and two sticks, and no Nether trip.", "", "Right-click the ground and it tells you if there's an Ore Excavation vein nearby. These aren't the veins your prospector's pick reads. Only a drilling machine reaches them, and they never run out.", "", "You'll need: Electron Tube x1, Amethyst Shard x1, Redstone Dust x1, Stick x2."]
+	quest.4A0B01000000000F.title: "Drilling Machine"
+	quest.4A0B01000000000F.quest_desc: ["Built on 25 mechanical crafters, five by five, with a copper spool inside. Place it over an Ore Excavation vein, give it rotation and a drill head, and it'll bring up ore for as long as it runs.", "", "You'll need: Block of Brass x4, Brass Sheet x9, Copper Casing x1, Electron Tube x2, Spout x1, Brass Casing x1, Precision Mechanism x2, Mechanical Drill x1, Copper Spool x1, Sturdy Sheet x3.", "", "Ore Excavation veins never run out, on Earth or in space. At full speed, 256 rpm, a drilling machine brings up about 1000 ore an hour."]
+	quest.4A0B010000000010.title: "Drill Head"
+	quest.4A0B010000000010.quest_desc: ["Iron ingots around two blocks of iron. Put it into the drilling machine. It never wears out, and it works on every vein except hardened diamond and netherite.", "", "You'll need: Block of Iron x2, Iron Ingot x5."]
+	quest.4A0B010000000011.title: "Computers"
+	quest.4A0B010000000011.quest_desc: ["CC: Tweaked computers can run your factory for you if you can write a little Lua.", "", "A few server limits to know about: no internet access, 1 ms of run time per computer each tick, 256 KB of disk space, and wireless reaches 48 blocks. Turtles come in Age 6.", "", "You'll need: Stone x6, Copper Spool x1, Redstone Dust x1, Glass Pane x1.", "", "Later it shows up again in Age 6 (Mining Turtles)."]
+	quest.4A0B010000000012.title: "Extendo Grip"
+	quest.4A0B010000000012.quest_desc: ["Hold it in your off hand to reach three blocks further. A lifesaver on airship scaffolding.", "", "You'll need: Brass Nugget x4, Sturdy Sheet x1, Precision Mechanism x1, Stick x6, Brass Hand x1."]
+	quest.4A0B010000000013.title: "Potato Cannon"
+	quest.4A0B010000000013.quest_desc: ["Fires food and just about anything else. With a backtank on your back it uses air, without one it wears out.", "", "You'll need: Block of Copper x2, Sturdy Sheet x1, Precision Mechanism x1, Mechanical Pump x1, Fluid Pipe x2, Copper Sheet x2."]
+	quest.4A0B010000000014.title: "Autocannon Ammunition"
+	quest.4A0B010000000014.quest_desc: ["Cartridges feed autocannons: put a filled cartridge and an autocannon round together in the crafting grid. HE shells explode on impact and need a fuze.", "", "You'll need: Iron Ingot x5, Packed Guncotton x2, Wooden Slab x1."]
+	quest.4A0B010000000015.title: "Missile Assembly"
+	quest.4A0B010000000015.quest_desc: ["Missiles are put together on this panel from a chassis, a thruster and a warhead.", "", "You'll need: Steel Sheet x6, Tinted Glass x1, Book and Quill x1, Brass Casing x1, Precision Mechanism x1."]
+	quest.4A0B010000000073.title: "Computer Cable"
+	quest.4A0B010000000073.quest_desc: ["Cable links devices to a computer. Run it from the computer to each one.", "", "You'll need: Stone x4, Redstone Dust x1."]
+	quest.4A0B010000000081.title: "Extractor"
+	quest.4A0B010000000081.quest_desc: ["A machine of its own for wells, so it doesn't go on top of the drilling machine. Place it over a water or lava vein and it pumps the fluid up for as long as it runs. JEI calls it the Fluid Well Extractor.", "It takes the same 25 mechanical crafters as the drilling machine.", "", "You'll need: Block of Brass x4, Brass Sheet x10, Mechanical Pump x1, Electron Tube x2, Hose Pulley x1, Brass Casing x1, Precision Mechanism x2, Mechanical Drill x1, Sturdy Sheet x3."]
+	quest.4A0B010000000067.title: "Iron and Copper Rods"
+	quest.4A0B010000000067.quest_desc: ["Rods are the structural parts inside motors and tools. The rolling mill makes them from ingots.", "", "You'll need: Iron Ingot x1, Copper Ingot x1."]
+	quest.4A0B01000000006C.title: "Servo Motor"
+	quest.4A0B01000000006C.quest_desc: ["A motor that turns to a set angle or speed. For when the rotation has to be exact.", "", "You'll need: Mechanical Bearing x1, Electric Motor x1, Electron Tube x1."]
+	quest.4A0B01000000006E.title: "Large Connector"
+	quest.4A0B01000000006E.quest_desc: ["A heavy-duty connector for long wire runs.", "", "You'll need: Gold Rod x1, Andesite Alloy x2, Slimeball x1."]
+	quest.4A0B010000000082.title: "Diamond Drill"
+	quest.4A0B010000000082.quest_desc: ["Digs the same veins as the iron drill. What you want it for is the netherite drill, which is made from it and can open the hardened diamond vein.", "", "You'll need: Block of Diamond x1, Diamond x5, Iron Drill x1."]
+	quest.4A0B01000000006F.title: "Small Light Connector"
+	quest.4A0B01000000006F.quest_desc: ["A small connector that also gives off light. Nice for lighting a wired line.", "", "You'll need: Iron Wire x1, Glass x1, Small Connector x1."]
+	quest.4A0B010000000072.title: "Portable Energy Interface"
+	quest.4A0B010000000072.quest_desc: ["Moves electricity between a moving contraption and a fixed line, so you can charge machines that travel.", "", "You'll need: Brass Casing x1, Chute x1, Copper Spool x1."]
+	quest.4A0B010000000087.title: "Spring Wire"
+	quest.4A0B010000000087.quest_desc: ["Spring wire goes into recoil parts and autocannon builds. Cut it from an iron sheet on a saw.", "The saw can make cartridge sheets from the same iron sheet, so put spring wire into its filter slot.", "", "You'll need: Iron Sheet x1."]
+	quest.4A0B010000000088.title: "Timed Fuze"
+	quest.4A0B010000000088.quest_desc: ["A fuze that goes off after a delay. Set the time before you load the shell.", "", "You'll need: Iron Ingot x1, Clock x1, Redstone Dust x1."]
+	quest.4A0B01000000008F.title: "Launch Pad"
+	quest.4A0B01000000008F.quest_desc: ["The base a missile stands on before launch. Place it before you assemble the missile.", "", "You'll need: Steel Sheet x1, Brass Casing x2, Cogwheel x1, Electron Tube x1, Copper Spool x1."]
+	quest.4A0B0100000000FA.title: "Crushed Iron"
+	quest.4A0B0100000000FA.quest_desc: ["Drop raw iron or iron ore between the crushing wheels to get crushed iron. Smelt it in the Bloomery, or mix it with coal dust over a superheated burner to get steel.", "", "You'll need: Raw Iron x1."]
+	quest.4A0B0100000000FB.title: "Crushed Copper"
+	quest.4A0B0100000000FB.quest_desc: ["Raw copper gives one crushed copper, but a whole ore block mined with Silk Touch gives five. Smelt it, or mix it into brass or bronze.", "", "You'll need: Raw Copper x1."]
+	quest.4A0B010000000105.title: "Vein Atlas"
+	quest.4A0B010000000105.quest_desc: ["Keeps a list of every Ore Excavation vein your vein finder has spotted, with where it is and how big.", "", "You'll need: Ender Chest x1, Amethyst Shard x1, Empty Map x1, Book and Quill x1."]
+	quest.4A0B010000000028.title: "More Copper"
+	quest.4A0B010000000028.quest_subtitle: "About 64 for the whole age"
+	quest.4A0B010000000028.quest_desc: ["Wire, spools and coils are all copper, so this is the age to empty a whole vein. Press it into sheets before it goes to the rolling mill."]
+	quest.4A0B010000000029.title: "More Iron"
+	quest.4A0B010000000029.quest_subtitle: "About 64 for the whole age"
+	quest.4A0B010000000029.quest_desc: ["Iron goes into rods, spools and steel sheets. Bring a good load and smelt it in one go."]
+	quest.4A0B01000000002A.title: "More Zinc"
+	quest.4A0B01000000002A.quest_subtitle: "About 32 for the whole age"
+	quest.4A0B01000000002A.quest_desc: ["Capacitors and brass both want zinc. There's never quite enough of it in this age."]
+	quest.4A0B01000000002B.title: "Slime"
+	quest.4A0B01000000002B.quest_subtitle: "That covers the whole age"
+	quest.4A0B01000000002B.quest_desc: ["Slimes come out at night in swamps, and in a few chunks deep underground. Wire connectors need the slime to hold their rods in place. Keep any extra for super glue in Age 5.", "", "In Age 5 it goes into Super Glue."]
+	quest.4A0B01000000002C.title: "A Lot of Andesite"
+	quest.4A0B01000000002C.quest_subtitle: "About 128 for the whole age"
+	quest.4A0B01000000002C.quest_desc: ["This is for the crushing wheels, which are the hungriest thing you've built so far. Make the alloy in a mixer, not by hand. One andesite and one iron nugget give an alloy there, so it takes only half the stone."]
+	quest.4A0B01000000002D.title: "Redstone and Amethyst"
+	quest.4A0B01000000002D.quest_subtitle: "For the whole age: Redstone Dust x32, Amethyst Shard x16"
+	quest.4A0B01000000002D.quest_desc: ["For the vein finder and the capacitors. Redstone is deep down where only a pick finds it, and amethyst comes out of geodes.", "", "In Age 5 it goes into Mounted Potato Cannon and Navigation Terminal.", "Later it shows up again in Age 7 (Stage Separator)."]
+	quest.4A0B01000000002E.title: "Obsidian"
+	quest.4A0B01000000002E.quest_subtitle: "That covers the whole age"
+	quest.4A0B01000000002E.quest_desc: ["Pour water over a lava pool and you've got all you want. A steel or diamond pickaxe lifts it, anything weaker doesn't."]
+	quest.4A0B01000000002F.title: "First Sturdy Sheets"
+	quest.4A0B01000000002F.quest_desc: ["Crush the obsidian to powder with your new wheels, then run it through a short sequenced assembly with lava and the press. JEI shows the steps.", "", "The drilling machine takes three. Rockets take a lot more, so leave the line standing.", "", "You'll need: Powdered Obsidian x3, Lava (1500 mB).", "", "Later it shows up again in Age 7 (Titanium Nozzle and Rocket Thruster)."]
+	chapter.4A05000000000000.title: "Age 5: Aeronautical"
+	quest.4A05010000000001.title: "★ Physics Assembler"
+	quest.4A05010000000001.quest_desc: ["The sixth age gate, and the start of everything that flies.", "", "Build a structure, glue it together, place the physics assembler on it and switch it on. The whole thing becomes a ship that moves with real physics.", "", "You'll need: Copper Spool x1, Brass Casing x2, Precision Mechanism x1.", "", "In Age 6 it goes into Coke Oven."]
+	quest.4A05010000000002.title: "Super Glue"
+	quest.4A05010000000002.quest_desc: ["Super glue tells the assembler which blocks belong to the ship. Select the area with it and everything inside sticks together.", "", "You'll need: Slimeball x2, Iron Sheet x1, Iron Nugget x1."]
+	quest.4A05010000000003.title: "Envelopes"
+	quest.4A05010000000003.quest_desc: ["Envelopes hold hot air, and more envelope means more lift. A deployer that puts a brass nugget on a block of wool makes three. By hand, two wool and two nuggets make four, so 16 envelopes take six wool with the deployer and eight without.", "", "You'll need: White Wool x6, Brass Nugget x6.", "", "Later every bigger airship needs more of them, since more envelope means more lift."]
+	quest.4A05010000000004.title: "Hot Air Burner"
+	quest.4A05010000000004.quest_desc: ["The hot air burner heats the air in the envelopes above it. No heat, no lift.", "", "The recipe asks for your physics assembler, but it stays in the grid.", "", "You'll need: Steel Sheet x4, Physics Assembler x1, Block of Coal x1, Brass Sheet x2, Precision Mechanism x1."]
+	quest.4A05010000000005.title: "The Helm"
+	quest.4A05010000000005.quest_desc: ["Hold right-click to grab the wheel and move your mouse to steer. The wheel turns a shaft, so connect it to whatever should move: a rudder, a bearing or a flap.", "", "You'll need: Large Cogwheel x1, Brass Casing x1, Precision Mechanism x1.", "", "Every ship you build from now on is steered from a helm."]
+	quest.4A05010000000006.title: "Propeller Bearing"
+	quest.4A05010000000006.quest_desc: ["Propellers mount on this bearing. It's what turns rotation into thrust.", "", "The recipe asks for your physics assembler here too. You get it back.", "", "You'll need: Physics Assembler x1, Wooden Slab x1, Steel Sheet x2, Precision Mechanism x1, Brass Casing x1."]
+	quest.4A05010000000007.title: "Propellers"
+	quest.4A05010000000007.quest_desc: ["Mount it on the propeller bearing and your ship can finally go somewhere.", "", "You'll need: Propeller x2, Steel Sheet x4, Wooden Slab x2, Shaft x2."]
+	quest.4A05010000000008.title: "Gyroscopic Mechanism"
+	quest.4A05010000000008.quest_desc: ["Keeps your ships level in the air. It's a sequenced assembly on a steel sheet: cogwheel, shaft and brass nugget, five laps.", "", "You'll need another one for the distillation tower in Age 6.", "", "You'll need: Steel Sheet x1, Cogwheel x5, Shaft x5, Brass Nugget x5.", "", "In Age 6 it goes into Distillation Tower.", "Later it shows up again in Age 7 (Platinum Vector Thruster)."]
+	quest.4A05010000000009.title: "Smart Propeller"
+	quest.4A05010000000009.quest_desc: ["A propeller that adjusts its own pitch. Smoother flying with less fiddling.", "", "You'll need: Propeller x1, Gyroscopic Mechanism x1, Brass Casing x1."]
+	quest.4A0501000000000A.title: "Navigation Table"
+	quest.4A0501000000000A.quest_desc: ["Put a compass or another navigation item in and it gives a redstone signal towards the target. The signal is strongest when you're facing it, so you can build an autopilot around it.", "", "You'll need: Brass Sheet x1, Precision Mechanism x1, Brass Casing x1."]
+	quest.4A0501000000000B.title: "★ Engine Assembly"
+	quest.4A0501000000000B.quest_desc: ["The gate to Age 6, because the coke oven needs one. It's a sequenced assembly on a steel sheet, six laps of a saw, a deployer with copper spools and a deployer that holds your physics assembler. One engine takes six spools. The assembler stays in the deployer.", "", "Press R on it in JEI to follow each step.", "", "You'll need: Steel Sheet x1, Copper Spool x6.", "", "In Age 6 it goes into Coke Oven."]
+	quest.4A0501000000000C.title: "First Flight"
+	quest.4A0501000000000C.quest_desc: ["Time to fly. Build a small ship: a floor, envelopes with a burner under them, a helm and one propeller. Glue it, assemble it and see if it lifts.", "", "Start small. A 5 by 7 deck with 12 envelopes is plenty for a first test, and bigger ships need more lift and cost the server more.", "", "Tick the box once your ship leaves the ground."]
+	quest.4A0501000000000D.title: "Scouting Flight"
+	quest.4A0501000000000D.quest_desc: ["Fly 1000 blocks out from spawn and back again. You'll need to travel that far in Age 6 to find oil, so think of it as practice."]
+	quest.4A05010000000014.title: "Ship Add-ons"
+	quest.4A05010000000014.quest_desc: ["Extra ship parts from other mods. None of them are needed to finish the pack, and all of them need the physics assembler."]
+	quest.4A05010000000015.title: "Flight Control Unit"
+	quest.4A05010000000015.quest_desc: ["Every Create: Flight Control block needs one. Altitude hold, autopilot and the HUD projector all start here.", "", "You'll need: Golden Sheet x2, Precision Mechanism x2, Electron Tube x2, Diamond x2, Brass Ingot x2."]
+	quest.4A05010000000016.title: "Control Desk"
+	quest.4A05010000000016.quest_desc: ["Aeroworks yokes, throttles and buttons mount on this desk.", "", "You'll need: Redstone Link x1, Transmitter x1, Brass Casing x1, Precision Mechanism x1, Steel Sheet x2, Electron Tube x1."]
+	quest.4A05010000000017.title: "Compact Flaps"
+	quest.4A05010000000017.quest_desc: ["Small control surfaces that help you steer in the air.", "", "You'll need: Steel Sheet x1, Redstone Torch x2, Andesite Casing x1, Spring x1."]
+	quest.4A05010000000019.title: "Tracks"
+	quest.4A05010000000019.quest_desc: ["Tank treads, for ships that stay on the ground.", "", "You'll need: Brass Casing x1, Steel Sheet x2, Spring x1, Mechanical Belt x1."]
+	quest.4A0501000000001A.title: "Walkers"
+	quest.4A0501000000001A.quest_desc: ["Klaxium is the metal Let It Walk uses for legs and walker cores.", "", "The soul sand comes from the Nether.", "", "You'll need: Steel Ingot x1, Copper Ingot x2, Soul Sand x2, Lava (100 mB)."]
+	quest.4A0501000000001B.title: "Propulsion Thruster"
+	quest.4A0501000000001B.quest_desc: ["A fluid thruster for ships. It pushes, but it won't take you to space.", "", "You'll need: Copper Sheet x2, Portable Fluid Interface x1, Steel Sheet x4, Fluid Tank x1, Copper Spool x1."]
+	quest.4A0501000000001C.title: "Mounted Potato Cannon"
+	quest.4A0501000000001C.quest_desc: ["A potato cannon bolted onto your ship. Give it rotation to charge it, then a redstone signal to fire.", "", "You'll need: Copper Sheet x2, Redstone Dust x2, Dried Kelp Block x1, Cogwheel x1, Fluid Pipe x2."]
+	quest.4A05010000000064.title: "Platinum Sheet"
+	quest.4A05010000000064.quest_desc: ["Every platinum part starts as a sheet. Press the ingots.", "", "On Earth platinum only comes in rare small veins, 50 to 110 blocks under the ground, and no flower marks them. Use your steel prospector's pick, or wait for the Moon, where there's plenty.", "", "You'll need: Platinum Ingot x1.", "", "Later it shows up again in Age 7 (Platinum Vector Thruster)."]
+	quest.4A0501000000006C.title: "Solid Burner"
+	quest.4A0501000000006C.quest_desc: ["Burns solid fuel to feed thrusters. A steady option when you have plenty of coal.", "", "You'll need: Copper Sheet x3, Andesite Alloy x2, Blast Furnace x1, Brass Sheet x3."]
+	quest.4A05010000000070.title: "Copycat Wing"
+	quest.4A05010000000070.quest_desc: ["A basic lifting surface for aircraft. Right-click it with any block to give it that look, and line a few along the hull.", "", "You'll need: Zinc Ingot x1."]
+	quest.4A0501000000007C.title: "Navigation Terminal"
+	quest.4A0501000000007C.quest_desc: ["Plan your routes before you take off.", "", "You'll need: Brass Sheet x3, Redstone Dust x5, Andesite Alloy x2, Control Unit x1, Brass Ingot x12."]
+	quest.4A05010000000087.title: "Lidar"
+	quest.4A05010000000087.quest_desc: ["Measures the distance to nearby blocks. Good for landing without guesswork.", "", "You'll need: Tinted Glass x2, Optical Sensor x3, Precision Mechanism x1, Platinum Sheet x2, Cable Relay x1."]
+	quest.4A0501000000008D.title: "Contraption Diagram"
+	quest.4A0501000000008D.quest_desc: ["Right-click your ship with it to see all the forces that act on it. Good for finding out why it tips over.", "The recipe uses up a physics assembler, so make a spare one first.", "", "You'll need: Paper x1, Physics Assembler x1."]
+	quest.4A050100000000DB.title: "Copper Jetpack"
+	quest.4A050100000000DB.quest_desc: ["Lifts you up to 18 blocks and runs on water. Refill it at a filling tank, or hold it in your off hand and use a water bucket.", "", "You'll need: Copper Ingot x4, Cogwheel x1, Hydraulic Engine x1, Fluid Tank x2, Engine Assembly x1."]
+	quest.4A050100000000DC.title: "Andesite Jetpack"
+	quest.4A050100000000DC.quest_desc: ["Lifts you up to 18 blocks and runs on solid fuel. Refill it at a fueling tank, or hold it in your off hand and use coal.", "", "You'll need: Cogwheel x2, Mechanical Belt x2, Andesite Alloy x3, Encased Fan x4, Heat Engine x1, Zinc Ingot x2, Engine Assembly x1."]
+	quest.4A05010000000028.title: "Iron for the Shipyard"
+	quest.4A05010000000028.quest_subtitle: "About 72 for the whole age"
+	quest.4A05010000000028.quest_desc: ["Ships are mostly steel, and steel is mostly iron. Get this in before you start on the propellers."]
+	quest.4A05010000000029.title: "Copper and Zinc"
+	quest.4A05010000000029.quest_subtitle: "For the whole age: Raw Copper x56, Raw Zinc x24"
+	quest.4A05010000000029.quest_desc: ["One engine takes six copper spools, and the casings and mechanisms around it want brass. Roll the wire while you do something else."]
+	quest.4A0501000000002A.title: "Wool"
+	quest.4A0501000000002A.quest_subtitle: "That covers the whole age"
+	quest.4A0501000000002A.quest_desc: ["Shear a few white sheep. A deployer with brass nuggets turns each block into three envelopes, so it doesn't take a big flock."]
+	quest.4A0501000000002B.title: "Slime"
+	quest.4A0501000000002B.quest_subtitle: "That covers the whole age"
+	quest.4A0501000000002B.quest_desc: ["Two slimeballs for the glue. Check your chests first, you may have some left from the wire connectors."]
+	quest.4A0501000000002C.title: "Coal for the Burner"
+	quest.4A0501000000002C.quest_subtitle: "About 24 for the whole age"
+	quest.4A0501000000002C.quest_desc: ["The burner needs a fire source inside, and a block of coal does the job. That's nine pieces.", "", "In Age 6 it goes into Cast Iron and Coal Coke."]
+	chapter.4A07000000000000.title: "Age 6: Petrochemical"
+	quest.4A07010000000001.title: "Cast Iron"
+	quest.4A07010000000001.quest_desc: ["Put a basin on a lit blaze burner and a press above it, then drop in an iron ingot and a piece of coal for each cast iron.", "", "You'll need: Iron Ingot x9, Coal x9."]
+	quest.4A07010000000002.title: "Industrial Iron Block"
+	quest.4A07010000000002.quest_desc: ["An iron ingot in the stonecutter gives two industrial iron blocks.", "", "You'll need: Iron Ingot x1."]
+	quest.4A07010000000003.title: "★ Coke Oven"
+	quest.4A07010000000003.quest_desc: ["The seventh age gate. It takes cast iron, industrial iron blocks, an engine assembly in the middle and a physics assembler on top. The assembler stays in the grid, so one is enough for every oven you build.", "", "Hold W on it in your inventory to see the multiblock, then feed it coal. You'll get coal coke, creosote and CO2 out of it.", "", "You'll need: Cast Iron Ingot x4, Physics Assembler x1, Block of Industrial Iron x3, Engine Assembly x1."]
+	quest.4A07010000000004.title: "Creosote"
+	quest.4A07010000000004.quest_desc: ["Pump the creosote out of the coke oven into a tank or a bucket. The coke oven is the only place it comes from."]
+	quest.4A07010000000005.title: "Hardened Planks"
+	quest.4A07010000000005.quest_desc: ["Put planks on a depot and let a spout pour 250 mB of creosote over them. One bucket treats four planks.", "", "You'll need: Planks x8, Creosote (2000 mB)."]
+	quest.4A07010000000006.title: "Steel Casing"
+	quest.4A07010000000006.quest_desc: ["Right-click placed hardened planks with a steel ingot and they turn into steel casing.", "", "You'll need: Hardened Planks x4, Steel Ingot x4."]
+	quest.4A07010000000007.title: "Heavy Machinery Casing"
+	quest.4A07010000000007.quest_desc: ["Right-click a placed steel casing with a steel sheet to get heavy machinery casing. The big TFMG machines sit on this.", "", "You'll need: Steel Casing x4, Steel Sheet x4."]
+	quest.4A07010000000008.title: "Fireclay"
+	quest.4A07010000000008.quest_subtitle: "That covers the whole age"
+	quest.4A07010000000008.quest_desc: ["Fireclay is a block in the stone, between Y minus 30 and 70 in the Overworld and between Y 40 and 90 in the Nether. Each block you dig drops one ball. The next quest takes four balls for every block of bricks, so eight blocks need 32."]
+	quest.4A07010000000009.title: "Fireproof Bricks"
+	quest.4A07010000000009.quest_desc: ["Smelt fireclay balls into fireproof bricks, then put four in a square for the block.", "", "You'll need: Fireproof Brick x32."]
+	quest.4A0701000000000A.title: "Cast Iron Pipes"
+	quest.4A0701000000000A.quest_desc: ["Cast iron sheets around a cast iron ingot. The blast furnace needs plenty of these pipes.", "", "You'll need: Cast Iron Sheet x4, Cast Iron Ingot x2."]
+	quest.4A0701000000000B.title: "Blast Furnace"
+	quest.4A0701000000000B.quest_desc: ["TFMG's blast furnace is a multiblock, and the output block is its core. Around it go fireproof bricks, reinforcements and a hatch. Hold W on it to see how it's built.", "", "It melts two things: iron into steel, which also needs flux and hot air, and quartz into liquid silicon. Cast iron, lead, nickel and lithium don't go in here.", "", "You'll need: Fireproof Bricks x4, Cast Iron Pipe x4, Block of Cast Iron x1."]
+	quest.4A0701000000000C.title: "Lead"
+	quest.4A0701000000000C.quest_desc: ["Smelt the raw lead into ingots, then press them into sheets for the steel mechanisms.", "", "You'll need: Raw Lead x8."]
+	quest.4A0701000000000D.title: "Nickel"
+	quest.4A0701000000000D.quest_desc: ["Smelt it into ingots and press those into sheets. Steel mechanisms take as much nickel as lead.", "", "You'll need: Raw Nickel x8."]
+	quest.4A0701000000000E.title: "Heavy Plate"
+	quest.4A0701000000000E.quest_desc: ["Put a steel sheet into a basin under a press and it becomes a heavy plate. One ingot in the end, pressed twice: first into a sheet, then in the basin.", "", "You'll need: Steel Sheet x4.", "", "In Age 7 it goes into Rocket Thruster."]
+	quest.4A0701000000000F.title: "Steel Cogwheels"
+	quest.4A0701000000000F.quest_desc: ["A shaft and a steel ingot make four steel cogwheels. A shaft and two steel make two large ones.", "", "You'll need: Shaft x2, Steel Ingot x3."]
+	quest.4A07010000000010.title: "Screws and Screwdriver"
+	quest.4A07010000000010.quest_desc: ["A steel ingot in the stonecutter gives four screws or two rebar. Rebar and a brass or aluminum ingot make a screwdriver.", "", "You'll need: Steel Ingot x2, Rebar x1, Brass Ingot x1."]
+	quest.4A07010000000011.title: "Steel Mechanism"
+	quest.4A07010000000011.quest_desc: ["Nearly every TFMG machine needs one of these, and so do rocket thrusters. It's a sequenced assembly on a heavy plate, two laps, with deployers adding in order:", "1. a steel cogwheel", "2. a nickel sheet", "3. a large steel cogwheel", "4. a lead sheet", "5. coal coke from the coke oven", "6. a screw", "7. the screwdriver, which isn't used up", "", "You'll need: Heavy Plate x5, Steel Cogwheel x9, Nickel Sheet x9, Large Steel Cogwheel x9, Lead Sheet x9, Coal Coke x9, Screws x9, Screwdriver x1.", "", "In Age 7 it goes into Rocket Thruster."]
+	quest.4A07010000000012.title: "Steel Fluid Tank"
+	quest.4A07010000000012.quest_desc: ["Heavy plates above and below a barrel. A tank strong enough for oil and fuel.", "", "You'll need: Heavy Plate x2, Barrel x1."]
+	quest.4A07010000000013.title: "Surface Scanner"
+	quest.4A07010000000013.quest_desc: ["The surface scanner finds oil deposits. Give it rotation from below, through a machine input, at 64 rpm or more. The grid on top shows the 25 chunks around it, and chunks with oil light up.", "", "Put it on your airship and search a wide area. One deposit lasts practically forever, so a single good one is enough.", "", "You'll need: Electron Tube x6, Steel Mechanism x2, Heavy Machinery Casing x1."]
+	quest.4A07010000000014.title: "Pumpjack"
+	quest.4A07010000000014.quest_desc: ["A pumpjack is a whole multiblock. From the deposit up:", "- Industrial pipes from the oil deposit to the surface, with the pumpjack base on top.", "- The hammer holder behind it, then a machine input with the crank above it.", "- Above those the hammer connector and the hammer head, joined with hammer parts. JEI has their recipes.", "", "Hold the arm together with super glue and turn the machine input. Hold W on the base to watch it being built.", "", "You'll need: String x4, Steel Fluid Tank x1, Steel Mechanism x3, Heavy Machinery Casing x2, Steel Pipe x2, Industrial Pipe x1, Heavy Plate x2, Rebar x6, Steel Ingot x3, Steel Truss x2, Pumpjack Hammer Part x1, Steel Block x1, Steel Sheet x1.", "", "In Age 7 its crude oil becomes the kerosene your rockets burn."]
+	quest.4A07010000000015.title: "Distillation Tower"
+	quest.4A07010000000015.quest_desc: ["The tower starts with steel fluid tanks, two by two and twelve blocks high, with blaze burners underneath. The controller goes next to the bottom of the tank, and the outputs go above the controller with one industrial pipe between each two.", "", "The number of outputs decides what you get. Three give no kerosene at all. Five give heavy oil, diesel, kerosene, gasoline and LPG, and the sixth adds naphtha, which plastic is made from. So build six in the end.", "", "The controller takes a gyroscopic mechanism. Pump the crude oil into the controller.", "", "You'll need: Lead Sheet x2, Electron Tube x1, Industrial Pipe x2, Gyroscopic Mechanism x1, Heavy Machinery Casing x8, Steel Mechanism x1, Steel Pipe x24, Steel Fluid Tank x24.", "", "In Age 7 the kerosene it makes becomes rocket fuel."]
+	quest.4A07010000000016.title: "Kerosene"
+	quest.4A07010000000016.quest_desc: ["Fill a bucket with kerosene from a tank. Rockets burn kerosene, gasoline or LPG. Lava and diesel won't get you off the ground.", "", "The tower only makes kerosene with five or six outputs.", "", "In Age 7 your rockets burn it."]
+	quest.4A07010000000017.title: "Gasoline"
+	quest.4A07010000000017.quest_desc: ["Gasoline works as rocket fuel too, and it runs TFMG engines."]
+	quest.4A07010000000018.title: "Plastic"
+	quest.4A07010000000018.quest_desc: ["Naphtha from the sixth output of your tower becomes plastic in two steps, both in a heated chemical vat with an industrial mixer:", "1. Naphtha turns into ethylene and propylene.", "2. Either of them turns into molten plastic.", "", "Pour the molten plastic into a casting basin. Each sheet takes 90 mB.", "", "You'll need: Molten Plastic (360 mB)."]
+	quest.4A07010000000019.title: "Circuit Boards"
+	quest.4A07010000000019.quest_desc: ["Plastic and green dye make an empty board. A deployer puts a golden sheet on it, then it's etched with sulfuric acid in a chemical vat. After that a sequenced assembly adds a capacitor, a resistor, a transistor and another resistor, four laps.", "", "The acid is sulfur dust, nitrate dust and water. Nitrate comes from crushing dirt, about one in twenty. The transistors need silicon, which is quartz from the blast furnace, and aluminum.", "", "TFMG explosives need these.", "", "You'll need: Etched Circuit Board x2, Capacitor x8, Resistor x16, Transistor x8."]
+	quest.4A0701000000001A.title: "Steel Chemical Vat"
+	quest.4A0701000000001A.quest_desc: ["Heavy plates, nickel sheets and a steel fluid tank, two vats each time. What a vat does depends on what you put on it: a mixer for acid and plastic, electrodes for aluminum.", "", "You'll need: Heavy Plate x6, Nickel Sheet x2, Steel Fluid Tank x1."]
+	quest.4A0701000000001B.title: "Bauxite Powder"
+	quest.4A0701000000001B.quest_desc: ["Crush the bauxite. Two blocks give you three or four powder.", "", "You'll need: Bauxite x6."]
+	quest.4A0701000000001C.title: "Aluminum"
+	quest.4A0701000000001C.quest_desc: ["Four bauxite powder in a heated steel chemical vat give you an aluminum ingot and a few nuggets. The vat needs two electrode holders with copper electrodes, and electricity.", "", "You'll need: Bauxite Powder x16."]
+	quest.4A0701000000001D.title: "Lithium"
+	quest.4A0701000000001D.quest_desc: ["Blast it, or crush it first. Titanium alloy in Age 7 needs it.", "", "You'll need: Raw Lithium x4.", "", "In Age 7 it goes into Titanium Alloy."]
+	quest.4A0701000000001E.title: "Air Intake"
+	quest.4A0701000000001E.quest_desc: ["The air intake pulls in air, and compressed air is the only oxidizer rockets accept.", "", "You'll need: Shaft x1, Propeller x1, Cast Iron Pipe x1, Cogwheel x2, Block of Industrial Iron x1, Andesite Bars x1."]
+	quest.4A0701000000001F.title: "TFMG Electric Motor"
+	quest.4A0701000000001F.quest_desc: ["A stronger electric motor. Its parts need magnets, and the very first magnet comes from a thunderstorm: put up a lightning rod, drop a few magnetic alloy ingots next to it and wait for a strike.", "", "After that, a polarizer turns the alloy into magnets for you.", "", "You'll need: Shaft x2, Copper Spool x4, Magnet x4, Steel Mechanism x4, Screwdriver x1."]
+	quest.4A07010000000020.title: "Mining Turtles"
+	quest.4A07010000000020.quest_desc: ["Turtles are little programmable robots. Here they need a steel mechanism."]
+	quest.4A07010000000021.title: "Configuration Wrench"
+	quest.4A07010000000021.quest_desc: ["JEI calls it the Configuration Wrench. Use it on TFMG's electric blocks to change their settings, such as the group they belong to.", "It takes aluminum sheets, so aluminum comes first.", "", "You'll need: Steel Sheet x2, Aluminum Sheet x2, Steel Cogwheel x1, Rebar x1."]
+	quest.4A07010000000022.title: "TFMG Explosives"
+	quest.4A07010000000022.quest_desc: ["Pipe bombs and napalm bombs need plastic and circuit boards, so they come late on purpose.", "", "You'll need: Plastic Sheet x9, Circuit Board x2, TNT x1, Steel Pipe x1, Napalm Bucket x1."]
+	quest.4A07010000000023.title: "Advanced Potato Cannon"
+	quest.4A07010000000023.quest_desc: ["A stronger potato cannon, courtesy of TFMG.", "", "You'll need: Steel Pipe x3, Steel Fluid Tank x1, Steel Mechanism x1, Circuit Board x1, Rebar x1."]
+	quest.4A07010000000024.title: "Combustion Engines"
+	quest.4A07010000000024.quest_desc: ["Combustion engines burn gasoline or diesel and give out a lot of rotation. Useful when water and wind can't keep up.", "", "You'll need: Steel Ingot x2, Heavy Plate x3, Heavy Machinery Casing x1."]
+	quest.4A07010000000064.title: "Coal Coke"
+	quest.4A07010000000064.quest_desc: ["Coal coke from the coke oven fuels the blast furnace and goes into steel. Coal coke dust is the ground-up form some recipes ask for.", "", "In Age 7 it goes into Titanium Ingots."]
+	quest.4A070100000000A1.title: "Lead Tools"
+	quest.4A070100000000A1.quest_desc: ["TFMG's lead tools: pickaxe, axe, shovel, sword and hoe.", "", "You'll need: Lead Ingot x3, Stick x2."]
+	quest.4A070100000000A2.title: "Quad Potato Cannon"
+	quest.4A070100000000A2.quest_desc: ["Four barrels, four shots with every pull of the trigger.", "", "You'll need: Steel Pipe x4, Steel Mechanism x2, Cast Iron Ingot x2, Steel Ingot x1."]
+	quest.4A0701000000006D.title: "Steel Pipe"
+	quest.4A0701000000006D.quest_desc: ["Heavy plate and steel make a steel pipe, for fluids under pressure.", "", "You'll need: Steel Sheet x2, Steel Ingot x1."]
+	quest.4A07010000000077.title: "Empty Spool"
+	quest.4A07010000000077.quest_desc: ["A blank spool for winding wire, cut from hardened planks.", "", "You'll need: Hardened Planks x1."]
+	quest.4A0701000000007A.title: "Magnetic Alloy"
+	quest.4A0701000000007A.quest_desc: ["Nickel, silicon and steel mixed into magnetic alloy, the base of coils and transformers.", "", "You'll need: Nickel Ingot x2, Silicon Ingot x1, Steel Ingot x2, Magnetic Alloy Ingot x1."]
+	quest.4A07010000000086.title: "Silicon"
+	quest.4A07010000000086.quest_desc: ["Melt quartz in the blast furnace to get liquid silicon, then cast it in a casting basin. It's the start of every semiconductor.", "", "You'll need: Liquid Silicon (90 mB)."]
+	quest.4A0701000000008A.title: "Empty Circuit Board"
+	quest.4A0701000000008A.quest_desc: ["A blank board waiting to be coated and etched.", "", "You'll need: Green Dye x1, Plastic Sheet x3."]
+	quest.4A0701000000008E.title: "Engine Cylinders"
+	quest.4A0701000000008E.quest_desc: ["Cylinders for combustion engines.", "", "You'll need: Spark Plug x1, Diesel Engine Cylinder x1, Flint and Steel x1, Iron Sheet x4."]
+	quest.4A0701000000009C.title: "Aluminum Sheet"
+	quest.4A0701000000009C.quest_desc: ["Press aluminum ingots into sheets for machine parts.", "", "You'll need: Aluminum Ingot x1."]
+	quest.4A07010000000074.title: "Aluminum Fluid Tank"
+	quest.4A07010000000074.quest_desc: ["A lighter fluid tank made from aluminum.", "", "You'll need: Aluminum Sheet x2, Barrel x1."]
+	quest.4A07010000000093.title: "Exhaust"
+	quest.4A07010000000093.quest_desc: ["Vents the gases from your engines.", "", "You'll need: Iron Bars x4, Cast Iron Pipe x3, Cast Iron Ingot x2."]
+	quest.4A070100000000A0.title: "Constantan"
+	quest.4A070100000000A0.quest_desc: ["Constantan is an alloy for electrical parts.", "", "You'll need: Copper Ingot x1, Nickel Ingot x1, Constantan Ingot x1."]
+	quest.4A070100000000DC.title: "Brass Jetpack"
+	quest.4A070100000000DC.quest_desc: ["A steam-powered jetpack that lifts you up to 28 blocks. It burns fuel and needs water too.", "", "Add a netherite ingot and a fluid tank on a smithing table and it becomes the netherite jetpack.", "", "You'll need: Cogwheel x3, Brass Ingot x6, Encased Fan x2, Steam Engine x1, Circuit Board x1."]
+	quest.4A070100000000DD.title: "Back Jetpack"
+	quest.4A070100000000DD.quest_desc: ["The steam jetpack for your back slot, so your chestplate can stay on. It flies up to 28 blocks high.", "", "It's a sequenced assembly on a steam engine, two laps, with deployers adding an encased fan, a circuit board, a shaft and a cogwheel. About half the tries work, and the rest give back a few parts.", "", "You'll need: Steam Engine x2, Encased Fan x4, Circuit Board x4, Shaft x4, Cogwheel x4."]
+	quest.4A07010000000028.title: "Iron, and Lots of It"
+	quest.4A07010000000028.quest_subtitle: "About 200 for the whole age"
+	quest.4A07010000000028.quest_desc: ["Cast iron, steel casings, pipes, plates: this age runs on iron. If you've set up a drilling machine on an iron vein, now is when it earns its place."]
+	quest.4A07010000000029.title: "Coal"
+	quest.4A07010000000029.quest_subtitle: "About 96 for the whole age"
+	quest.4A07010000000029.quest_desc: ["Coal goes two ways here. Some is pressed into cast iron, and the rest is baked into coke in the oven you're about to build."]
+	quest.4A0701000000002A.title: "Find Lead"
+	quest.4A0701000000002A.quest_subtitle: "About 16 for the whole age"
+	quest.4A0701000000002A.quest_desc: ["Lead only comes in bigger veins, from about 30 blocks under the ground down to Y -10, often with zinc, and there's no loose lead in the stone. Highlands have a bit more of it. Now and then a bed of azure bluets gives a vein away."]
+	quest.4A0701000000002B.title: "Find Nickel"
+	quest.4A0701000000002B.quest_subtitle: "About 16 for the whole age"
+	quest.4A0701000000002B.quest_desc: ["Nickel only comes in bigger veins, from about 30 blocks under the ground to near the bottom of the world, often with copper or iron, and there's no loose nickel in the stone. The cold north and jungles have more of it."]
+	quest.4A0701000000002C.title: "Find Bauxite"
+	quest.4A0701000000002C.quest_subtitle: "About 12 for the whole age"
+	quest.4A0701000000002C.quest_desc: ["A red-brown stone in layers inside the rock, between Y minus 30 and 70. Grab a few more blocks than the quest asks for, since aluminum takes a lot of powder."]
+	quest.4A0701000000002D.title: "Find Lithium"
+	quest.4A0701000000002D.quest_subtitle: "That covers the whole age"
+	quest.4A0701000000002D.quest_desc: ["Lithium is 30 to 90 blocks down, only in veins of its own, with nothing above to show it. Use your steel pick."]
+	quest.4A0701000000002E.title: "Sulfur"
+	quest.4A0701000000002E.quest_subtitle: "That covers the whole age"
+	quest.4A0701000000002E.quest_desc: ["Sulfur is a yellow stone you'll only find in the Nether, in layers between Y 40 and 90. It becomes the acid and the semiconductors behind every circuit board, so two boards already take around 30."]
+	quest.4A0701000000002F.title: "Redstone and Amethyst"
+	quest.4A0701000000002F.quest_subtitle: "That covers the whole age"
+	quest.4A0701000000002F.quest_desc: ["The scanner and the distillation tower are full of electron tubes, and those are rose quartz, which is redstone and amethyst.", "", "In Age 7 it goes into Stage Separator."]
+	chapter.4A08000000000000.title: "Age 7: Space"
+	quest.4A08010000000001.title: "Titanium Ingots"
+	quest.4A08010000000001.quest_desc: ["A furnace can't smelt titanium. You'll need a superheated mixer, where two raw or crushed titanium and one TFMG coal coke give two ingots.", "", "Superheated means feeding the blaze burner a blaze cake. Press egg, sugar and cinder flour in a basin, then fill the result with lava from a spout.", "", "You'll need: Raw Titanium x8, Coal Coke x4."]
+	quest.4A08010000000002.title: "Titanium Sheets"
+	quest.4A08010000000002.quest_desc: ["Press titanium ingots into sheets.", "", "You'll need: Titanium Ingot x8."]
+	quest.4A08010000000003.title: "Netherite Scrap"
+	quest.4A08010000000003.quest_desc: ["Smelt ancient debris into netherite scrap. Every batch of titanium alloy takes one, at least until you reach Mars.", "", "You'll need: Ancient Debris x2."]
+	quest.4A08010000000004.title: "Titanium Alloy"
+	quest.4A08010000000004.quest_desc: ["Two titanium, one netherite scrap and one lithium in a superheated mixer give two titanium alloy.", "", "On Mars you can swap the scrap for a desh ingot and get three instead.", "", "You'll need: Titanium Ingot x4, Netherite Scrap x2, Lithium Ingot x2."]
+	quest.4A08010000000005.title: "Alloy Sheets"
+	quest.4A08010000000005.quest_desc: ["Press titanium alloy into sheets. Rockets are made of these.", "", "You'll need: Titanium Alloy x4."]
+	quest.4A08010000000006.title: "Sturdy Sheets"
+	quest.4A08010000000006.quest_desc: ["Crush obsidian into powder, then follow the sturdy sheet recipe in JEI. Rocket parts call them obsidian plates.", "", "You'll need: Powdered Obsidian x6, Lava (3000 mB)."]
+	quest.4A08010000000007.title: "Titanium Nozzle"
+	quest.4A08010000000007.quest_desc: ["The nozzle is where your rocket's thrust comes out. It takes a sturdy sheet, alloy sheets, a titanium sheet and titanium alloy. JEI has the layout.", "", "You'll need: Sturdy Sheet x1, Titanium Alloy Sheet x2, Titanium Sheet x1, Titanium Alloy x2."]
+	quest.4A08010000000008.title: "★ Rocket Thruster"
+	quest.4A08010000000008.quest_desc: ["The final age gate. The rocket thruster is built on ten mechanical crafters from two heavy plates, a steel mechanism, sturdy sheets, titanium and the nozzle.", "", "Build one and space is open.", "", "You'll need: Heavy Plate x2, Steel Mechanism x1, Titanium Sheet x1, Sturdy Sheet x4, Titanium Nozzle x1, Titanium Ingot x1."]
+	quest.4A08010000000009.title: "Fuel and Oxidizer"
+	quest.4A08010000000009.quest_desc: ["A rocket needs two fluids, each in its own tank on board:", "- Fuel: kerosene, gasoline or LPG.", "- Oxidizer: compressed air from an air intake.", "", "Tick the box once both tanks are full."]
+	quest.4A0801000000000A.title: "Resilient Casing"
+	quest.4A0801000000000A.quest_desc: ["Right-click a copper casing with a titanium alloy sheet and it turns into a resilient casing, strong enough for space.", "", "You'll need: Copper Casing x2, Titanium Alloy Sheet x2."]
+	quest.4A0801000000000B.title: "Magnetic Stabilizer"
+	quest.4A0801000000000B.quest_desc: ["Give it a redstone signal and it stops your rocket from tumbling.", "", "You'll need: Electron Tube x1, Copper Sheet x2, Resilient Casing x1, Block of Redstone x2, Block of Iron x1."]
+	quest.4A0801000000000C.title: "Stage Separator"
+	quest.4A0801000000000C.quest_desc: ["Drops an empty stage on the way up so the rest of the rocket flies lighter.", "", "You'll need: Zinc Ingot x1, Redstone Dust x1, Iron Sheet x1."]
+	quest.4A0801000000000D.title: "Reach Orbit"
+	quest.4A0801000000000D.quest_desc: ["Fly straight up, past the top of the sky, and you'll reach deep space.", "", "There's no air up there, so wear your diving gear or build a sealed cabin with Deep Air.", "", "Anyone who hasn't reached the Petrochemical age yet gets sent back down to the Overworld. Holding a bucket of kerosene, gasoline or LPG once is enough to be cleared, so hand one to every friend who flies with you."]
+	quest.4A0801000000000E.title: "Asteroid Mining"
+	quest.4A0801000000000E.quest_desc: ["Asteroids drift through deep space carrying coal, copper, iron, gold and titanium, and new ones keep turning up.", "", "Admins may clear out old asteroids, so don't build your base on one. Tick the box after your first haul."]
+	quest.4A0801000000000F.title: "The Moon"
+	quest.4A0801000000000F.quest_desc: ["Land on the Moon. Take a moment to look back at the Earth."]
+	quest.4A08010000000010.title: "Lunar Titanium"
+	quest.4A08010000000010.quest_subtitle: "That covers the whole age"
+	quest.4A08010000000010.quest_desc: ["All the ore on the Moon is in veins: titanium with a bit of zinc, or platinum with a bit of gold. Nothing grows up here to mark them, so bring a prospector's pick."]
+	quest.4A08010000000011.title: "Infinite Space Veins"
+	quest.4A08010000000011.quest_desc: ["The Ore Excavation veins on the Moon and Mars never run out, just like the ones back home. You'll find titanium, platinum, iron with zinc and tin, copper with gold, and desh.", "", "Take your vein finder along, and tick the box once your first drill is running off-world."]
+	quest.4A08010000000012.title: "Mars"
+	quest.4A08010000000012.quest_desc: ["Mars is a lot further than the Moon. Plan for bigger tanks and more thrusters before you set off."]
+	quest.4A08010000000013.title: "Desh"
+	quest.4A08010000000013.quest_subtitle: "The whole age takes about 4 Raw Desh"
+	quest.4A08010000000013.quest_desc: ["You'll only find desh on Mars. It replaces netherite scrap in titanium alloy and bumps the output from two to three.", "", "You'll need: Raw Desh x4."]
+	quest.4A08010000000014.title: "Siderite"
+	quest.4A08010000000014.quest_subtitle: "The whole age takes about 4 Raw Siderite"
+	quest.4A08010000000014.quest_desc: ["Siderite goes into the gravity generator.", "", "You'll need: Raw Siderite x4."]
+	quest.4A08010000000015.title: "Tridymite"
+	quest.4A08010000000015.quest_subtitle: "The whole age takes about 2 Raw Tridymite"
+	quest.4A08010000000015.quest_desc: ["Rare even on Mars. The jetpack needs it.", "", "You'll need: Raw Tridymite x2."]
+	quest.4A08010000000016.title: "Platinum"
+	quest.4A08010000000016.quest_subtitle: "The whole age takes about 8 Raw Platinum"
+	quest.4A08010000000016.quest_desc: ["Common on the Moon and Mars, rare on Earth. Mine it, smelt it, done. Every kind of platinum in the pack converts into this one.", "", "You'll need: Raw Platinum x8."]
+	quest.4A08010000000017.title: "Gravity Generator"
+	quest.4A08010000000017.quest_desc: ["Gives your station normal gravity, so you can walk around like you're back home.", "", "You'll need: Gimbal Sensor x1, Magnetic Stabilizer x2, Siderite Ingot x1, Redstone Link x1."]
+	quest.4A08010000000018.title: "Jetpack"
+	quest.4A08010000000018.quest_desc: ["The proper jetpack. It takes a netherite backtank, two titanium nozzles, two titanium sheets and a tridymite ingot from Mars.", "", "The backtank is made on a smithing table from a copper backtank, a netherite ingot and a netherite upgrade.", "", "You'll need: Tridymite Ingot x1, Titanium Sheet x2, Netherite Backtank x1, Titanium Nozzle x2."]
+	quest.4A08010000000019.title: "Master of the Ages"
+	quest.4A08010000000019.quest_desc: ["From a stone pickaxe to Mars. You've finished the main line of the pack. Well done, engineer."]
+	quest.4A0801000000001A.title: "Clockwork Rifle"
+	quest.4A0801000000001A.quest_desc: ["The strongest firearm in the pack. It needs a netherite ingot and clockwork components.", "", "You'll need: Netherite Ingot x1, Hopper x1, Redstone Repeater x1, Logs x1, Clockwork Components x1."]
+	quest.4A0801000000001B.title: "Titanium Prospector's Pick"
+	quest.4A0801000000001B.quest_desc: ["A titanium sheet, a titanium ingot, a stick and string. It reads 100 blocks ahead, 60 wide and 60 high, counts what's left in every vein, and marks the middle of each one for six seconds. You can see the marks through the ground.", "", "About 33 readings per pick, one every two seconds.", "", "String comes from spiders, or three straw in a crafting grid make one. Cutting grass with a kitchen knife drops straw.", "", "You'll need: Titanium Sheet x1, Titanium Ingot x1, Stick x1, String x1."]
+	quest.4A0801000000001C.title: "Netherite Prospector's Pick"
+	quest.4A0801000000001C.quest_desc: ["Upgrade the titanium pick on a smithing table with a netherite upgrade and a netherite ingot. It reads 150 blocks ahead and marks every vein it finds for six seconds, right through the rock.", "", "The upgrade comes from bastions in the Nether. Copy it before you use it: seven steel ingots or seven diamonds and a netherrack make two out of one.", "", "About 33 readings per pick, one every two seconds.", "", "You'll need: Titanium Prospector's Pick x1, Netherite Ingot x1, Smithing Template x1."]
+	quest.4A0801000000008D.title: "Netherite Ingot"
+	quest.4A0801000000008D.quest_desc: ["Four netherite scrap and four gold ingots in a superheated mixer. The Metallurgy foundry can make it too, with the same heat.", "", "You'll need: Netherite Scrap x4, Gold Ingot x4."]
+	quest.4A08010000000067.title: "Titanium Block"
+	quest.4A08010000000067.quest_desc: ["Nine titanium ingots in one block.", "", "You'll need: Titanium Ingot x9."]
+	quest.4A0801000000006E.title: "Copper Nozzle"
+	quest.4A0801000000006E.quest_desc: ["A cheaper nozzle for small engines.", "", "You'll need: Golden Sheet x1, Copper Sheet x2, Titanium Sheet x1, Copper Ingot x2."]
+	quest.4A0801000000007E.title: "Raw Platinum"
+	quest.4A0801000000007E.quest_desc: ["This is the raw platinum of Mars. The ore there drops it, while the Moon drops another kind. Both smelt into the same ingot, so it doesn't matter which one you use."]
+	quest.4A08010000000072.title: "Platinum Vector Thruster"
+	quest.4A08010000000072.quest_desc: ["An electric thruster you can steer.", "", "You'll need: Platinum Sheet x2, Sturdy Sheet x2, Ion Thruster x1, Redstone Link x2, Gyroscopic Mechanism x1."]
+	quest.4A080100000000A1.title: "Anchor Boots"
+	quest.4A080100000000A1.quest_desc: ["Keeps your feet on the hull when there's no gravity.", "", "You'll need: Copper Ingot x4, Titanium Alloy Sheet x2."]
+	quest.4A080100000000A4.title: "Copper Magnet"
+	quest.4A080100000000A4.quest_desc: ["Pulls nearby items towards you. Very handy when mining asteroids.", "", "You'll need: Copper Ingot x8, Netherite Ingot x1."]
+	quest.4A08010000000028.title: "Find Titanium"
+	quest.4A08010000000028.quest_subtitle: "About 32 for the whole age"
+	quest.4A08010000000028.quest_desc: ["On Earth titanium is rare. It only comes in small veins, 50 to 110 blocks under the ground, and no flower marks them. A steel prospector's pick reaches most of them. Mine the ore with a steel or diamond pickaxe, because iron breaks it without dropping a thing.", "", "Don't worry about stockpiling it. On the Moon titanium is everywhere, so Earth's only has to cover your first rocket."]
+	quest.4A08010000000029.title: "Ancient Debris"
+	quest.4A08010000000029.quest_subtitle: "About 12 for the whole age"
+	quest.4A08010000000029.quest_desc: ["It hides in the Nether, in small veins between Y 8 and 60. A steel or diamond pickaxe mines it. Brown mushrooms on a patch of dirt sometimes give one away. The first two are for your titanium alloy. Later on the netherite backtank for the jetpack wants a full ingot, so note down where you found it."]
+	quest.4A0801000000002A.title: "Obsidian"
+	quest.4A0801000000002A.quest_subtitle: "About 8 for the whole age"
+	quest.4A0801000000002A.quest_desc: ["One block for each sturdy sheet. If the line from Age 4b is still standing, you only have to feed it."]
+	quest.4A0801000000002B.title: "Parts for the Stabilizer"
+	quest.4A0801000000002B.quest_subtitle: "For the whole age: Redstone Dust x48, Raw Copper x56, Raw Iron x88"
+	quest.4A0801000000002B.quest_desc: ["The magnetic stabilizer is heavier than it looks: two blocks of redstone, a block of iron and copper sheets. Two more go into the gravity generator later, so bring extra."]
+	quest.4A0801000000002C.title: "Netherite Upgrade"
+	quest.4A0801000000002C.quest_subtitle: "That covers the whole age"
+	quest.4A0801000000002C.quest_desc: ["These are for copying a netherite upgrade, which the netherite backtank needs. The upgrade comes from a chest in a Nether bastion, and using it uses it up.", "", "So copy it first: seven diamonds around the upgrade and a netherrack make two. Seven steel ingots work just as well.", "", "You'll need: Diamond x7, Smithing Template x1, Netherrack x1."]
+	chapter.4A09000000000000.title: "Optional Age: Create Add-ons"
+	quest.4A09010000000001.title: "Create Add-ons"
+	quest.4A09010000000001.quest_desc: ["Everything in this chapter is optional. These mods add extra blocks to Create, and each quest opens once you reach the age its recipe belongs to."]
+	quest.4A09010000000002.title: "Copycats"
+	quest.4A09010000000002.quest_desc: ["Copycat blocks take on the look of any block you right-click into them. Perfect for smooth ship hulls.", "", "You'll need: Zinc Ingot x1."]
+	quest.4A09010000000003.title: "Create Deco"
+	quest.4A09010000000003.quest_desc: ["Catwalks, lamps, bars and sheet metal in every Create metal. Industrial iron is a decorative metal made from iron.", "", "You'll need: Andesite Alloy x1, Block of Industrial Iron x1."]
+	quest.4A09010000000004.title: "Create Connected"
+	quest.4A09010000000004.quest_desc: ["Compact gearboxes, clutches and brakes for builds where space is tight.", "", "You'll need: Gearbox x1, Large Cogwheel x1."]
+	quest.4A09010000000005.title: "Hydraulic Press"
+	quest.4A09010000000005.quest_desc: ["Dreams and Desires' hydraulic press compacts blocks.", "", "You'll need: Fluid Tank x1, Mechanical Press x1, Block of Copper x1."]
+	quest.4A09010000000006.title: "Handcar"
+	quest.4A09010000000006.quest_desc: ["A small rail cart from Steam and Rails that you push by hand. Proper trains need brass from Age 4a.", "", "The contraption controls inside need an electron tube, so you'll want some quartz from the Nether or the heated mixer of Age 4a.", "", "You'll need: Stick x2, Andesite Alloy x1, Wooden Slab x2, Contraption Controls x1, Andesite Casing x2, Cogwheel x1."]
+	quest.4A09010000000007.title: "Chain Pulley"
+	quest.4A09010000000007.quest_desc: ["Bits and Bobs' pulley, using chain instead of rope.", "", "You'll need: Rope Pulley x1, Chain x1."]
+	quest.4A09010000000008.title: "Deep Seas"
+	quest.4A09010000000008.quest_desc: ["Create Deep Seas' ballast tanks fill with water to sink a ship and empty to raise it again.", "", "You'll need: Andesite Alloy x4, Iron Sheet x4, Fluid Tank x1, Propeller x1, Block of Industrial Iron x1, Shaft x1."]
+	quest.4A09010000000009.title: "Radar Dish"
+	quest.4A09010000000009.quest_desc: ["Put dishes on a radar bearing and they'll spot ships and mobs around you.", "", "You'll need: Iron Sheet x3, Iron Bars x2."]
+	quest.4A0901000000000A.title: "Mechanical Grindstone"
+	quest.4A0901000000000A.quest_desc: ["Strips enchantments off items and turns them into liquid experience.", "", "You'll need: Andesite Alloy x8, Shaft x1."]
+	quest.4A0901000000000B.title: "Fluid Hatch"
+	quest.4A0901000000000B.quest_desc: ["Lets you pour fluids straight into a basin or tank.", "", "You'll need: Copper Ingot x1, Item Drain x1."]
+	quest.4A0901000000000C.title: "Brass Add-ons"
+	quest.4A0901000000000C.quest_desc: ["The quests below need steel or brass, so they open once you've lit your first blaze burner."]
+	quest.4A0901000000000D.title: "Trains"
+	quest.4A0901000000000D.quest_desc: ["Steam and Rails adds lots of track types, couplers and semaphores. Create trains need brass and a train station.", "", "You'll need: Metal Girder x1, Metal Bracket x1, Iron Sheet x1."]
+	quest.4A0901000000000E.title: "Kinetic Bridge"
+	quest.4A0901000000000E.quest_desc: ["Sends rotation across a gap without any shafts in between.", "", "You'll need: Brass Casing x2, Shaft x2, Clutch x1."]
+	quest.4A0901000000000F.title: "Stirling Engine"
+	quest.4A0901000000000F.quest_desc: ["Turns heat into rotation. Put it over a heat source and it starts spinning.", "", "You'll need: Brass Sheet x1, Andesite Alloy x1, Block of Zinc x1."]
+	quest.4A09010000000010.title: "Flywheel Bearing"
+	quest.4A09010000000010.quest_desc: ["Stores rotation in a spinning flywheel and hands it back when you need it.", "", "You'll need: Wooden Slab x1, Andesite Alloy x2, Brass Casing x1, Large Cogwheel x1."]
+	quest.4A09010000000011.title: "Cobblestone Generator"
+	quest.4A09010000000011.quest_desc: ["Makes cobblestone and other stone from rotation, no lava and water setup needed.", "", "You'll need: Brass Ingot x4, Electron Tube x1, Water Bucket x1, Mechanical Drill x1, Lava Bucket x1, Brass Casing x1."]
+	quest.4A09010000000012.title: "Shops"
+	quest.4A09010000000012.quest_desc: ["Numismatics adds coins, bank accounts and vendors, so you can set up shop for other players.", "", "You'll need: Framed Glass x1, Brass Casing x1, Electron Tube x1."]
+	quest.4A09010000000014.title: "Mobile Packager"
+	quest.4A09010000000014.quest_desc: ["Sends Create packages straight to you, carried by little robo bees.", "", "You'll need: Brass Sheet x2, Packager x1, Cardboard x1, Stick x2."]
+	quest.4A09010000000015.title: "Tweaked Controller"
+	quest.4A09010000000015.quest_desc: ["A linked controller with analog sticks, for smoother steering of contraptions and ships.", "", "You'll need: Oak Button x2, Linked Controller x2, Analog Lever x2, Electron Tube x2, Precision Mechanism x1."]
+	quest.4A09010000000016.title: "Blaze Enchanter"
+	quest.4A09010000000016.quest_desc: ["Enchants items with liquid experience. You make it on a smithing table from a blaze burner, an enchanting table and a blaze upgrade.", "", "The blaze upgrade comes from chests in Nether fortresses and bastions. Copy it before you use it: seven blaze rods and a netherrack make two out of one.", "", "You'll need: Blaze Burner x1, Enchanting Table x1, Smithing Template x1."]
+	quest.4A09010000000017.title: "Radar Monitor"
+	quest.4A09010000000017.quest_desc: ["The radar bearing turns the dish, and the monitor shows you what it sees.", "", "You'll need: Electron Tube x4, Brass Casing x1, Precision Mechanism x1, Iron Sheet x3, Mechanical Bearing x1."]
+	quest.4A09010000000018.title: "Fire Controller"
+	quest.4A09010000000018.quest_desc: ["Aims your cannons at radar targets.", "", "You'll need: Redstone Dust x1, Redstone Comparator x2, Precision Mechanism x1, Brass Casing x1."]
+	quest.4A09010000000019.title: "Sonar"
+	quest.4A09010000000019.quest_desc: ["Radar, but under water.", "", "You'll need: Amethyst Shard x2, Transmitter x1, Brass Sheet x2, Precision Mechanism x1, Copper Sheet x3."]
+	quest.4A0901000000001A.title: "Drive By Wire"
+	quest.4A0901000000001A.quest_desc: ["Carries redstone and control signals through a ship as wires, no redstone links needed.", "", "You'll need: Transmitter x1, Eye of Ender x3, Brass Casing x1, Dried Kelp x6, Redstone Link x2."]
+	quest.4A0901000000001E.title: "Keep Your Ship Running"
+	quest.4A0901000000001E.quest_desc: ["A ship stops when nobody is near it. Its engines, farms and drills all freeze until someone comes back.", "", "You can keep it running. Look at your ship and type:", "/ssrd forceload add @v", "", "The @v stands for the ship you're looking at. Use @n for the nearest one, or @i for the one you're standing in.", "", "/ssrd forceload list shows what you're keeping loaded, and /ssrd forceload remove @v lets a ship rest again. You can keep two ships loaded, so pick the ones that do real work.", "", "Tick the box once you've read this."]
+}

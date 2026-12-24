@@ -1,0 +1,69 @@
+{
+	id: "4A01000000000000"
+	group: "4A00000000000001"
+	order_index: 1
+	filename: "01_stone_age"
+	icon: { id: "minecraft:flint" }
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{ id: "4A01010000000001", x: 0.00d, y: 0.18d, can_repeat: true, icon: { id: "ftbquests:book", count: 1 }, dependencies: ["4A00010000000001"]
+			tasks: [{ id: "4A01020000000101", type: "checkmark", icon: { id: "ftbquests:book", count: 1 } }]
+			rewards: [{ id: "4A01040000000101", type: "item", item: { id: "ftbquests:book", count: 1 } }] }
+		{ id: "4A01010000000002", x: 0.00d, y: 1.92d, shape: "diamond", size: 1.40d, dependencies: ["4A00010000000005"]
+			tasks: [{ id: "4A01020000000201", type: "item", item: { id: "minecraft:stick", count: 1 }, count: 8L }]
+			rewards: [] }
+		{ id: "4A01010000000003", x: 12.05d, y: 6.38d, optional: true, shape: "diamond", size: 1.40d, dependencies: ["4A01010000000008"]
+			tasks: [{ id: "4A01020000000301", type: "item", item: { id: "minecraft:flint", count: 1 } }]
+			rewards: [] }
+		{ id: "4A01010000000006", x: 8.63d, y: 0.00d, optional: true, dependencies: ["4A01010000000028"]
+			tasks: [{ id: "4A01020000000601", type: "item", item: { id: "minecraft:stone_sword", count: 1 } }]
+			rewards: [] }
+		{ id: "4A01010000000007", x: 8.63d, y: 1.92d, shape: "circle", size: 1.75d, dependencies: ["4A01010000000028"]
+			tasks: [{ id: "4A01020000000701", type: "item", item: { id: "minecraft:stone_pickaxe", count: 1 } }]
+			rewards: [] }
+		{ id: "4A01010000000008", x: 8.63d, y: 6.38d, dependencies: ["4A01010000000028"]
+			tasks: [{ id: "4A01020000000801", type: "item", item: { id: "minecraft:stone_axe", count: 1 } }]
+			rewards: [] }
+		{ id: "4A01010000000009", x: 12.05d, y: 8.13d, optional: true, dependencies: ["4A01010000000008"]
+			tasks: [{ id: "4A01020000000901", type: "item", item: { id: "minecraft:stone_shovel", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0101000000000A", x: 15.10d, y: 6.38d, optional: true, dependencies: ["4A01010000000003"]
+			tasks: [{ id: "4A01020000000A01", type: "item", item: { id: "minecraft:campfire", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0101000000000D", x: 12.05d, y: 1.92d, shape: "hexagon", size: 2.50d, dependencies: ["4A01010000000007"]
+			tasks: [{ id: "4A01020000000D01", type: "item", item: { id: "minecraft:furnace", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0101000000000E", x: 15.10d, y: 1.92d, dependencies: ["4A0101000000000D"]
+			tasks: [{ id: "4A01020000000E01", type: "item", item: { id: "minecraft:charcoal", count: 1 }, count: 8L }]
+			rewards: [] }
+		{ id: "4A0101000000000F", x: 17.40d, y: 1.92d, dependencies: ["4A0101000000000E"]
+			tasks: [{ id: "4A01020000000F01", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 16L }]
+			rewards: [{ id: "4A01040000000F01", type: "item", item: { id: "minecraft:bread", count: 8 } }] }
+		{ id: "4A01010000000010", x: 8.63d, y: 4.43d, icon: { id: "minecraft:orange_tulip", count: 1 }, dependencies: ["4A01010000000028"]
+			tasks: [{ id: "4A01020000001001", type: "checkmark", icon: { id: "minecraft:orange_tulip", count: 1 } }]
+			rewards: [] }
+		{ id: "4A01010000000011", x: 2.50d, y: 3.48d, optional: true, dependencies: ["4A01010000000002"]
+			tasks: [{ id: "4A01020000001101", type: "item", item: { id: "minecraft:chest", count: 1 } }]
+			rewards: [] }
+		{ id: "4A01010000000013", x: 15.10d, y: 7.92d, optional: true, dependencies: ["4A01010000000003"]
+			tasks: [{ id: "4A01020000001301", type: "item", item: { id: "farmersdelight:flint_knife", count: 1 } }]
+			rewards: [] }
+		{ id: "4A01010000000012", x: 15.10d, y: 4.43d, dependencies: ["4A01010000000029"]
+			tasks: [{ id: "4A01020000001201", type: "item", item: { id: "kubejs:stone_prospectors_pick", count: 1 } }]
+			rewards: [] }
+		{ id: "4A01010000000014", x: 2.50d, y: 1.92d, dependencies: ["4A01010000000002"]
+			tasks: [{ id: "4A01020000001401", type: "item", item: { id: "minecraft:wooden_pickaxe", count: 1 } }]
+			rewards: [] }
+		{ id: "4A01010000000028", x: 5.00d, y: 1.92d, shape: "diamond", size: 1.40d, dependencies: ["4A01010000000014"]
+			tasks: [{ id: "4A01020000002801", type: "item", item: { id: "minecraft:cobblestone", count: 1 }, count: 16L }]
+			rewards: [] }
+		{ id: "4A01010000000029", x: 12.05d, y: 4.43d, shape: "diamond", size: 1.40d, dependencies: ["4A01010000000010"]
+			tasks: [{ id: "4A01020000002901", type: "item", item: { id: "minecraft:string", count: 1 } }]
+			rewards: [] }
+	]
+	quest_links: [
+
+	]
+	images: [ ]
+}

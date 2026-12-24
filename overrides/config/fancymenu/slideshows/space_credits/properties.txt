@@ -1,0 +1,12 @@
+type = slideshow
+
+slideshow-meta {
+  name = space_credits
+  duration = 10.0
+  fadespeed = 100.0
+  randomize = false
+  width = 200
+  height = 40
+  x = 0
+  y = 0
+}

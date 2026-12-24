@@ -1,0 +1,73 @@
+{
+  "shape": "pipe",
+  "rarity": 220,
+  "density": 0.15,
+  "depth": {
+    "min": 10,
+    "max": 60
+  },
+  "salt": -279971206603140264,
+  "dimensions": [
+    "minecraft:overworld"
+  ],
+  "sizes": [
+    {
+      "weight": 85,
+      "min": 60,
+      "max": 400
+    },
+    {
+      "weight": 10,
+      "min": 400,
+      "max": 800
+    },
+    {
+      "weight": 4,
+      "min": 800,
+      "max": 1400
+    },
+    {
+      "weight": 1,
+      "min": 1400,
+      "max": 2000
+    }
+  ],
+  "blocks": [
+    {
+      "replace": [
+        "#andesite_veins:overworld_stone"
+      ],
+      "with": [
+        {
+          "block": "minecraft:emerald_ore",
+          "weight": 10000
+        }
+      ]
+    },
+    {
+      "replace": [
+        "#andesite_veins:overworld_deepslate"
+      ],
+      "with": [
+        {
+          "block": "minecraft:deepslate_emerald_ore",
+          "weight": 10000
+        }
+      ]
+    }
+  ],
+  "indicator": {
+    "blocks": [
+      {
+        "block": "minecraft:white_tulip",
+        "weight": 1
+      }
+    ],
+    "chance": 0.55,
+    "max_depth": 24,
+    "beds": 1,
+    "patch": "minecraft:coarse_dirt",
+    "ore_chance": 0.5,
+    "ores": 5
+  }
+}

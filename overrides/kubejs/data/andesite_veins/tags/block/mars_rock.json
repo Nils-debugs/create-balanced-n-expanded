@@ -1,0 +1,24 @@
+{
+  "values": [
+    {
+      "id": "rocketnautics_addon:mars_stone",
+      "required": false
+    },
+    {
+      "id": "rocketnautics_addon:mars_deepslate",
+      "required": false
+    },
+    {
+      "id": "rocketnautics_addon:mars_basalt",
+      "required": false
+    },
+    {
+      "id": "rocketnautics_addon:mars_conglomerate",
+      "required": false
+    },
+    {
+      "id": "rocketnautics_addon:mars_sandstone",
+      "required": false
+    }
+  ]
+}

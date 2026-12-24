@@ -1,0 +1,26 @@
+{
+  "values": [
+    "#minecraft:base_stone_nether",
+    "minecraft:netherrack",
+    {
+      "id": "create:scoria",
+      "required": false
+    },
+    {
+      "id": "create:scorchia",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:flesh",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:porous_flesh",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:brimstone",
+      "required": false
+    }
+  ]
+}

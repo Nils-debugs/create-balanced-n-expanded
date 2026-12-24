@@ -1,0 +1,144 @@
+{
+	id: "4A0B000000000000"
+	group: "4A00000000000001"
+	order_index: 5
+	filename: "04b_electric_industry"
+	icon: { id: "createaddition:alternator" }
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{ id: "4A0B010000000001", x: 0.00d, y: 12.03d, shape: "circle", size: 1.75d, dependencies: ["4A0401000000000C", "4A04010000000008", "4A04010000000011"]
+			tasks: [{ id: "4A0B020000000101", type: "item", item: { id: "create:mechanical_crafter", count: 1 }, count: 9L }]
+			rewards: [] }
+		{ id: "4A0B010000000002", x: 0.00d, y: 3.70d, shape: "circle", size: 1.75d, dependencies: ["4A04010000000005", "4A04010000000008"]
+			tasks: [{ id: "4A0B020000000201", type: "item", item: { id: "createaddition:rolling_mill", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0B010000000003", x: 5.63d, y: 3.70d, dependencies: ["4A0B010000000028"]
+			tasks: [{ id: "4A0B020000000301", type: "item", item: { id: "createaddition:copper_wire", count: 1 }, count: 8L }]
+			rewards: [] }
+		{ id: "4A0B010000000004", x: 5.63d, y: 1.75d, dependencies: ["4A0B010000000029", "4A0B010000000067"]
+			tasks: [{ id: "4A0B020000000401", type: "item", item: { id: "createaddition:spool", count: 1 }, count: 4L }]
+			rewards: [] }
+		{ id: "4A0B010000000005", x: 8.68d, y: 3.70d, shape: "hexagon", size: 2.50d, dependencies: ["4A0B010000000003", "4A0B010000000004"]
+			tasks: [{ id: "4A0B020000000501", type: "item", item: { id: "createaddition:copper_spool", count: 1 }, count: 4L }]
+			rewards: [] }
+		{ id: "4A0B010000000006", x: 5.63d, y: 5.65d, dependencies: ["4A0B01000000002A"]
+			tasks: [{ id: "4A0B020000000601", type: "item", item: { id: "createaddition:capacitor", count: 1 }, count: 2L }]
+			rewards: [] }
+		{ id: "4A0B010000000007", x: 12.60d, y: 3.70d, shape: "circle", size: 1.75d, dep_line_visibility: { "4A0B010000000001": false }, dependencies: ["4A0B010000000005", "4A0B010000000001"]
+			tasks: [{ id: "4A0B020000000701", type: "item", item: { id: "createaddition:alternator", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0B010000000008", x: 15.65d, y: 3.70d, dep_line_visibility: { "4A0B010000000006": false }, dependencies: ["4A0B010000000007", "4A0B010000000006"]
+			tasks: [{ id: "4A0B020000000801", type: "item", item: { id: "createaddition:electric_motor", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0B010000000009", x: 18.32d, y: 6.80d, dep_line_visibility: { "4A0B010000000067": false }, dependencies: ["4A0B01000000002B", "4A0B010000000067"]
+			tasks: [{ id: "4A0B020000000901", type: "item", item: { id: "createaddition:connector", count: 1 }, count: 4L }]
+			rewards: [] }
+		{ id: "4A0B01000000000A", x: 18.32d, y: 3.70d, optional: true, dependencies: ["4A0B010000000008"]
+			tasks: [{ id: "4A0B020000000A01", type: "item", item: { id: "createaddition:modular_accumulator", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0B01000000000B", x: 18.32d, y: 5.25d, optional: true, dependencies: ["4A0B010000000008"]
+			tasks: [{ id: "4A0B020000000B01", type: "item", item: { id: "createaddition:tesla_coil", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0B01000000000C", x: 5.63d, y: 12.03d, dependencies: ["4A0B01000000002C"]
+			tasks: [{ id: "4A0B020000000C01", type: "item", item: { id: "create:crushing_wheel", count: 1 }, count: 2L }]
+			rewards: [] }
+		{ id: "4A0B01000000000D", x: 0.00d, y: 13.95d, optional: true, dependencies: ["4A04010000000011"]
+			tasks: [{ id: "4A0B020000000D01", type: "item", item: { id: "create:mechanical_arm", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0B01000000000E", x: 3.12d, y: 16.88d, dependencies: ["4A0B01000000002D"]
+			tasks: [{ id: "4A0B020000000E01", type: "item", item: { id: "createoreexcavation:vein_finder", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0B01000000000F", x: 15.65d, y: 12.03d, shape: "circle", size: 1.75d, dep_line_visibility: { "4A0B01000000000E": false, "4A0B010000000001": false, "4A0B010000000005": false }, dependencies: ["4A0B01000000000E", "4A0B010000000001", "4A0B010000000005", "4A0B01000000002F"]
+			tasks: [{ id: "4A0B020000000F01", type: "item", item: { id: "createoreexcavation:drilling_machine", count: 1 } }]
+			rewards: [{ id: "4A0B040000000F01", type: "item", item: { id: "createoreexcavation:drill", count: 1 } }] }
+		{ id: "4A0B010000000010", x: 18.32d, y: 12.03d, dependencies: ["4A0B01000000000F"]
+			tasks: [{ id: "4A0B020000001001", type: "item", item: { id: "createoreexcavation:drill", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0B010000000011", x: 12.60d, y: 1.77d, optional: true, dependencies: ["4A0B010000000005", "4A0401000000000C"]
+			tasks: [{ id: "4A0B020000001101", type: "item", item: { id: "computercraft:computer_normal", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0B010000000012", x: 15.65d, y: 10.10d, optional: true, dep_line_visibility: { "4A0B010000000001": false }, dependencies: ["4A0B010000000001", "4A0B01000000002F"]
+			tasks: [{ id: "4A0B020000001201", type: "item", item: { id: "create:extendo_grip", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0B010000000013", x: 15.65d, y: 13.95d, optional: true, dep_line_visibility: { "4A0B010000000001": false }, dependencies: ["4A0B010000000001", "4A0B01000000002F"]
+			tasks: [{ id: "4A0B020000001301", type: "item", item: { id: "create:potato_cannon", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0B010000000014", x: 3.12d, y: 13.77d, optional: true, dependencies: ["4A0B010000000001"]
+			tasks: [{ id: "4A0B020000001401", type: "item", item: { id: "createbigcannons:autocannon_cartridge", count: 1 } }, { id: "4A0B020000001402", type: "item", item: { id: "createbigcannons:he_shell", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0B010000000015", x: 12.60d, y: 8.55d, optional: true, dep_line_visibility: { "4A0B010000000001": false }, dependencies: ["4A0B010000000001", "4A0B010000000005"]
+			tasks: [{ id: "4A0B020000001501", type: "item", item: { id: "createmissiles:assembly_panel", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0B010000000073", x: 15.65d, y: 1.77d, optional: true, dependencies: ["4A0B010000000011"]
+			tasks: [{ id: "4A0B020000007301", type: "item", item: { id: "computercraft:cable", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0B010000000081", x: 18.32d, y: 10.47d, dependencies: ["4A0B01000000000F"]
+			tasks: [{ id: "4A0B020000008101", type: "item", item: { id: "createoreexcavation:extractor", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0B010000000067", x: 3.12d, y: 0.00d, dependencies: ["4A0B010000000002"]
+			tasks: [{ id: "4A0B020000006701", type: "item", item: { id: "createaddition:iron_rod", count: 1 } }, { id: "4A0B020000006702", type: "item", item: { id: "createaddition:copper_rod", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0B01000000006C", x: 18.32d, y: 2.15d, dependencies: ["4A0B010000000008"]
+			tasks: [{ id: "4A0B020000006C01", type: "item", item: { id: "createaddition:servo_motor", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0B01000000006E", x: 20.63d, y: 8.35d, dependencies: ["4A0B010000000009"]
+			tasks: [{ id: "4A0B020000006E01", type: "item", item: { id: "createaddition:large_connector", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0B010000000082", x: 20.63d, y: 12.03d, dependencies: ["4A0B010000000010"]
+			tasks: [{ id: "4A0B020000008201", type: "item", item: { id: "createoreexcavation:diamond_drill", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0B01000000006F", x: 20.63d, y: 6.80d, optional: true, dependencies: ["4A0B010000000009"]
+			tasks: [{ id: "4A0B020000006F01", type: "item", item: { id: "createaddition:small_light_connector", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0B010000000072", x: 20.63d, y: 3.70d, optional: true, dependencies: ["4A0B01000000000A"]
+			tasks: [{ id: "4A0B020000007201", type: "item", item: { id: "createaddition:portable_energy_interface", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0B010000000087", x: 5.63d, y: 15.33d, optional: true, dependencies: ["4A0B010000000014"]
+			tasks: [{ id: "4A0B020000008701", type: "item", item: { id: "createbigcannons:spring_wire", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0B010000000088", x: 5.63d, y: 13.77d, optional: true, dependencies: ["4A0B010000000014"]
+			tasks: [{ id: "4A0B020000008801", type: "item", item: { id: "createbigcannons:timed_fuze", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0B01000000008F", x: 15.65d, y: 8.55d, optional: true, dependencies: ["4A0B010000000015"]
+			tasks: [{ id: "4A0B020000008F01", type: "item", item: { id: "createmissiles:launch_pad", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0B0100000000FA", x: 8.68d, y: 10.27d, optional: true, dependencies: ["4A0B01000000000C"]
+			tasks: [{ id: "4A0B02000000FA01", type: "item", item: { id: "create:crushed_raw_iron", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0B0100000000FB", x: 8.68d, y: 13.77d, optional: true, dependencies: ["4A0B01000000000C"]
+			tasks: [{ id: "4A0B02000000FB01", type: "item", item: { id: "create:crushed_raw_copper", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0B010000000105", x: 5.63d, y: 16.88d, optional: true, dependencies: ["4A0B01000000000E"]
+			tasks: [{ id: "4A0B020000010501", type: "item", item: { id: "createoreexcavation:vein_atlas", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0B010000000028", x: 3.12d, y: 3.70d, shape: "diamond", size: 1.40d, dependencies: ["4A0B010000000002"]
+			tasks: [{ id: "4A0B020000002801", type: "item", item: { id: "minecraft:raw_copper", count: 1 }, count: 16L }]
+			rewards: [] }
+		{ id: "4A0B010000000029", x: 3.12d, y: 1.75d, shape: "diamond", size: 1.40d, dependencies: ["4A0B010000000002"]
+			tasks: [{ id: "4A0B020000002901", type: "item", item: { id: "minecraft:raw_iron", count: 1 }, count: 16L }]
+			rewards: [] }
+		{ id: "4A0B01000000002A", x: 3.12d, y: 5.65d, shape: "diamond", size: 1.40d, dependencies: ["4A0B010000000002"]
+			tasks: [{ id: "4A0B020000002A01", type: "item", item: { id: "create:raw_zinc", count: 1 }, count: 16L }]
+			rewards: [] }
+		{ id: "4A0B01000000002B", x: 15.65d, y: 6.80d, shape: "diamond", size: 1.40d, dependencies: ["4A0B010000000007"]
+			tasks: [{ id: "4A0B020000002B01", type: "item", item: { id: "minecraft:slime_ball", count: 1 }, count: 2L }]
+			rewards: [] }
+		{ id: "4A0B01000000002C", x: 3.12d, y: 12.03d, shape: "diamond", size: 1.40d, dependencies: ["4A0B010000000001"]
+			tasks: [{ id: "4A0B020000002C01", type: "item", item: { id: "minecraft:andesite", count: 1 }, count: 64L }]
+			rewards: [] }
+		{ id: "4A0B01000000002D", x: 0.00d, y: 16.88d, shape: "diamond", size: 1.40d, dependencies: ["4A0401000000000C"]
+			tasks: [{ id: "4A0B020000002D01", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 16L }, { id: "4A0B020000002D02", type: "item", item: { id: "minecraft:amethyst_shard", count: 1 }, count: 4L }]
+			rewards: [] }
+		{ id: "4A0B01000000002E", x: 8.68d, y: 12.03d, shape: "diamond", size: 1.40d, dependencies: ["4A0B01000000000C"]
+			tasks: [{ id: "4A0B020000002E01", type: "item", item: { id: "minecraft:obsidian", count: 1 }, count: 3L }]
+			rewards: [] }
+		{ id: "4A0B01000000002F", x: 12.60d, y: 12.03d, dependencies: ["4A0B01000000002E"]
+			tasks: [{ id: "4A0B020000002F01", type: "item", item: { id: "create:sturdy_sheet", count: 1 }, count: 3L }]
+			rewards: [] }
+	]
+	quest_links: [
+
+	]
+	images: [ ]
+}

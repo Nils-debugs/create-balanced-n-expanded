@@ -1,0 +1,141 @@
+{
+	id: "4A03000000000000"
+	group: "4A00000000000001"
+	order_index: 3
+	filename: "03_iron_mechanical"
+	icon: { id: "minecraft:iron_ingot" }
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{ id: "4A03010000000001", x: 0.00d, y: 6.95d, shape: "diamond", size: 1.40d, dependencies: ["4A0201000000000F"]
+			tasks: [{ id: "4A03020000000101", type: "item", item: { id: "minecraft:raw_iron", count: 1 }, count: 16L }]
+			rewards: [] }
+		{ id: "4A03010000000003", x: 2.88d, y: 6.95d, shape: "circle", size: 1.75d, dependencies: ["4A03010000000001"]
+			tasks: [{ id: "4A03020000000301", type: "item", item: { id: "minecraft:iron_ingot", count: 1 }, count: 16L }]
+			rewards: [] }
+		{ id: "4A03010000000004", x: 9.50d, y: 3.48d, optional: true, dependencies: ["4A03010000000003"]
+			tasks: [{ id: "4A03020000000401", type: "item", item: { id: "create_ironworks:iron_hammer", count: 1 } }]
+			rewards: [] }
+		{ id: "4A03010000000005", x: 12.37d, y: 6.95d, shape: "circle", size: 1.75d, dependencies: ["4A03010000000028"]
+			tasks: [{ id: "4A03020000000501", type: "item", item: { id: "create:andesite_alloy", count: 1 }, count: 16L }]
+			rewards: [] }
+		{ id: "4A03010000000006", x: 15.05d, y: 6.95d, dependencies: ["4A03010000000005"]
+			tasks: [{ id: "4A03020000000601", type: "item", item: { id: "create:andesite_casing", count: 1 }, count: 8L }]
+			rewards: [] }
+		{ id: "4A03010000000007", x: 9.50d, y: 5.03d, dependencies: ["4A03010000000003"]
+			tasks: [{ id: "4A03020000000701", type: "item", item: { id: "minecraft:iron_block", count: 1 } }]
+			rewards: [] }
+		{ id: "4A03010000000008", x: 19.23d, y: 6.95d, shape: "circle", size: 1.75d, dep_line_visibility: { "4A03010000000007": false }, dependencies: ["4A03010000000006", "4A03010000000007", "4A0201000000000E"]
+			tasks: [{ id: "4A03020000000801", type: "item", item: { id: "create:mechanical_press", count: 1 } }]
+			rewards: [{ id: "4A03040000000801", type: "item", item: { id: "create:andesite_alloy", count: 16 } }] }
+		{ id: "4A03010000000009", x: 19.23d, y: 8.88d, dependencies: ["4A03010000000006"]
+			tasks: [{ id: "4A03020000000901", type: "item", item: { id: "create:depot", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0301000000000A", x: 21.90d, y: 6.95d, dependencies: ["4A03010000000008", "4A03010000000009"]
+			tasks: [{ id: "4A03020000000A01", type: "item", item: { id: "create:iron_sheet", count: 1 }, count: 8L }]
+			rewards: [] }
+		{ id: "4A0301000000000B", x: 27.57d, y: 6.95d, dependencies: ["4A0301000000000A"]
+			tasks: [{ id: "4A03020000000B01", type: "item", item: { id: "create:mechanical_saw", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0301000000000C", x: 33.30d, y: 6.95d, dependencies: ["4A03010000000029"]
+			tasks: [{ id: "4A03020000000C01", type: "item", item: { id: "create:belt_connector", count: 1 }, count: 4L }]
+			rewards: [] }
+		{ id: "4A0301000000000D", x: 15.05d, y: 8.50d, dependencies: ["4A03010000000005"]
+			tasks: [{ id: "4A03020000000D01", type: "item", item: { id: "create:andesite_alloy_block", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0301000000000E", x: 27.57d, y: 10.05d, dep_line_visibility: { "4A0301000000000D": false }, dependencies: ["4A0301000000000D", "4A0301000000000A"]
+			tasks: [{ id: "4A03020000000E01", type: "item", item: { id: "create:basin", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0301000000000F", x: 30.63d, y: 10.05d, shape: "circle", size: 1.75d, dependencies: ["4A0301000000000E"]
+			tasks: [{ id: "4A03020000000F01", type: "item", item: { id: "create:mechanical_mixer", count: 1 } }]
+			rewards: [] }
+		{ id: "4A03010000000010", x: 19.23d, y: 10.43d, dependencies: ["4A03010000000006"]
+			tasks: [{ id: "4A03020000001001", type: "item", item: { id: "create:millstone", count: 1 } }]
+			rewards: [] }
+		{ id: "4A03010000000011", x: 19.23d, y: 1.92d, optional: true, dependencies: ["4A03010000000006"]
+			tasks: [{ id: "4A03020000001101", type: "item", item: { id: "create:windmill_bearing", count: 1 } }]
+			rewards: [] }
+		{ id: "4A03010000000012", x: 19.23d, y: 3.48d, optional: true, dependencies: ["4A03010000000006"]
+			tasks: [{ id: "4A03020000001201", type: "item", item: { id: "create:mechanical_drill", count: 1 } }]
+			rewards: [] }
+		{ id: "4A03010000000013", x: 12.37d, y: 8.90d, dependencies: ["4A0301000000002A"]
+			tasks: [{ id: "4A03020000001301", type: "item", item: { id: "create:zinc_ingot", count: 1 }, count: 8L }]
+			rewards: [] }
+		{ id: "4A03010000000014", x: 12.37d, y: 15.10d, dependencies: ["4A0301000000002B"]
+			tasks: [{ id: "4A03020000001401", type: "item", item: { id: "minecraft:gold_ingot", count: 1 }, count: 4L }]
+			rewards: [] }
+		{ id: "4A03010000000015", x: 9.50d, y: 1.72d, shape: "diamond", size: 1.40d, dependencies: ["4A03010000000003"]
+			tasks: [{ id: "4A03020000001501", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 16L }]
+			rewards: [] }
+		{ id: "4A03010000000016", x: 12.37d, y: 1.72d, dependencies: ["4A03010000000015"]
+			tasks: [{ id: "4A03020000001601", type: "item", item: { id: "createmetallurgy:coke", count: 1 }, count: 9L }]
+			rewards: [] }
+		{ id: "4A03010000000017", x: 27.57d, y: 5.03d, shape: "circle", size: 1.75d, dependencies: ["4A0301000000000A"]
+			tasks: [{ id: "4A03020000001701", type: "item", item: { id: "create:empty_blaze_burner", count: 1 } }]
+			rewards: [] }
+		{ id: "4A03010000000018", x: 27.57d, y: 11.97d, optional: true, dependencies: ["4A0301000000000A"]
+			tasks: [{ id: "4A03020000001801", type: "item", item: { id: "create:fluid_tank", count: 1 } }]
+			rewards: [] }
+		{ id: "4A03010000000019", x: 9.50d, y: 12.00d, optional: true, dependencies: ["4A03010000000003"]
+			tasks: [{ id: "4A03020000001901", type: "item", item: { id: "minecraft:iron_pickaxe", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0301000000001A", x: 27.57d, y: 0.00d, dep_line_visibility: { "4A03010000000014": false }, dependencies: ["4A0301000000000A", "4A03010000000014"]
+			tasks: [{ id: "4A03020000001A01", type: "item", item: { id: "create:goggles", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0301000000001B", x: 30.63d, y: 11.97d, optional: true, dependencies: ["4A03010000000018"]
+			tasks: [{ id: "4A03020000001B01", type: "item", item: { id: "create:copper_backtank", count: 1 } }, { id: "4A03020000001B02", type: "item", item: { id: "create:copper_diving_helmet", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0301000000001C", x: 27.57d, y: 1.55d, optional: true, dependencies: ["4A0301000000000A"]
+			tasks: [{ id: "4A03020000001C01", type: "item", item: { id: "kubejs:iron_prospectors_pick", count: 1 } }]
+			rewards: [] }
+		{ id: "4A03010000000069", x: 27.57d, y: 8.50d, dependencies: ["4A0301000000000A"]
+			tasks: [{ id: "4A03020000006901", type: "item", item: { id: "create:item_vault", count: 1 } }]
+			rewards: [] }
+		{ id: "4A03010000000080", x: 19.23d, y: 5.03d, dependencies: ["4A03010000000006"]
+			tasks: [{ id: "4A03020000008001", type: "item", item: { id: "create:mechanical_bearing", count: 1 } }]
+			rewards: [] }
+		{ id: "4A030100000000B8", x: 12.37d, y: 13.55d, optional: true, dependencies: ["4A03010000000019"]
+			tasks: [{ id: "4A0302000000B801", type: "item", item: { id: "create:clipboard", count: 1 } }]
+			rewards: [] }
+		{ id: "4A030100000000B9", x: 12.37d, y: 12.00d, optional: true, dependencies: ["4A03010000000019"]
+			tasks: [{ id: "4A0302000000B901", type: "item", item: { id: "create_sa:zinc_pickaxe", count: 1 } }]
+			rewards: [] }
+		{ id: "4A03010000000064", x: 35.60d, y: 8.50d, dependencies: ["4A0301000000000C"]
+			tasks: [{ id: "4A03020000006401", type: "item", item: { id: "create:andesite_funnel", count: 1 } }]
+			rewards: [] }
+		{ id: "4A03010000000065", x: 35.60d, y: 5.40d, dependencies: ["4A0301000000000C"]
+			tasks: [{ id: "4A03020000006501", type: "item", item: { id: "create:andesite_tunnel", count: 1 } }]
+			rewards: [] }
+		{ id: "4A03010000000067", x: 27.57d, y: 3.10d, dependencies: ["4A0301000000000A"]
+			tasks: [{ id: "4A03020000006701", type: "item", item: { id: "create:filter", count: 1 } }]
+			rewards: [] }
+		{ id: "4A0301000000009B", x: 15.05d, y: 1.72d, dependencies: ["4A03010000000016"]
+			tasks: [{ id: "4A03020000009B01", type: "item", item: { id: "createmetallurgy:graphite", count: 1 } }]
+			rewards: [] }
+		{ id: "4A030100000000AF", x: 12.37d, y: 5.03d, dependencies: ["4A03010000000007"]
+			tasks: [{ id: "4A0302000000AF01", type: "item", item: { id: "minecraft:anvil", count: 1 } }]
+			rewards: [] }
+		{ id: "4A03010000000068", x: 35.60d, y: 6.95d, optional: true, dependencies: ["4A0301000000000C"]
+			tasks: [{ id: "4A03020000006801", type: "item", item: { id: "create:chain_conveyor", count: 1 } }]
+			rewards: [] }
+		{ id: "4A030100000000DB", x: 12.37d, y: 10.45d, optional: true, dependencies: ["4A03010000000019"]
+			tasks: [{ id: "4A0302000000DB01", type: "item", item: { id: "create:gantry_shaft", count: 1 } }]
+			rewards: [] }
+		{ id: "4A03010000000028", x: 9.50d, y: 6.95d, shape: "diamond", size: 1.40d, dependencies: ["4A03010000000003"]
+			tasks: [{ id: "4A03020000002801", type: "item", item: { id: "minecraft:andesite", count: 1 }, count: 32L }]
+			rewards: [] }
+		{ id: "4A03010000000029", x: 30.63d, y: 6.95d, shape: "diamond", size: 1.40d, dependencies: ["4A0301000000000B"]
+			tasks: [{ id: "4A03020000002901", type: "item", item: { id: "minecraft:kelp", count: 1 }, count: 36L }]
+			rewards: [] }
+		{ id: "4A0301000000002A", x: 9.50d, y: 8.90d, shape: "diamond", size: 1.40d, dependencies: ["4A03010000000003"]
+			tasks: [{ id: "4A03020000002A01", type: "item", item: { id: "create:raw_zinc", count: 1 }, count: 8L }]
+			rewards: [] }
+		{ id: "4A0301000000002B", x: 9.50d, y: 15.10d, shape: "diamond", size: 1.40d, dependencies: ["4A03010000000003"]
+			tasks: [{ id: "4A03020000002B01", type: "item", item: { id: "minecraft:raw_gold", count: 1 }, count: 4L }]
+			rewards: [] }
+	]
+	quest_links: [
+
+	]
+	images: [ ]
+}
