@@ -43,6 +43,10 @@ It can't open this kind of file. Use one of the two launchers above, or install 
 3. Download the other mods into the `mods` folder. [MODS.md](MODS.md) has a direct link for every file.
 4. Give the game 8 GB of memory: add `-Xmx8G` to the Java arguments in your launcher.
 
+### Your own server
+
+The [server pack](https://github.com/Nils-debugs/create-balanced-n-expanded/tree/server-pack) has its own branch, with everything a server needs and a short guide.
+
 ### If something goes wrong
 
 - **A download fails:** try again. Now and then a download server is busy.
@@ -81,7 +85,7 @@ A quest book with 351 quests leads you through seven ages:
 
 ### Playing together
 
-Voice chat, teams, claimed land, and shops with coins. A server pack is planned.
+Voice chat, teams, claimed land, and shops with coins.
 
 ### Content note
 
